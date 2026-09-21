@@ -9,7 +9,6 @@ Fuente: *Estructura, equipamiento y fondos de la Biblioteca del Colegio Máximo*
 ### 2. Documento real
 
 **"Estructura, equipamiento y fondos de la Biblioteca del Colegio Máximo"**
-Tiene soporte (fichero PDF), autoría institucional identificable (Biblioteca UGR) y metadatos propios (fecha, URL, título del nodo).
 
 ### 3. Clasificación
 
