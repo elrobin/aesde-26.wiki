@@ -1,4 +1,4 @@
-**Un dato real:** 027.7
+**Un dato real:** 170
 
 **Un documento real:** Revista
 Open AccessPeer-reviewed
@@ -30,7 +30,7 @@ Identificador
 	ISSN: 1647-8770
 
 **Clasificación:**
-El elemento 1 027.7 constituye datos, no información, esmuna representación simbólica básica, desprovista de contexto relacional o semántico que le otorgue significado inmediato. Sin metadatos asociados (que indiquen, por ejemplo, que se trata de un código de Clasificación Decimal Universal que hace referencia a bibliotecas universitarias), el valor es simplemente una secuencia numérica aislada. Para alcanzar la categoría de información, los datos requerirían contextualización y un marco sintáctico que reduzca la incertidumbre y guíe la toma de decisiones o la interpretación del usuario.
+El elemento 1 170 constituye datos, no información, esmuna representación simbólica básica, desprovista de contexto relacional o semántico que le otorgue significado inmediato. Sin metadatos asociados (que indiquen, por ejemplo, que se trata de un código de Clasificación Decimal Universal que hace referencia a bibliotecas universitarias), el valor es simplemente una secuencia numérica aislada. Para alcanzar la categoría de información, los datos requerirían contextualización y un marco sintáctico que reduzca la incertidumbre y guíe la toma de decisiones o la interpretación del usuario.
 La publicación 2 Linguarum Arena: Revista del Programa de Doctorado en Didáctica de las Lenguas de la Universidad de Oporto constituye un documento, Representa la fijación estable y deliberada de flujos de información en un soporte, en este caso, digital y de acceso abierto. Según los principios de la Ciencia de la Información, un documento se distingue por ser una unidad material y estructurada donde se registra información, organizada formalmente mediante estándares editoriales y metadatos, con el propósito de preservar la memoria científica, comunicar conocimiento y permitir su posterior recuperación y apropiación.
 
 **Un flujo formal y uno informal:**
