@@ -4,7 +4,7 @@
 
 Superficie de la Biblioteca del Colegio Máximo: **489 m²**.
 
-Fuente: *Estructura, equipamiento y fondos de la Biblioteca del Colegio Máximo*, Biblioteca UGR. [https://biblioteca.ugr.es/print/pdf/node/7060](https://biblioteca.ugr.es/print/pdf/node/7060)
+Fuente: *Estructura, equipamiento y fondos de la Biblioteca del Colegio Máximo*, Biblioteca UGR. 
 
 ### 2. Documento real
 
