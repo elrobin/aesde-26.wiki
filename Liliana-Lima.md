@@ -43,6 +43,8 @@ La publicación 2 Linguarum Arena: Revista del Programa de Doctorado en Didácti
 # Aula Tipos y funciones de los sistemas de información
 
 **Servicios: **
+
+
 Préstamo - El servicio de préstamo permite llevarte documentos y dispositivos de la biblioteca por tiempo limitado. Puedes solicitar materiales de tu propia facultad, de otros campus de la UGR, de otras universidades andaluzas (CBUA) o externas. Las renovaciones son automáticas si no hay reservas previas de otros usuarios. Las devoluciones se realizan en la biblioteca de origen o buzones, y las sanciones por retraso pueden sustituirse donando material escolar (Sanción Solidaria).
 
 Herramientas - La biblioteca ofrece herramientas tecnológicas fundamentales para facilitar la investigación y la redacción académica. Los gestores bibliográficos (como EndNote y Mendeley) permiten organizar referencias y generar citas automáticamente. Turnitin es un software que revisa la originalidad de los trabajos para prevenir el plagio. Además, dispones de herramientas de Inteligencia Artificial (Scite.ai, Trinka y Elicit Plus) para analizar literatura científica, buscar artículos y corregir textos académicos en inglés. 
@@ -50,6 +52,8 @@ Herramientas - La biblioteca ofrece herramientas tecnológicas fundamentales par
 Formación - La biblioteca ofrece una programación anual de cursos y talleres, tanto presenciales como a través de su plataforma virtual, para aprender a utilizar sus recursos. Si necesitas formación específica, puedes solicitar cursos personalizados "a la carta". Además, la participación en muchos de estos talleres permite a los estudiantes obtener reconocimiento de créditos universitarios. 
 
 **Tipos de sistema:**
+
+
 * El sistema que usa la biblioteca de la UGR es Alma (el programa de gestión interno) y Primo (el catálogo público que llamamos Granatensis). Como es un sistema tan completo, tiene módulos que cubren los tres niveles:
 
 * TPS (Transacciones): Es el registro del día a día. Procesa en tiempo real cada vez que nos prestan un libro, devolvemos un portátil o nos ponen una sanción.
@@ -59,6 +63,8 @@ Formación - La biblioteca ofrece una programación anual de cursos y talleres, 
 * ESS (Nivel ejecutivo): A través de paneles globales, la Dirección de la biblioteca o el Rectorado ven el rendimiento de todas las facultades de un vistazo. Esto les sirve para decisiones estratégicas a largo plazo, como repartir el presupuesto anual.
 
 **Funciones: **
+
+
 * Apoyo a la decisión: Ampliación de horarios y salas de estudio, el sistema de la biblioteca registra los datos de acceso (cuánta gente entra por los tornos) y los picos de mayor ocupación a lo largo del año. Con esos informes, la dirección decide de forma objetiva qué semanas exactas de enero o junio deben abrir la biblioteca los fines de semana o en horario nocturno, y cuánto personal de seguridad extra hace falta. 
 
 * Memoria organizacional: El catálogo Granatensis y el repositorio DIGIBUG. Guardan todo lo que la universidad tiene y produce. Si un bibliotecario veterano se jubila, no se pierde la información de dónde están las cosas, porque todo queda registrado ahí. También usan wikis internas para que no se pierdan sus manuales de trabajo.
