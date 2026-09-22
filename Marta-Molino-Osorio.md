@@ -16,7 +16,7 @@
     * Servicio de digitalización: Este servicio permite la solicitud a través de Granatensis, de reproducciones digitales de publicaciones periódicas impresas excluidas de préstamo. Este servicio sólo es accesible para PDI de la UGR y el alumnado de doctorado.
   * Formación: La biblioteca del Colegio Máximo ofrece formación tanto para Comunicación y Documentación, como para Odontología.
   * Base de datos: La biblioteca de la UGR ofrece una gran cantidad de base de datos, que para la comunidad universitaria es gratuita, pero las bases de datos que ofrece específicamente la biblioteca del Colegio Máximo son bases de datos de comunicación audiovisual, de información y documentación y de odontología.
-*Tipos de sistema: Alma es el sistema que utiliza la biblioteca y sería un sistema de TPS, ya que registra las tareas diarias de la biblioteca, como los libros nuevos que entran, sus catalogaciones, etc.
+* Tipos de sistema: Alma es el sistema que utiliza la biblioteca y sería un sistema de TPS, ya que registra las tareas diarias de la biblioteca, como los libros nuevos que entran, sus catalogaciones, etc.
 * Funciones: De apoyo a la decisión sería ver que revistas son las menos utilizados y decidir cual no vale mas la pena pagar la suscripción. De memoria organizacional, sería cuando se registran las catalogaciones que se hacen en alma en un periodo de tiempo. Y la coordinación sería el propio prestamos interbibliotecario.
 
  
