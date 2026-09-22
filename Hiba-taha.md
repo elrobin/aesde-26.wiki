@@ -50,11 +50,11 @@ ejercicio 2 :
 
 Permite a los usuarios tomar en préstamo libros y otros materiales documentales durante un tiempo determinado. Incluye renovación de préstamos, reservas, préstamo intercampus, préstamo interbibliotecario y préstamo de dispositivos electrónicos.
 
-   Servicio de consulta y referencia
+Servicio de consulta y referencia
 
 Ayuda a los usuarios a localizar información, resolver dudas bibliográficas y acceder a recursos documentales tanto físicos como electrónicos. Forma parte de los servicios básicos ofrecidos por la BUG.
 
-     Servicio de formación de usuarios
+Servicio de formación de usuarios
 
 La biblioteca ofrece formación para el uso del catálogo, bases de datos, recursos electrónicos y herramientas de apoyo al estudio e investigación. Su objetivo es mejorar las competencias informacionales de los estudiantes e investigadores.
 
@@ -64,7 +64,7 @@ La Biblioteca del Colegio Máximo, integrada en la BUG, proporciona acceso a est
 
 La Biblioteca de la Universidad de Granada utiliza actualmente el sistema Alma de Ex Libris, integrado con su catálogo de descubrimiento Granatensis. La evidencia se observa en el acceso institucional a la plataforma Alma de la UGR.
 
-     Clasificación según TPS / MIS-DSS / ESS
+Clasificación según TPS / MIS-DSS / ESS
 
 -TPS (Transaction Processing System)
 
