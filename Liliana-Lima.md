@@ -1,3 +1,4 @@
+# Aula: Dato información y documento
 **Un dato real:** 170
 
 **Un documento real:** Revista
@@ -38,4 +39,15 @@ La publicación 2 Linguarum Arena: Revista del Programa de Doctorado en Didácti
 **Flujo formal** - Notificación formal por correo electrónico de la devolución tardía de un libro a un estudiante, ya que se trata de documentos de carácter oficial, como una notificación, un informe interno, una comunicación o una confirmación escrita de una decisión.
 
 **Flujo informal** - Un mensaje de WhatsApp entre socios advirtiéndoles que llegarán tarde a la reunión con la editorial, dado que se trata de personas que no siguen los cauces considerados oficiales y, por lo tanto, tienen menos transparencia, desde conversaciones en cafeterías hasta mensajes de WhatsApp o Slack, pasando por correos electrónicos entre compañeros, si bien no tienen validez como relato, en muchos casos pueden ser de gran valor para la empresa.
+
+# Aula Tipos y funciones de los sistemas de información
+* El sistema que usa la biblioteca de la UGR es Alma (el programa de gestión interno) y Primo (el catálogo público que llamamos Granatensis). Como es un sistema tan completo, tiene módulos que cubren los tres niveles:
+* TPS (Transacciones): Es el registro del día a día. Procesa en tiempo real cada vez que nos prestan un libro, devolvemos un portátil o nos ponen una sanción.
+* MIS / DSS (Apoyo a la decisión): El módulo de analítica recopila esos datos diarios para generar informes. Así, los encargados de la biblioteca pueden tomar decisiones prácticas, como comprar más copias de un manual que todos pedimos o cancelar una revista que nadie lee.
+* ESS (Nivel ejecutivo): A través de paneles globales, la Dirección de la biblioteca o el Rectorado ven el rendimiento de todas las facultades de un vistazo. Esto les sirve para decisiones estratégicas a largo plazo, como repartir el presupuesto anual.
+
+**Funciones: **
+* Apoyo a la decisión: Ampliación de horarios y salas de estudio. El sistema de la biblioteca registra los datos de acceso (cuánta gente entra por los tornos) y los picos de mayor ocupación a lo largo del año. Con esos informes, la dirección decide de forma objetiva qué semanas exactas de enero o junio deben abrir la biblioteca los fines de semana o en horario nocturno, y cuánto personal de seguridad extra hace falta. 
+* Memoria organizacional: El catálogo Granatensis y el repositorio DIGIBUG. Básicamente, guardan todo lo que la universidad tiene y produce. Si un bibliotecario veterano se jubila, no se pierde la información de dónde están las cosas, porque todo queda registrado ahí. También usan wikis internas para que no se pierdan sus manuales de trabajo.
+* Coordinación: Si pido un libro que está en la Facultad de Ciencias, el sistema avisa a esa biblioteca para que lo preparen, organiza el envío por correo interno, avisa a los de nuestra facultad cuando llega, y por último te manda un email automático para que pases a recogerlo. Todo conectado de forma invisible.
 
