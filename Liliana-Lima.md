@@ -95,8 +95,6 @@ Formación - La biblioteca ofrece una programación anual de cursos y talleres, 
 
 ### Inventário Documental por Dimensão (Modelo DeLone & McLean)
 
-### Inventário Documental e Atribuição de Competências (Modelo DeLone & McLean)
-
 | Dimensão | Dados reais (Sí/No) | Fonte / Situação | Competência / Responsável | Justificação da Competência |
 | :--- | :--- | :--- | :--- | :--- |
 | **System Quality** | No | Estructura equipamiento y fondos..., pág. 1. Solo hay un inventario de hardware (63 ordenadores), sin métricas de rendimiento técnico. | CSIRC (Centro de Servicios de Informática y Redes de Comunicación) / Servicios de TI de la UGR | La supervisión del rendimiento técnico (estabilidad de la red, servidores, tiempos de respuesta del catálogo y tasa de errores) es responsabilidad directa de los servicios centrales de sistemas e infraestructura informática de la universidad. |
