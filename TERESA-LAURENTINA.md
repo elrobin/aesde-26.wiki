@@ -58,5 +58,36 @@ En el funcionamiento diario de la biblioteca pueden identificarse claramente est
 
 Coordinación: el préstamo interbibliotecario dentro de la UGR coordina solicitudes entre centros, gestiona envíos de ejemplares y sincroniza la comunicación entre unidades es un ejemplo claro de cómo el sistema facilita el trabajo conjunto entre distintas bibliotecas.
 
+28-9
+Nivel técnico:  
+Es cuando falla la infraestructura algo del sistema se rompe: la red, el catálogo, el software, los ordenadores, los lectores de códigos… si esto falla, el servicio directamente no funciona.
+
+Nivel semántico:  
+Aquí el sistema sí funciona, pero la información no se entiende bien puede haber mensajes confusos, normas mal explicadas, etiquetas poco claras, pantallas que no ayudan el usuario ve la información, pero la interpreta mal.
+
+Nivel efectivo:  
+Este nivel trata del comportamiento del usuario qué decisiones toma o deja de tomar dependiendo de que el sistema funcione bien y se entienda si los niveles técnico y semántico están bien, el usuario actúa de forma adecuada: usa el catálogo, renueva préstamos, sigue las instrucciones, confía en el servicio.
+
+Parte 2 - Inventario de documentación por dimensiones D&M
+
+Tomando como caso la Biblioteca Universitaria de Granada (BUG) y usando documentación típica como:
+
+    Ficha oficial / presentación en web de la BUG 
+
+    Carta de servicios y catálogo de servicios 
+
+    Memoria de la Biblioteca Universitaria
+
+Tabla de dimensiones D&M
+| Dimensión D&M | Hay datos reales (sí/no) | Fuente |
+|---------------|---------------------------|--------|
+| Calidad del sistema (System Quality) | No | La documentación pública no incluye métricas técnicas (tiempos de respuesta, caídas, rendimiento). |
+| Calidad de la información (Information Quality) | No | No hay indicadores sobre calidad de metadatos, actualización o consistencia de registros. |
+| Calidad del servicio (Service Quality) | Sí | Carta de Servicios, catálogo de servicios, compromisos de atención. |
+| Uso del sistema (Use) | Sí | Memoria anual: estadísticas de préstamo, uso de recursos electrónicos, asistencia a formación. |
+| Satisfacción del usuario (User Satisfaction) | No | No aparecen encuestas de satisfacción ni indicadores explícitos en las fuentes del Tema 1. |
+| Impacto individual (Individual Impact) | No | No hay datos sobre cambios en competencias informacionales o rendimiento académico. |
+| Impacto organizacional (Organizational Impact) | Sí (parcial) | Memoria anual: indicadores de apoyo a docencia/investigación y uso de colecciones (indirectos). |
+
 
 
