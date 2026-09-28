@@ -59,6 +59,7 @@ En el funcionamiento diario de la biblioteca pueden identificarse claramente est
 Coordinación: el préstamo interbibliotecario dentro de la UGR coordina solicitudes entre centros, gestiona envíos de ejemplares y sincroniza la comunicación entre unidades es un ejemplo claro de cómo el sistema facilita el trabajo conjunto entre distintas bibliotecas.
 
 28-9
+
 Nivel técnico:  
 Es cuando falla la infraestructura algo del sistema se rompe: la red, el catálogo, el software, los ordenadores, los lectores de códigos… si esto falla, el servicio directamente no funciona.
 
