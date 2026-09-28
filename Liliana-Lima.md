@@ -95,14 +95,16 @@ Formación - La biblioteca ofrece una programación anual de cursos y talleres, 
 
 ### Inventário Documental por Dimensão (Modelo DeLone & McLean)
 
-| Dimensión | Hay datos reales (sí/no) | Fuente |
-| :--- | :--- | :--- |
-| **System Quality** | no | Estructura equipamiento y fondos de la Biblioteca del Colegio Maximo (2).pdf, pág. 1. Solo existe un inventario general del hardware (63 ordenadores), pero no hay datos reales sobre el rendimiento técnico (tiempo de respuesta, fiabilidad, tiempo de actividad o tasa de errores). |
-| **Information Quality** | sí | Estructura equipamiento y fondos de la Biblioteca del Colegio Maximo (2).pdf, pág. 1. Existen datos concretos sobre la cobertura temática de los fondos y la estructura y los métodos de clasificación del fondo documental (CDU, método ad hoc y orden alfabético). |
-| **Service Quality** | no | Servicios \| Biblioteca UGR e Biblioteca del Colegio Máximo..., pág. 1. Solo se presenta la lista descriptiva de los servicios ofrecidos y los canales de contacto, sin indicadores de calidad de la asistencia, tiempo medio de respuesta ni cumplimiento del SLA. |
-| **Use** | no | Ausencia total de datos documentales o registros estadísticos de uso (por ejemplo: número de préstamos, consultas al catálogo, accesos al portal o usuarios activos). |
-| **User Satisfaction** | no | Biblioteca del Colegio Máximo..., pág. 1. Solo se indica la existencia de un enlace al formulario de «Quejas, sugerencias y felicitaciones», sin datos ni resultados de encuestas de satisfacción. |
-| **Net Benefits** | no | Ausencia total de indicadores documentados sobre el impacto positivo o negativo en la organización o en los usuarios (por ejemplo: impacto en el rendimiento académico o en la productividad científica). |
+### Inventário Documental e Atribuição de Competências (Modelo DeLone & McLean)
+
+| Dimensão | Dados reais (Sí/No) | Fonte / Situação | Competência / Responsável | Justificação da Competência |
+| :--- | :--- | :--- | :--- | :--- |
+| **System Quality** | No | Estructura equipamiento y fondos..., pág. 1. Solo hay un inventario de hardware (63 ordenadores), sin métricas de rendimiento técnico. | CSIRC (Centro de Servicios de Informática y Redes de Comunicación) / Servicios de TI de la UGR | La supervisión del rendimiento técnico (estabilidad de la red, servidores, tiempos de respuesta del catálogo y tasa de errores) es responsabilidad directa de los servicios centrales de sistemas e infraestructura informática de la universidad. |
+| **Information Quality** | Sí | Estructura equipamiento y fondos..., pág. 1. Datos concretos sobre la clasificación (CDU, método ad hoc) y la cobertura temática. | Dirección de la Biblioteca del Colegio Máximo / Personal de catalogación | La selección, organización sistemática, indexación y actualización del fondo documental y de los recursos de información son competencias del personal técnico bibliotecario del centro. |
+| **Service Quality** | No | Servicios \| Biblioteca de la UGR, pág. 1. Lista descriptiva de servicios, sin indicadores de calidad del soporte ni SLA. | Dirección del Servicio de Atención al Usuario / Unidad de la Carta de Servicios de la UGR | La definición de los estándares de asistencia técnica, el seguimiento de la rapidez y eficacia de la asistencia al usuario y la gestión de los compromisos de la Carta de Servicios son competencia de la dirección del servicio y de la gestión operativa de la biblioteca. |
+| **Use** | No | Ausencia total de registros estadísticos en los documentos facilitados. | Administradores del Sistema Integrado de Gestión Bibliotecaria (ILS) / Unidad de Estadística de la BUG | La extracción y el análisis de las métricas reales de uso (préstamos, accesos al portal y consultas al catálogo) requieren la gestión técnica y la generación de informes a partir del ILS de la biblioteca. |
+| **User Satisfaction** | No | Biblioteca del Colegio Máximo..., pág. 1. Solo está disponible el formulario de «Quejas y sugerencias», sin informes de encuestas. | Comisión de Calidad y Evaluación de Servicios de la UGR / Dirección de la Biblioteca | El diseño, la realización y el tratamiento estadístico de las encuestas periódicas de satisfacción de los usuarios, así como la gestión formal del canal de sugerencias y quejas, forman parte de la gestión de la calidad de la institución. |
+| **Net Benefits** | No | Ausencia total de indicadores de impacto en la organización en los documentos. | Dirección General de la Biblioteca Universitaria (BUG) y Vicerrectorado de Investigación / Gerencia de la UGR | Medir el impacto estratégico neto (contribución del sistema al éxito académico, la producción científica y la eficiencia organizativa) exige una evaluación a nivel ejecutivo y de gobierno universitario.|
 
 
 **Citas textuales de los documentos (verificación de los datos encontrados)**
@@ -114,4 +116,4 @@ Sobre el ámbito y la cobertura temática de la información del fondo:
 «Para la Facultad de Comunicación y Documentación destacan las siguientes materias: metodología científica, bibliometría, cienciometría, evaluación de la ciencia, revistas científicas y su evaluación, organización del conocimiento, teoría de la información y de la comunicación...»
  (Fuente: «Estructura, equipamiento y fondos de la Biblioteca del Colegio Máximo (2).pdf», pág. 1)
 
-línea de comandos utilizada: https://notebook.google.com/notebook/05e42020-6e24-4598-8b79-bad8796db296
+**línea de comandos utilizada:** https://notebook.google.com/notebook/05e42020-6e24-4598-8b79-bad8796db296
