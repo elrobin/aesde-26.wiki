@@ -71,3 +71,47 @@ Formación - La biblioteca ofrece una programación anual de cursos y talleres, 
 
 * Coordinación: Si pido un libro que está en la Facultad de Ciencias, el sistema avisa a esa biblioteca para que lo preparen, organiza el envío por correo interno, avisa a los de nuestra facultad cuando llega, y por último te manda un email automático para que pases a recogerlo. Todo conectado de forma invisible.
 
+
+#Aula: El concepto de calidad y sus dimensiones
+
+## Ejercicio 1
+
+**Flujo 1: Consulta del catálogo en línea**
+•    Técnico: El sitio web falla y el usuario no puede acceder al catálogo.
+•    Semántico: El catálogo funciona, pero presenta códigos o abreviaturas que el usuario no entiende, o términos de indexación demasiado técnicos que el usuario no domina, por lo que su búsqueda se ve perjudicada.
+•    Efectivo: El usuario encuentra y comprende la información, localiza el libro y consigue solicitarlo.
+
+**Flujo 2: Préstamo de libros en el mostrador**
+•    Técnico: El lector de códigos de barras o el sistema informático fallan y no se puede registrar el préstamo.
+•    Semántico: El resguardo no imprime toda la información necesaria, por lo que el usuario vuelve al mostrador para preguntar al bibliotecario responsable y confirmar el plazo.
+•    Efectivo: El usuario comprende el plazo de devolución, lo cumple y evita multas.
+
+**Flujo 3: Formación de usuarios**
+•    Técnico: Se imparte una formación sobre bases de datos y el proyector se estropea, lo que dificulta la formación.
+•    Semántico: El formador utiliza términos demasiado técnicos sin explicarlos, dando por sentado que el público domina el tema tanto como él, lo que dificulta la comprensión.
+•    Efectivo: Los alumnos comprenden las técnicas de búsqueda y logran aplicarlas en sus trabajos, por lo que la formación ha sido un éxito.
+
+## Ejercicio 2
+
+### Inventário Documental por Dimensão (Modelo DeLone & McLean)
+
+| Dimensión | Hay datos reales (sí/no) | Fuente |
+| :--- | :--- | :--- |
+| **System Quality** | no | Estructura equipamiento y fondos de la Biblioteca del Colegio Maximo (2).pdf, pág. 1. Solo existe un inventario general del hardware (63 ordenadores), pero no hay datos reales sobre el rendimiento técnico (tiempo de respuesta, fiabilidad, tiempo de actividad o tasa de errores). |
+| **Information Quality** | sí | Estructura equipamiento y fondos de la Biblioteca del Colegio Maximo (2).pdf, pág. 1. Existen datos concretos sobre la cobertura temática de los fondos y la estructura y los métodos de clasificación del fondo documental (CDU, método ad hoc y orden alfabético). |
+| **Service Quality** | no | Servicios \| Biblioteca UGR e Biblioteca del Colegio Máximo..., pág. 1. Solo se presenta la lista descriptiva de los servicios ofrecidos y los canales de contacto, sin indicadores de calidad de la asistencia, tiempo medio de respuesta ni cumplimiento del SLA. |
+| **Use** | no | Ausencia total de datos documentales o registros estadísticos de uso (por ejemplo: número de préstamos, consultas al catálogo, accesos al portal o usuarios activos). |
+| **User Satisfaction** | no | Biblioteca del Colegio Máximo..., pág. 1. Solo se indica la existencia de un enlace al formulario de «Quejas, sugerencias y felicitaciones», sin datos ni resultados de encuestas de satisfacción. |
+| **Net Benefits** | no | Ausencia total de indicadores documentados sobre el impacto positivo o negativo en la organización o en los usuarios (por ejemplo: impacto en el rendimiento académico o en la productividad científica). |
+
+
+**Citas textuales de los documentos (verificación de los datos encontrados)**
+En cuanto al aspecto relativo a los datos reales identificados (calidad de la información), se presentan las siguientes citas textuales que corroboran la documentación sobre la estructura y la organización de los contenidos de la biblioteca:
+Sobre los métodos de clasificación y organización de los contenidos:
+«Los fondos están en acceso libre. En general, la biblioteca está distribuida de forma sistemática siguiendo las notaciones de la Clasificación Decimal Universal (CDU), a excepción de algunos materiales y, en especial, de las publicaciones periódicas, que se organizan por orden alfabético de su título. Las monografías de la Facultad de Odontología se clasifican siguiendo un método ad hoc, dada la peculiaridad de la misma».
+ (Fuente: «Estructura, equipamiento y fondos de la Biblioteca del Colegio Máximo (2).pdf», pág. 1)
+Sobre el ámbito y la cobertura temática de la información del fondo:
+«Para la Facultad de Comunicación y Documentación destacan las siguientes materias: metodología científica, bibliometría, cienciometría, evaluación de la ciencia, revistas científicas y su evaluación, organización del conocimiento, teoría de la información y de la comunicación...»
+ (Fuente: «Estructura, equipamiento y fondos de la Biblioteca del Colegio Máximo (2).pdf», pág. 1)
+
+línea de comandos utilizada: https://notebook.google.com/notebook/05e42020-6e24-4598-8b79-bad8796db296
