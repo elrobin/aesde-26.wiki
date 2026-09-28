@@ -77,18 +77,27 @@ Formación - La biblioteca ofrece una programación anual de cursos y talleres, 
 ## Ejercicio 1
 
 **Flujo 1: Consulta del catálogo en línea**
+
 •    Técnico: El sitio web falla y el usuario no puede acceder al catálogo.
+
 •    Semántico: El catálogo funciona, pero presenta códigos o abreviaturas que el usuario no entiende, o términos de indexación demasiado técnicos que el usuario no domina, por lo que su búsqueda se ve perjudicada.
+
 •    Efectivo: El usuario encuentra y comprende la información, localiza el libro y consigue solicitarlo.
 
 **Flujo 2: Préstamo de libros en el mostrador**
+
 •    Técnico: El lector de códigos de barras o el sistema informático fallan y no se puede registrar el préstamo.
+
 •    Semántico: El resguardo no imprime toda la información necesaria, por lo que el usuario vuelve al mostrador para preguntar al bibliotecario responsable y confirmar el plazo.
+
 •    Efectivo: El usuario comprende el plazo de devolución, lo cumple y evita multas.
 
 **Flujo 3: Formación de usuarios**
+
 •    Técnico: Se imparte una formación sobre bases de datos y el proyector se estropea, lo que dificulta la formación.
+
 •    Semántico: El formador utiliza términos demasiado técnicos sin explicarlos, dando por sentado que el público domina el tema tanto como él, lo que dificulta la comprensión.
+
 •    Efectivo: Los alumnos comprenden las técnicas de búsqueda y logran aplicarlas en sus trabajos, por lo que la formación ha sido un éxito.
 
 ## Ejercicio 2
