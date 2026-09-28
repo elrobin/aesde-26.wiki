@@ -101,3 +101,52 @@ El catálogo Granatensis y los registros bibliográficos almacenan información 
    Coordinación
 
 El servicio de préstamo intercampus permite coordinar distintas bibliotecas de la UGR para que un usuario pueda solicitar materiales ubicados en otro campus. Esto requiere compartir información sobre disponibilidad, usuarios y circulación de documentos entre diferentes unidades bibliotecarias.
+
+
+
+Fase1: 
+1. Préstamo de libros
+
+Nivel técnico:
+ Si falla el sistema de gestión bibliotecaria o la conexión a la base de datos, no se pueden registrar préstamos ni devoluciones.
+
+Nivel semántico:
+ El usuario puede interpretar mal la fecha de devolución o las condiciones del préstamo si la información no está claramente explicada.
+
+Nivel efectivo:
+ El usuario decide llevarse un libro y planificar su devolución dentro del plazo establecido.
+
+2. Consulta al catálogo online
+
+Nivel técnico:
+ Si el servidor del catálogo o la conexión a Internet dejan de funcionar, los usuarios no pueden realizar búsquedas.
+
+Nivel semántico:
+ El usuario puede no encontrar un documento porque no entiende los términos de búsqueda o la información bibliográfica mostrada.
+
+Nivel efectivo:
+ El usuario decide localizar, reservar o solicitar un libro basándose en los resultados obtenidos en el catálogo.
+
+3. Formación de usuarios
+
+Nivel técnico:
+ Si falla el ordenador, el proyector o la red necesaria para acceder a los recursos electrónicos, la formación no puede desarrollarse correctamente.
+
+Nivel semántico:
+ Los asistentes pueden no comprender cómo utilizar las bases de datos o los recursos digitales si las explicaciones son demasiado técnicas.
+
+Nivel efectivo:
+ El usuario adquiere las competencias necesarias para buscar información de forma autónoma y utilizar correctamente los servicios de la biblioteca.
+
+
+
+Fase2: 
+
+| Dimensión | Hay datos reales (sí/no) | Fuente y observaciones |
+|---|---|---|
+| Calidad del sistema | No (dato parcial) | La ficha de estructura recoge 63 ordenadores de trabajo y consulta y 170 puestos de consulta (https://biblioteca.ugr.es/informacion/organizacion/colegio-maximo/estructura). Es equipamiento, no rendimiento. No se han encontrado caídas, tiempos de respuesta ni disponibilidad de Granatensis. |
+| Calidad de la información | No (dato parcial) | La misma ficha describe la temática de los fondos y su organización: acceso libre, distribución por CDU y clasificación ad hoc para las monografías de Odontología. No hay indicadores de exactitud, actualización ni cobertura. |
+| Calidad del servicio | Parcial | Horario mínimo de lunes a viernes, de 8:30/9:00 a 20:30/21:00 h (https://biblioteca.ugr.es/informacion/organizacion/colegio-maximo). Existe una Carta de Servicios (https://cartaservicios.ugr.es/) pendiente de revisar: contenido e indicadores sin verificar. |
+| Uso / intención de uso | No localizado | No se han encontrado préstamos, visitas ni sesiones del OPAC desglosados por esta biblioteca. Solo apareció una memoria global de la BUG: Memoria EFQM 2016 (https://biblioteca.ugr.es/sites/serv/biblioteca/public/inline-files/evaluacion%20BUG/evaluacion%20BUG%202016/Memoria%20500%202016%20renovacion.pdf). Pendiente de revisar y de buscar otras memorias o estadísticas. |
+| Satisfacción del usuario | Sí, pero global UGR | Resultados globales de la encuesta LibQual+ de 2006 a 2025 (https://biblioteca.ugr.es/informacion/documentos/encuestas-satisfaccion-usuarios). Falta comprobar si algún informe desglosa los resultados de esta biblioteca. Existen cauces de quejas y sugerencias, pero no se han visto datos. |
+| Beneficios netos | No | No se ha localizado ningún indicador de impacto en aprendizaje, investigación o ahorro para esta biblioteca. |
