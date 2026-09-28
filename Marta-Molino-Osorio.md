@@ -18,5 +18,26 @@
   * Base de datos: La biblioteca de la UGR ofrece una gran cantidad de base de datos, que para la comunidad universitaria es gratuita, pero las bases de datos que ofrece específicamente la biblioteca del Colegio Máximo son bases de datos de comunicación audiovisual, de información y documentación y de odontología.
 * Tipos de sistema: Alma es el sistema que utiliza la biblioteca y sería un sistema de TPS, ya que registra las tareas diarias de la biblioteca, como los libros nuevos que entran, sus catalogaciones, etc.
 * Funciones: De apoyo a la decisión sería ver que revistas son las menos utilizados y decidir cual no vale mas la pena pagar la suscripción. De memoria organizacional, sería cuando se registran las catalogaciones que se hacen en alma en un periodo de tiempo. Y la coordinación sería el propio prestamos interbibliotecario.
+# T2S1
+## Flujos
+### Flujo 1: Servicio de Consulta al Catálogo Online (Granatensis)
+#### **Nivel técnico**
+* ***Posible problema***: Caída de los servidores del catálogo
+* ***Resultado***: La interfaz no carga o da error 500.
+#### **Nivel semántico**
+* ***Posible fallo***: Mostrar a los usuarios el registro bibliográfico en formato MARC directamente, en vez de mostrarlo de forma mas amigable para cualquier usuario.
+* ***Resultado***: El usuario le costara encontrar de manera sencilla la información que busca, por lo que no querrá utilizar mas el catalogo.
+#### **Nivel efectivo**:
+* ***Decisión o comportamiento del usuario***: No utilizar el catalogo, ya sea por que el catalogo se caiga constantemente o porque sea difícil de usar.
+## Inventario de documentación disponible por dimensión
+| Dimensión | Hay datos reales (sí/no) | Fuente | 
+| :--- | :---: | :--- | 
+| Calidad del Sistema (System Quality) | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Normativa de Recursos Informáticos (CSIRC) y Normas complementarias (Colegio Máximo / Bibliomaker) | 
+| Calidad de la Información (Information Quality) | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Criterios de Aceptación de Donaciones y Reglamento de la BUG (NCG158/2) | 
+| Calidad del Servicio (Service Quality) | *Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Código Ético de la BUG y Reglamento / Derechos de Personas Usuarias | 
+| Uso / Intención de Uso (Use / Intention to Use) | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Guía de Préstamo de la BUG y Normas de uso de instalaciones/equipos | 
+| Satisfacción del Usuario (User Satisfaction) | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026) y Reglamento de la BUG (Gestión de Quejas y Sugerencias) |
+
+
 
  
