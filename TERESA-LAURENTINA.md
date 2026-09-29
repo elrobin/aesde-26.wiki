@@ -90,5 +90,38 @@ Tabla de dimensiones D&M
 | Impacto individual (Individual Impact) | No | No hay datos sobre cambios en competencias informacionales o rendimiento académico. |
 | Impacto organizacional (Organizational Impact) | Sí (parcial) | Memoria anual: indicadores de apoyo a docencia/investigación y uso de colecciones (indirectos). |
 
+29-9
+
+Parte 1 — TQM en la Biblioteca del Colegio Máximo
+
+Principios de TQM ya visibles:
+
+Orientación al cliente/usuario: La biblioteca presta servicio a dos comunidades claramente diferenciadas (Comunicación y Documentación; Odontología) y adapta recursos y formación a sus necesidades específicas.
+
+Mejora continua: La BUG publica anuarios anuales con datos, ejes estratégicos y acciones de mejora (p. ej., “Eje 6: Mejora continua para la excelencia del servicio”), lo que encaja con el ciclo PDCA de TQM.
+
+Gestión basada en datos: Los anuarios incluyen estadísticas de uso, formación, colecciones, presupuesto, etc., que permiten tomar decisiones y evaluar el impacto.
+Formación y desarrollo del personal: Hay un plan continuo de formación del personal bibliotecario (accesibilidad, atención al usuario, gestión documental, etc.), coherente con TQM.
+
+Liderazgo y planificación estratégica: La biblioteca cuenta con una Nueva Estrategia participativa a 8 años y ejes estratégicos definidos.
+
+Principios de TQM con poca o nula evidencia:
+
+    Implicación de todo el personal: No se explicita cómo se involucra a todo el personal en la definición y mejora de procesos.
+
+Relaciones con proveedores externos: No se detallan políticas de gestión de proveedores más allá de la suscripción de recursos.
+Gestión por procesos: No hay descripción pública de mapas de procesos o indicadores de proceso específicos del Colegio Máximo.
+
+Cultura de calidad compartida: No se menciona explícitamente una cultura de calidad transversal en esta biblioteca concreta.
+
+Parte 2 — Reclasificación de datos objetivos según Wang & Strong
+| Dimensión | ¿Hay datos reales que la respalden? | Fuente |
+|----------|--------------------------------------|--------|
+| [Intrínseca](ca://s?q=Explicar_dimensi%C3%B3n_intr%C3%ADnseca_de_la_calidad_del_dato) (exactitud, objetividad, credibilidad) | Sí (parcialmente) | Anuarios BUG (datos estadísticos oficiales) |
+| [Contextual](ca://s?q=Explicar_dimensi%C3%B3n_contextual_de_la_calidad_del_dato) (relevancia, completitud, actualidad) | Sí | Anuarios BUG (datos por año y por centro: “Colegio Máximo: 631 visitantes, 1,82%” en 2023) |
+| [Representacional](ca://s?q=Explicar_dimensi%C3%B3n_representacional_de_la_calidad_del_dato) (interpretabilidad, consistencia) | Sí | Anuarios BUG (tablas, gráficos, definiciones claras) |
+| [Accesibilidad](ca://s?q=Explicar_dimensi%C3%B3n_de_accesibilidad_en_calidad_de_datos) (disponibilidad de acceso) | Sí | Web Biblioteca UGR (PDFs de anuarios disponibles públicamente) |
+
+
 
 
