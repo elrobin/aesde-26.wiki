@@ -37,6 +37,28 @@
 | Calidad del Servicio (Service Quality) | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Código Ético de la BUG y Reglamento / Derechos de Personas Usuarias | 
 | Uso / Intención de Uso (Use / Intention to Use) | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Guía de Préstamo de la BUG y Normas de uso de instalaciones/equipos | 
 | Satisfacción del Usuario (User Satisfaction) | Sí | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026) y Reglamento de la BUG (Gestión de Quejas y Sugerencias) |
+# T2S2
+## Etapas que se conocen
+### Orientación al cliente/usuario
+Se reconoce ya que la Biblioteca del Colegio Máximo, pone novedades bibliográficas según lo pedido por alumnos, profesores y/o investigadores, además de poner formación para estos mismos.
+### Mejora continua 
+Se sabe gracias a la memoria anual de toda la universidad que pública la Secretaría General de la Universidad de Granada. Antes de 2021, la Biblioteca de la UGR publicaba uno propio.
+### Gestión basada en hechos
+No se sabe por los documentos, pero si por lógica, ya que si hay una memoria anual donde se recogen los datos de la Biblioteca de la UGR y de las que las conforman, pues esos datos se utilizaran para tomar decisiones el año siguiente según los datos recogidos.
+## Etapas que no se conocen
+### Implicación de todo el personal
+No podemos saber atreves de los documentos publicados la implicación de todo el personal de la biblioteca.
+### Enfoque basado en procesos
+La Biblioteca del Colegio Máximo no tiene documentos para saber que procesos los desarrollan ellos y que procesos vienen de la Biblioteca de la UGR.
+### Relaciones mutuamente beneficiosas
+No podemos saber que proveedores maneja exclusivamente la Biblioteca del Colegio Máximo por lo que no podemos saber la calidad de estos ni la relación que tienen con la biblioteca.
+## Clasificación según las 4 dimensiones de Wang & Strong.
+| Dimensión | Hay datos reales que la respalden (sí/no) | Fuente |
+| :--- | :---: | :--- |
+| **Calidad Intrínseca** (*Intrinsic DQ*) | **Sí** | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Criterios de Aceptación de Donaciones y Código Ético de la BUG |
+| **Calidad Contextual** (*Contextual DQ*) | **Sí** | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Estrategia BUG 2024–2031 y Reglamento de la BUG (NCG158/2) |
+| **Calidad Representacional** (*Representational DQ*) | **Sí** | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026) y Reglamento de la BUG (NCG158/2) |
+| **Calidad de Accesibilidad** (*Accessibility DQ*) | **Sí** | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Normativa de Recursos Informáticos (CSIRC) y Guía de Préstamo / Protección de Datos |
 
 
 
