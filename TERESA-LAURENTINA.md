@@ -101,13 +101,14 @@ Orientación al cliente/usuario: La biblioteca presta servicio a dos comunidades
 Mejora continua: La BUG publica anuarios anuales con datos, ejes estratégicos y acciones de mejora (p. ej., “Eje 6: Mejora continua para la excelencia del servicio”), lo que encaja con el ciclo PDCA de TQM.
 
 Gestión basada en datos: Los anuarios incluyen estadísticas de uso, formación, colecciones, presupuesto, etc., que permiten tomar decisiones y evaluar el impacto.
+
 Formación y desarrollo del personal: Hay un plan continuo de formación del personal bibliotecario (accesibilidad, atención al usuario, gestión documental, etc.), coherente con TQM.
 
 Liderazgo y planificación estratégica: La biblioteca cuenta con una Nueva Estrategia participativa a 8 años y ejes estratégicos definidos.
 
 Principios de TQM con poca o nula evidencia:
 
-    Implicación de todo el personal: No se explicita cómo se involucra a todo el personal en la definición y mejora de procesos.
+Implicación de todo el personal: No se explicita cómo se involucra a todo el personal en la definición y mejora de procesos.
 
 Relaciones con proveedores externos: No se detallan políticas de gestión de proveedores más allá de la suscripción de recursos.
 Gestión por procesos: No hay descripción pública de mapas de procesos o indicadores de proceso específicos del Colegio Máximo.
