@@ -79,3 +79,29 @@ Un mismo sistema puede cubrir varios tipos a la vez; en este caso el peso princi
 | **Uso** | **No** *(solo autodeclarado)* | LibQual+ 2025-26, apdo. 5.19 (F1) |
 | **Satisfacción del usuario** | **Sí** | LibQual+ 2025-26, apdo. 5.19 (y 2024-25) |
 | **Beneficios netos** | **No** | — |
+------------------------------------------------------------------------------------------------------------------------------------
+# Parte 1 — Situar el caso en el marco TQM
+-**Principios de TQM :**
+**Lo que ya se reconoce:**
+ 
+- **Orientación al usuario.** Odontología tiene clasificación propia distinta de la CDU.
+- **Medición de la satisfacción.** Encuesta LibQual+ periódica, con serie desde 2011-12.
+- **Mejora continua (parcial).** Hay datos comparables año a año, pero sigue sin verse una acción concreta derivada de ellos.
+- **Cierre del ciclo de mejora (nuevo).** El Reglamento de la BUG contempla un procedimiento de Gestión de Quejas y Sugerencias, lo que es evidencia de un canal formal para tratar los problemas detectados, aunque no hay constancia de su uso real en el Colegio Máximo.
+- **Liderazgo y política de calidad (parcial, nuevo).** Existe un Código Ético de la BUG y un Reglamento general, pero son documentos de toda la Biblioteca Universitaria, no una política de calidad propia de este centro.
+**Lo que sigue faltando o sin evidencia específica del Colegio Máximo:**
+ 
+- **Implicación del personal.** Sigue sin haber datos sobre si el personal participa en la mejora del servicio.
+- **Relaciones con proveedores.** Los Criterios de Aceptación de Donaciones regulan solo un tipo de "proveedor" (donantes), no proveedores de equipamiento, mantenimiento o editoriales.
+- **Enfoque en procesos propio del centro.** La Normativa CSIRC y la Guía de Préstamo documentan procedimientos generales de la UGR, pero no indicadores de proceso (tiempos, errores) propios de esta biblioteca.
+
+| Principio | Evidencia | Fuente |
+| :--- | :--- | :--- |
+| **Orientación al usuario** | Odontología tiene clasificación propia distinta de la CDU que usa el resto del fondo | Ficha oficial (Estructura, equipamiento y fondos) |
+| **Medición de la satisfacción** | Encuesta periódica, con serie histórica desde 2011-12 | LibQual+ (SECABA-Lab 2025-2026) |
+| **Mejora continua** *(parcial)* | Hay datos comparables año a año, pero no consta ninguna acción tomada a partir de ellos | LibQual+ (SECABA-Lab 2025-2026) |
+| **Cierre del ciclo de mejora** *(parcial)* | Existe un procedimiento formal de Gestión de Quejas y Sugerencias, sin constancia de su uso real en este centro | Reglamento de la BUG |
+| **Liderazgo y política de calidad** *(parcial)* | Existe un Código Ético y un Reglamento general, pero son de toda la BUG, no propios de este centro | Código Ético de la BUG; Reglamento de la BUG (NCG158/2) |
+| **Implicación del personal** | Sin datos sobre si el personal participa en la mejora del servicio | — |
+| **Relaciones con proveedores** | Los Criterios de Aceptación de Donaciones regulan solo un tipo de proveedor (donantes) | Criterios de Aceptación de Donaciones |
+| **Enfoque en procesos propio del centro** | Documentan procedimientos generales de la UGR, pero no indicadores propios de esta biblioteca | Normativa CSIRC; Guía de Préstamo de la BUG |
