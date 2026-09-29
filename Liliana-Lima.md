@@ -124,3 +124,23 @@ Sobre el ámbito y la cobertura temática de la información del fondo:
  (Fuente: «Estructura, equipamiento y fondos de la Biblioteca del Colegio Máximo (2).pdf», pág. 1)
 
 **línea de comandos utilizada:** https://notebook.google.com/notebook/05e42020-6e24-4598-8b79-bad8796db296
+
+# Aula: Gestión de la calidad
+
+## Ejercicio 1
+
+El principio TQM se reconoce en la biblioteca: Precisamente el principio de esforzarse por la mejora continua (el ciclo PDCA de Deming): algo que me llamó la atención en una de mis primeras visitas al sitio web de la biblioteca es la práctica formal de preparar memorias e informes periódicos que permiten auditar los recursos, revisar el funcionamiento del centro, así como planificar acciones de mantenimiento o actualización. La biblioteca también adapta la gestión de sus servicios a las necesidades específicas de sus dos comunidades académicas circundantes, Comunicación y Documentación y Odontología, a través de colecciones especializadas, guías temáticas, bibliografía recomendada y herramientas documentales adaptadas, como la clasificación ad hoc para los fondos de Odontología. También se incluye la estructuración de flujos de formas y trabajo interconectado, el ensamblaje en Granatensis, los préstamos y la gestión de espacios tecnológicos como Bibliomaker.
+
+El principio TQM no se reconoce en la biblioteca:  Existe una falta de datos objetivos e indicadores sobre el rendimiento del servicio y la satisfacción del usuario, por lo que las decisiones se basan principalmente en descripciones de la infraestructura. No se documentan también mecanismos de control de calidad ni acuerdos de nivel de servicio (SLA) con proveedores externos.
+
+## Ejercicio 2
+
+| Dimensión | Hay datos reales que la respalden (sí/no) | Datos en si|
+|---|---|---|
+| **Calidad intrínseca** | sí | Ficha oficial con datos exactos, credibilidad institucional y objetividad sobre la superficie (489 m²), puestos de consulta (170) y ordenadores de trabajo (63). |
+| **Calidad contextual** | sí | Ficha oficial y Biblioguías. Selección completa de materias temáticas ajustadas a las necesidades docentes e investigadoras de las facultades de Comunicación, Documentación y Odontología. |
+| **Calidad representacional** | sí | Ficha oficial con descripción concisa, consistente y estandarizada de los formatos de organización del acervo: Clasificación Decimal Universal (CDU), orden alfabético para revistas y sistema Ad Hoc para Odontología. |
+| **Calidad de accesibilidad** | no | Inexistencia de registros objetivos sobre la facilidad y velocidad de acceso técnico al catálogo, disponibilidad efectiva de los servidores o métricas de seguridad del sistema. |
+| **Calidad percibida ** | sí | Se mide utilizando el modelo LibQual+, como se sugirió en clase.|
+
+* La calidad de la accesibilidad carece de datos reales o indicadores objetivos. A diferencia de la calidad intrínseca, contextual y representacional, existe una falta de información sobre la accesibilidad técnica y la experiencia del usuario en este campo específico.
