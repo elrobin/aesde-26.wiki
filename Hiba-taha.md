@@ -200,11 +200,9 @@ No se menciona nada sobre:
 
 Parte 2 — Reclasificar los datos objetivos según Wang & Strong
 
-<head></head>
-Dimensión de Wang & Strong | ¿Hay datos reales que la respalden? | Fuente
--- | -- | --
-Calidad intrínseca (exactitud, fiabilidad de la información) | Sí | Ficha oficial de la biblioteca, catálogo y documentación institucional.
-Calidad contextual (utilidad para los usuarios, relevancia, cantidad de recursos) | Sí | Estadísticas de uso, préstamos, consultas y memorias anuales.
-Calidad representacional (información bien presentada y comprensible) | Sí | Sitio web de la biblioteca, catálogo en línea y documentos informativos.
-Calidad de accesibilidad (facilidad de acceso y disponibilidad de la información) | Sí | Horarios, servicios digitales, acceso al catálogo y recursos electrónicos.
-
+| Dimensión de Wang & Strong | ¿Hay datos reales que la respalden? | Fuente |
+|---------------------------|-------------------------------------|---------|
+| Calidad intrínseca | Sí | Ficha oficial de la biblioteca, catálogo y documentación institucional. |
+| Calidad contextual | Sí | Memorias anuales, estadísticas de préstamos, consultas y uso de los servicios. |
+| Calidad representacional | Sí | Página web de la biblioteca, catálogo online y materiales informativos. |
+| Calidad de accesibilidad | Sí | Información sobre horarios, acceso al catálogo, servicios digitales y recursos electrónicos. |
