@@ -42,7 +42,7 @@ La publicación 2 Linguarum Arena: Revista del Programa de Doctorado en Didácti
 
 # Aula Tipos y funciones de los sistemas de información
 
-**Servicios: **
+**Servicios:**
 
 
 Préstamo - El servicio de préstamo permite llevarte documentos y dispositivos de la biblioteca por tiempo limitado. Puedes solicitar materiales de tu propia facultad, de otros campus de la UGR, de otras universidades andaluzas (CBUA) o externas. Las renovaciones son automáticas si no hay reservas previas de otros usuarios. Las devoluciones se realizan en la biblioteca de origen o buzones, y las sanciones por retraso pueden sustituirse donando material escolar (Sanción Solidaria).
@@ -62,7 +62,7 @@ Formación - La biblioteca ofrece una programación anual de cursos y talleres, 
 
 * ESS (Nivel ejecutivo): A través de paneles globales, la Dirección de la biblioteca o el Rectorado ven el rendimiento de todas las facultades de un vistazo. Esto les sirve para decisiones estratégicas a largo plazo, como repartir el presupuesto anual.
 
-**Funciones: **
+**Funciones:**
 
 
 * Apoyo a la decisión: Ampliación de horarios y salas de estudio, el sistema de la biblioteca registra los datos de acceso (cuánta gente entra por los tornos) y los picos de mayor ocupación a lo largo del año. Con esos informes, la dirección decide de forma objetiva qué semanas exactas de enero o junio deben abrir la biblioteca los fines de semana o en horario nocturno, y cuánto personal de seguridad extra hace falta. 
@@ -141,6 +141,6 @@ El principio TQM no se reconoce en la biblioteca:  Existe una falta de datos obj
 | **Calidad contextual** | sí | Ficha oficial y Biblioguías. Selección completa de materias temáticas ajustadas a las necesidades docentes e investigadoras de las facultades de Comunicación, Documentación y Odontología. |
 | **Calidad representacional** | sí | Ficha oficial con descripción concisa, consistente y estandarizada de los formatos de organización del acervo: Clasificación Decimal Universal (CDU), orden alfabético para revistas y sistema Ad Hoc para Odontología. |
 | **Calidad de accesibilidad** | no | Inexistencia de registros objetivos sobre la facilidad y velocidad de acceso técnico al catálogo, disponibilidad efectiva de los servidores o métricas de seguridad del sistema. |
-| **Calidad percibida ** | sí | Se mide utilizando el modelo LibQual+, como se sugirió en clase.|
+| **Calidad percibida** | sí | Se mide utilizando el modelo LibQual+, como se sugirió en clase.|
 
 * La calidad de la accesibilidad carece de datos reales o indicadores objetivos. A diferencia de la calidad intrínseca, contextual y representacional, existe una falta de información sobre la accesibilidad técnica y la experiencia del usuario en este campo específico.
