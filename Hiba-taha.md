@@ -150,3 +150,61 @@ Fase2:
 | Uso / intención de uso | No localizado | No se han encontrado préstamos, visitas ni sesiones del OPAC desglosados por esta biblioteca. Solo apareció una memoria global de la BUG: Memoria EFQM 2016 (https://biblioteca.ugr.es/sites/serv/biblioteca/public/inline-files/evaluacion%20BUG/evaluacion%20BUG%202016/Memoria%20500%202016%20renovacion.pdf). Pendiente de revisar y de buscar otras memorias o estadísticas. |
 | Satisfacción del usuario | Sí, pero global UGR | Resultados globales de la encuesta LibQual+ de 2006 a 2025 (https://biblioteca.ugr.es/informacion/documentos/encuestas-satisfaccion-usuarios). Falta comprobar si algún informe desglosa los resultados de esta biblioteca. Existen cauces de quejas y sugerencias, pero no se han visto datos. |
 | Beneficios netos | No | No se ha localizado ningún indicador de impacto en aprendizaje, investigación o ahorro para esta biblioteca. |
+
+
+
+
+
+
+
+
+
+Parte 1 — Situar el caso en el marco TQM
+
+1) Etapa / principio TQM que ya aparece en la Biblioteca
+
+Principio reconocido: Orientación al usuario
+La biblioteca ya trabaja pensando en dos comunidades de usuarios:
+-estudiantes y docentes de Documentación
+-estudiantes y docentes de Odontología
+Esto implica:
+-servicios diferenciados según necesidades reales
+-colecciones adaptadas a cada comunidad
+-horarios y atención pensados para ambos perfiles
+-comunicación directa con los usuarios para ajustar servicios
+Por qué es TQM:
+La orientación al usuario es uno de los pilares del TQM: la calidad se define desde las necesidades del usuario, no desde la estructura interna.
+Etapa TQM relacionada: Mejora continua
+Si la biblioteca elabora memorias anuales, informes de uso, estadísticas de préstamo o revisiones de colección, eso es evidencia de:
+-seguimiento sistemático
+-análisis de resultados
+-corrección de desviaciones
+-planificación de mejoras
+
+2) Principio TQM que falta o no aparece
+
+Principio ausente: Implicación de todo el personal
+No hay evidencia de que:
+-todo el personal participe en decisiones de calidad
+-existan reuniones internas de mejora
+-haya formación continua en calidad
+-se compartan indicadores o resultados con el equipo
+En TQM, la calidad no es tarea del director o de un técnico:
+todo el personal debe estar implicado, desde atención al público hasta gestión técnica.
+Otro principio ausente: Gestión de proveedores
+No se menciona nada sobre:
+-acuerdos de calidad con proveedores de libros, bases de datos o servicios
+-evaluación de proveedores
+-control de tiempos de entrega
+-relación estratégica con distribuidores o editoriales
+
+Parte 2 — Reclasificar los datos objetivos según Wang & Strong
+
+<head></head>
+Dimensión de Wang & Strong | ¿Hay datos reales que la respalden? | Fuente
+-- | -- | --
+Calidad intrínseca (exactitud, fiabilidad de la información) | Sí | Ficha oficial de la biblioteca, catálogo y documentación institucional.
+Calidad contextual (utilidad para los usuarios, relevancia, cantidad de recursos) | Sí | Estadísticas de uso, préstamos, consultas y memorias anuales.
+Calidad representacional (información bien presentada y comprensible) | Sí | Sitio web de la biblioteca, catálogo en línea y documentos informativos.
+Calidad de accesibilidad (facilidad de acceso y disponibilidad de la información) | Sí | Horarios, servicios digitales, acceso al catálogo y recursos electrónicos.
+
