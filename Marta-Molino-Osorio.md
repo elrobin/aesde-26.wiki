@@ -59,7 +59,17 @@ No podemos saber que proveedores maneja exclusivamente la Biblioteca del Colegio
 | **Calidad Contextual** (*Contextual DQ*) | **Sí** | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Estrategia BUG 2024–2031 y Reglamento de la BUG (NCG158/2) |
 | **Calidad Representacional** (*Representational DQ*) | **Sí** | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026) y Reglamento de la BUG (NCG158/2) |
 | **Calidad de Accesibilidad** (*Accessibility DQ*) | **Sí** | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Normativa de Recursos Informáticos (CSIRC) y Guía de Préstamo / Protección de Datos |
+# T3S3
+## Íteams
+**Ítem 1 (** **Affect of Service** **)**: *«El personal de la biblioteca muestra buena disposición y la competencia necesaria para resolver mis consultas de información.»* — **Escala:** 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo)
+**Ítem 2 (Basado en** **Gestión basada en hechos** **)**: *«Percibo que la biblioteca toma en consideración las sugerencias y necesidades expuestas por los usuarios para implementar mejoras reales en sus servicios e instalaciones.»* — **Escala:** 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo)
+* **Ítem 4 (Basado en** **Relaciones mutuamente beneficiosas / Mantenimiento y Proveedores** **)**
+&gt; *«El equipamiento tecnológico y las infraestructuras físicas del centro (ordenadores, conectividad WiFi, climatización e iluminación) se mantienen en óptimo estado de funcionamiento.»*—**Escala:** 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo)
 
+Todos los items son en común ya que en estas cuestiones no creo que haya tanta diferencia para la comunidad de Odontología, como la de Comunicación y Documentación, ya que son cosas básicas que debería tener en correcto funcionamiento cualquier biblioteca.
+
+## ¿Por qué elegisteis esas dimensiones y no otras, dado lo que sabéis del caso?
+Porque estas son las dimensiones que veo que no se pueden saber con seguridad a partir de los datos dados por los documentos de la Biblioteca UGR, ya que estos incluyen las bibliotecas de todas las facultas, y no cada una por separado. Además creo que son las dimensiones que mas relevancia tiene para los usuarios de la biblioteca, tanto alumnos como profesores.
 
 
  
