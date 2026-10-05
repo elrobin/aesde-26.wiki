@@ -124,6 +124,7 @@ Parte 2 — Reclasificación de datos objetivos según Wang & Strong
 | [Accesibilidad](ca://s?q=Explicar_dimensi%C3%B3n_de_accesibilidad_en_calidad_de_datos) (disponibilidad de acceso) | Sí | Web Biblioteca UGR (PDFs de anuarios disponibles públicamente) |
 
 5-10
+
 Diseño de ítems de encuesta para la Biblioteca del Colegio Máximo
 
 A partir del modelo LibQUAL+, he seleccionado las dimensiones Control de la Información, La Biblioteca como Espacio y Valor Afectivo del Servicio los ítems se responden en una escala Likert de 1 a 9, siguiendo el formato utilizado en el informe de la UGR.
