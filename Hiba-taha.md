@@ -206,3 +206,61 @@ Parte 2 — Reclasificar los datos objetivos según Wang & Strong
 | Calidad contextual | Sí | Memorias anuales, estadísticas de préstamos, consultas y uso de los servicios. |
 | Calidad representacional | Sí | Página web de la biblioteca, catálogo online y materiales informativos. |
 | Calidad de accesibilidad | Sí | Información sobre horarios, acceso al catálogo, servicios digitales y recursos electrónicos. |
+
+
+
+
+
+1. Ítems tipo LibQUAL+ (Biblioteca del Colegio Máximo)
+
+Ítem 1 – Affect of Service
+
+Afirmación:
+ "El personal de la biblioteca resuelve mis dudas de forma clara y eficaz."
+
+Escala: 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo).
+
+Tipo: Común para ambas comunidades.
+
+Justificación: La atención prestada por el personal afecta por igual a estudiantes de Comunicación y Documentación y de Odontología, por lo que puede evaluarse con el mismo ítem.
+
+Ítem 2 – Affect of Service
+
+Afirmación:
+ "Confío en las orientaciones que me proporciona el personal de la biblioteca para encontrar información académica."
+
+Escala: 1 a 9.
+
+Tipo: Diferenciado por comunidad.
+
+Justificación: Los estudiantes de Comunicación y Documentación suelen buscar recursos documentales y bibliográficos, mientras que los de Odontología utilizan con mayor frecuencia recursos científicos y clínicos especializados.
+
+Ítem 3 – Information Control
+
+Afirmación:
+ "Encuentro fácilmente los recursos impresos y digitales que necesito para mis estudios."
+
+Escala: 1 a 9.
+
+Tipo: Común para ambas comunidades.
+
+Justificación: La facilidad para localizar recursos es una función básica de la biblioteca y puede valorarse de forma similar por todos los usuarios.
+
+Ítem 4 – Library as Place
+
+Afirmación:
+ "Los espacios de la biblioteca son adecuados para estudiar y trabajar sin interrupciones."
+
+Escala: 1 a 9.
+
+Tipo: Diferenciado por comunidad.
+
+Justificación: Las necesidades de uso del espacio pueden variar entre ambas titulaciones. Comunicación y Documentación puede requerir más trabajo colaborativo, mientras que Odontología suele demandar espacios de estudio individual y concentración.
+
+2. Decisión sobre el cuestionario
+
+Se propone un cuestionario único con algunos ítems adaptados según la comunidad de usuarios. Esta opción permite comparar los resultados generales de calidad percibida manteniendo preguntas específicas en aquellos aspectos donde existen diferencias de uso entre Comunicación y Documentación y Odontología.
+
+3. Reflexión final
+
+Se han seleccionado las dimensiones Affect of Service, Information Control y Library as Place porque permiten medir aspectos de calidad percibida que no aparecen reflejados en estadísticas o memorias de la biblioteca. Estas dimensiones cubren los principales huecos detectados en la sesión anterior, especialmente la percepción del servicio, la facilidad de acceso a la información y la adecuación de los espacios. De este modo se complementan los datos objetivos con la opinión real de los usuarios.
