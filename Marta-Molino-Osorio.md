@@ -61,10 +61,10 @@ No podemos saber que proveedores maneja exclusivamente la Biblioteca del Colegio
 | **Calidad de Accesibilidad** (*Accessibility DQ*) | **Sí** | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Normativa de Recursos Informáticos (CSIRC) y Guía de Préstamo / Protección de Datos |
 # T3S3
 ## Íteams
-**Ítem 1 (** **Affect of Service** **)**: *«El personal de la biblioteca muestra buena disposición y la competencia necesaria para resolver mis consultas de información.»* — **Escala:** 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo)
-**Ítem 2 (Basado en** **Gestión basada en hechos** **)**: *«Percibo que la biblioteca toma en consideración las sugerencias y necesidades expuestas por los usuarios para implementar mejoras reales en sus servicios e instalaciones.»* — **Escala:** 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo)
-* **Ítem 4 (Basado en** **Relaciones mutuamente beneficiosas / Mantenimiento y Proveedores** **)**
-&gt; *«El equipamiento tecnológico y las infraestructuras físicas del centro (ordenadores, conectividad WiFi, climatización e iluminación) se mantienen en óptimo estado de funcionamiento.»*—**Escala:** 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo)
+* Ítem 1 ( **Affect of Service** ): *«El personal de la biblioteca muestra buena disposición y la competencia necesaria para resolver mis consultas de información.»* .**Escala:** 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo)
+* Ítem 2 (Basado en **Gestión basada en hechos** ): *«Percibo que la biblioteca toma en consideración las sugerencias y necesidades expuestas por los usuarios para implementar mejoras reales en sus servicios e instalaciones.»*. **Escala:** 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo)
+* Ítem 3 (Basado en **Relaciones mutuamente beneficiosas / Mantenimiento y Proveedores** )
+&gt; *«El equipamiento tecnológico y las infraestructuras físicas del centro (ordenadores, conectividad WiFi, climatización e iluminación) se mantienen en óptimo estado de funcionamiento.»*.**Escala:** 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo)
 
 Todos los items son en común ya que en estas cuestiones no creo que haya tanta diferencia para la comunidad de Odontología, como la de Comunicación y Documentación, ya que son cosas básicas que debería tener en correcto funcionamiento cualquier biblioteca.
 
