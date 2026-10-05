@@ -144,3 +144,55 @@ El principio TQM no se reconoce en la biblioteca:  Existe una falta de datos obj
 | **Calidad percibida** | sí | Se mide utilizando el modelo LibQual+, como se sugirió en clase.|
 
 * La calidad de la accesibilidad carece de datos reales o indicadores objetivos. A diferencia de la calidad intrínseca, contextual y representacional, existe una falta de información sobre la accesibilidad técnica y la experiencia del usuario en este campo específico.
+
+# Diseño del instrumento de calidad percibida
+
+Paso 1 — Revisión de las deficiencias de la Sesión 2
+
+Tras la reclasificación de los datos objetivos, la dimensión asociada a la "Calidad de la Accesibilidad" carecía de datos reales que la respaldaran. El diseño de este instrumento se centra en subsanar esta deficiencia midiendo la calidad percibida por el usuario.
+
+Pasos 2 y 3 — Diseño de ítems y decisión de la comunidad
+Los siguientes 4 ítems utilizan una escala del 1 (totalmente en desacuerdo) al 9 (totalmente de acuerdo).
+
+Ítem 1 (Dimensión: Control de la Información)
+
+Pregunta: "El catálogo y los recursos electrónicos de la biblioteca son fáciles de usar y me permiten acceder rápidamente a la información."
+
+Comunidad: General.
+
+Justificación: La accesibilidad técnica a los sistemas de la biblioteca y la facilidad para encontrar información son requisitos universales. Una pregunta común permite medir directamente la deficiencia en la "Calidad de la Accesibilidad" para ambas comunidades simultáneamente.
+
+Ítem 2 (Dimensión: Control de la Información)
+
+Pregunta específica:
+
+Para Comunicación y Documentación: "La biblioteca me proporciona acceso rápido a bases de datos y recursos específicos del área de Comunicación y Documentación."
+
+Para Odontología: «La biblioteca me proporciona acceso rápido a bases de datos y recursos clínicos específicos de Odontología».
+
+Comunidad: Especializada.
+
+Justificación: Las necesidades de uso e información de ambas comunidades son estructuralmente distintas. Una pregunta genérica no permitiría determinar si la colección especializada satisface eficazmente las demandas específicas de cada área.
+
+Ítem 3 (Dimensión: La biblioteca como espacio)
+
+Pregunta específica:
+
+Para Comunicación y Documentación: «La biblioteca ofrece espacios tecnológicos y colaborativos adecuados para el trabajo en grupo y el desarrollo de proyectos».
+
+Para Odontología: «La biblioteca ofrece espacios tranquilos y libres de distracciones, adecuados para el estudio individual y la concentración».
+
+Comunidad: Diferenciada.
+
+Justificación: La cultura de uso del espacio físico es opuesta. Los estudiantes de Odontología buscan silencio para un estudio más concentrado, mientras que la comunidad de Comunicación y Documentación requiere espacios que permitan la interacción y el trabajo práctico en grupo.
+
+Ítem 4 (Dimensión: Impacto del servicio)
+
+Pregunta: «El personal de la biblioteca comprende mis necesidades de búsqueda y me guía eficazmente en el uso de las herramientas disponibles».
+
+Comunidad: General.
+
+Justificación: La competencia, el tacto y la proactividad del personal al apoyar a los estudiantes en su investigación con las herramientas que ofrece la biblioteca se evalúan de la misma manera por cualquier usuario. La necesidad de apoyo humano es una dimensión transversal a todos los cursos.
+
+Paso 4: Reflexión final
+Las dimensiones elegidas se justifican por los análisis de las sesiones anteriores. Se priorizó el Control de la Información para abordar directamente la falta de datos en la "Calidad de la Accesibilidad". Se añadieron la Biblioteca como Lugar y el Impacto del Servicio porque, dadas las distintas culturas de uso de Comunicación/Documentación y Odontología, la calidad percibida solo puede comprenderse realmente midiendo cómo el espacio físico y el apoyo humano se adaptan a estas diferentes necesidades.
