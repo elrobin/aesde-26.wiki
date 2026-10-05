@@ -123,6 +123,20 @@ Parte 2 — Reclasificación de datos objetivos según Wang & Strong
 | [Representacional](ca://s?q=Explicar_dimensi%C3%B3n_representacional_de_la_calidad_del_dato) (interpretabilidad, consistencia) | Sí | Anuarios BUG (tablas, gráficos, definiciones claras) |
 | [Accesibilidad](ca://s?q=Explicar_dimensi%C3%B3n_de_accesibilidad_en_calidad_de_datos) (disponibilidad de acceso) | Sí | Web Biblioteca UGR (PDFs de anuarios disponibles públicamente) |
 
+5-10
+Diseño de ítems de encuesta para la Biblioteca del Colegio Máximo
+
+A partir del modelo LibQUAL+, he seleccionado las dimensiones Control de la Información, La Biblioteca como Espacio y Valor Afectivo del Servicio los ítems se responden en una escala Likert de 1 a 9, siguiendo el formato utilizado en el informe de la UGR.
+| Dimensión | Ítem | Aplicación | Justificación |
+|---|---|---|---|
+| **Control de la Información** | Puedo localizar fácilmente los recursos de información que necesito para mis estudios o investigaciones en la Biblioteca del Colegio Máximo. | Común a Comunicación y Documentación y Odontología | Es un aspecto relevante para ambos colectivos y permite comparar sus percepciones sobre el acceso y localización de la información. |
+| **Control de la Información** | Los recursos digitales y las bases de datos disponibles a través de la Biblioteca del Colegio Máximo responden a mis necesidades de información. | Común a ambos colectivos | La formulación permite valorar las necesidades de información de los dos grupos utilizando el mismo criterio y detectar posibles diferencias posteriormente. |
+| **La Biblioteca como Espacio** | Los espacios de la Biblioteca del Colegio Máximo son adecuados para las actividades de estudio y trabajo que realizo habitualmente. | Común a ambos colectivos | Permite valorar la adecuación de los espacios sin presuponer un uso concreto y facilita la comparación entre Comunicación y Documentación y Odontología. |
+| **Valor Afectivo del Servicio** | Cuando necesito ayuda relacionada con la biblioteca, el personal comprende mis necesidades y me orienta de manera adecuada. | Común a ambos colectivos | Recoge la percepción del trato y la atención del personal, un aspecto incluido en la dimensión de Valor Afectivo del Servicio del modelo LibQUAL+. |
+
+Reflexión
+
+Se han priorizado principalmente las dimensiones Control de la Información y La Biblioteca como Espacio, ya que permiten conocer la percepción de los usuarios sobre aspectos que no pueden valorarse únicamente mediante datos objetivos también se ha incluido Valor Afectivo del Servicio para recoger la experiencia de los usuarios con el personal de la biblioteca se ha optado por formular los ítems de manera común para ambos colectivos, de modo que posteriormente puedan compararse las respuestas de Comunicación y Documentación y Odontología.
 
 
 
