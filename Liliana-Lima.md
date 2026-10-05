@@ -147,11 +147,11 @@ El principio TQM no se reconoce en la biblioteca:  Existe una falta de datos obj
 
 # Diseño del instrumento de calidad percibida
 
-**Paso 1 — Revisión de brechas en la Sesión 2 **
+**Paso 1 — Revisión de brechas en la Sesión 2**
 
 La dimensión asociada a “Calidad de Accesibilidad” quedó sin datos reales que la respalden. El diseño de este instrumento se enfoca en cubrir este vacío utilizando las categorías e ítems oficiales del modelo LibQUAL+ aplicado específicamente a la Biblioteca del Colegio Máximo (Documentación y Odontología). 
 
-**Paso 2 y 3 — Diseño de elementos y Decisión por parte de la comunidad **
+**Paso 2 y 3 — Diseño de elementos y Decisión por parte de la comunidad**
 
 ## CUESTIONARIO 
 
