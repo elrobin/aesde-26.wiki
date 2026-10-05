@@ -80,28 +80,444 @@ Un mismo sistema puede cubrir varios tipos a la vez; en este caso el peso princi
 | **Satisfacción del usuario** | **Sí** | LibQual+ 2025-26, apdo. 5.19 (y 2024-25) |
 | **Beneficios netos** | **No** | — |
 ------------------------------------------------------------------------------------------------------------------------------------
-# Parte 1 — Situar el caso en el marco TQM
--**Principios de TQM :**
-**Lo que ya se reconoce:**
- 
-- **Orientación al usuario.** Odontología tiene clasificación propia distinta de la CDU.
-- **Medición de la satisfacción.** Encuesta LibQual+ periódica, con serie desde 2011-12.
-- **Mejora continua (parcial).** Hay datos comparables año a año, pero sigue sin verse una acción concreta derivada de ellos.
-- **Cierre del ciclo de mejora (nuevo).** El Reglamento de la BUG contempla un procedimiento de Gestión de Quejas y Sugerencias, lo que es evidencia de un canal formal para tratar los problemas detectados, aunque no hay constancia de su uso real en el Colegio Máximo.
-- **Liderazgo y política de calidad (parcial, nuevo).** Existe un Código Ético de la BUG y un Reglamento general, pero son documentos de toda la Biblioteca Universitaria, no una política de calidad propia de este centro.
-**Lo que sigue faltando o sin evidencia específica del Colegio Máximo:**
- 
-- **Implicación del personal.** Sigue sin haber datos sobre si el personal participa en la mejora del servicio.
-- **Relaciones con proveedores.** Los Criterios de Aceptación de Donaciones regulan solo un tipo de "proveedor" (donantes), no proveedores de equipamiento, mantenimiento o editoriales.
-- **Enfoque en procesos propio del centro.** La Normativa CSIRC y la Guía de Préstamo documentan procedimientos generales de la UGR, pero no indicadores de proceso (tiempos, errores) propios de esta biblioteca.
+# 1. Servicios de la Biblioteca del Colegio Máximo
 
-| Principio | Evidencia | Fuente |
-| :--- | :--- | :--- |
-| **Orientación al usuario** | Odontología tiene clasificación propia distinta de la CDU que usa el resto del fondo | Ficha oficial (Estructura, equipamiento y fondos) |
-| **Medición de la satisfacción** | Encuesta periódica, con serie histórica desde 2011-12 | LibQual+ (SECABA-Lab 2025-2026) |
-| **Mejora continua** *(parcial)* | Hay datos comparables año a año, pero no consta ninguna acción tomada a partir de ellos | LibQual+ (SECABA-Lab 2025-2026) |
-| **Cierre del ciclo de mejora** *(parcial)* | Existe un procedimiento formal de Gestión de Quejas y Sugerencias, sin constancia de su uso real en este centro | Reglamento de la BUG |
-| **Liderazgo y política de calidad** *(parcial)* | Existe un Código Ético y un Reglamento general, pero son de toda la BUG, no propios de este centro | Código Ético de la BUG; Reglamento de la BUG (NCG158/2) |
-| **Implicación del personal** | Sin datos sobre si el personal participa en la mejora del servicio | — |
-| **Relaciones con proveedores** | Los Criterios de Aceptación de Donaciones regulan solo un tipo de proveedor (donantes) | Criterios de Aceptación de Donaciones |
-| **Enfoque en procesos propio del centro** | Documentan procedimientos generales de la UGR, pero no indicadores propios de esta biblioteca | Normativa CSIRC; Guía de Préstamo de la BUG |
+## Préstamo
+
+Permite llevarse libros y otros materiales fuera de la biblioteca por un tiempo limitado.
+
+Incluye:
+
+- Renovaciones automáticas.
+- Reservas.
+- Préstamo intercampus con el resto de bibliotecas del Campus de Cartuja:
+  - Psicología.
+  - Económicas.
+  - Farmacia.
+  - Filosofía y Letras.
+  - Ciencias de la Educación.
+- Préstamo CBUA con otras nueve universidades andaluzas a través del catálogo colectivo CatCBUA.
+- Préstamo interbibliotecario para documentos que la UGR no posee.
+- Programa de Sanción Solidaria, que permite sustituir las penalizaciones por retraso mediante entrega de material escolar.
+
+## Consulta y Referencia
+
+Incluye:
+
+- Punto de información presencial.
+- Acceso a recursos electrónicos mediante cuenta @ugr.es o VPN.
+- Biblioguía propia del Colegio Máximo orientada a Información y Documentación y Odontología.
+- Bibliografía recomendada por asignatura mediante Leganto.
+- Puestos de lectura en sala.
+
+La Biblioteca Universitaria de Granada dispone de un total de **5.433 puestos de lectura** distribuidos entre todos sus centros.
+
+## Formación
+
+La biblioteca ofrece:
+
+- Cursos para aprender a utilizar el catálogo.
+- Formación en bases de datos.
+- Formación en recursos electrónicos.
+- Modalidades presenciales y virtuales mediante eCampus.
+- Posibilidad de solicitar cursos a la carta.
+
+---
+
+# 2. Tipo de sistema
+
+La biblioteca utiliza el mismo sistema integrado de gestión que toda la Biblioteca Universitaria de Granada:
+
+- **Ex Libris Alma** como sistema de gestión bibliotecaria.
+- **Primo** como interfaz de descubrimiento para los usuarios.
+- Ambos integrados en el catálogo **GRANATENSIS**.
+
+Este sistema forma parte de la infraestructura tecnológica del **CBUA (Consorcio de Bibliotecas Universitarias de Andalucía)** y fue implantado en la UGR en noviembre de 2018, sustituyendo al sistema anterior **Millennium**, utilizado desde 2001-2002.
+
+## Clasificación del sistema
+
+### TPS (Transaction Processing System)
+
+Es la función principal del sistema.
+
+Permite gestionar operaciones rutinarias y de gran volumen, como:
+
+- Registro de préstamos.
+- Devoluciones.
+- Renovaciones.
+- Altas de usuarios.
+
+### MIS / DSS (Management Information System / Decision Support System)
+
+El módulo **Alma Analytics** genera:
+
+- Estadísticas de préstamo.
+- Estadísticas de uso de recursos.
+- Informes para apoyar decisiones de gestión.
+
+Estas estadísticas sirven para:
+
+- Decidir nuevas adquisiciones.
+- Renovar recursos.
+- Dar de baja materiales poco utilizados.
+
+### ESS (Executive Support System)
+
+Las estadísticas generadas también se utilizan para:
+
+- Memorias anuales.
+- Informes institucionales.
+- Información destinada a la dirección de la biblioteca.
+
+Aunque no existe un módulo ejecutivo específico, estas funciones cumplen parcialmente el papel de un ESS.
+
+## Conclusión
+
+Un mismo sistema puede cubrir varios tipos de sistemas de información simultáneamente. En el caso del Colegio Máximo, el peso principal recae en el **TPS**, complementado por funciones de **MIS/DSS** y, en menor medida, de **ESS**.
+
+---
+
+# 3. Funciones
+
+## Apoyo a la decisión
+
+Alma Analytics proporciona estadísticas de:
+
+- Préstamo.
+- Consulta.
+- Uso de recursos.
+
+Estos datos permiten decidir:
+
+- Qué materiales adquirir.
+- Qué recursos electrónicos renovar.
+- Qué fondos retirar.
+
+En el Colegio Máximo esto afecta especialmente a la bibliografía de:
+
+- Información y Documentación.
+- Odontología.
+
+## Memoria organizacional
+
+La biblioteca conserva el conocimiento institucional mediante:
+
+- Reglamento de la BUG.
+- Código Ético.
+- Anuarios.
+- Biblioguía propia del Colegio Máximo.
+
+Estos documentos garantizan la conservación del conocimiento organizativo independientemente de los cambios de personal.
+
+## Coordinación
+
+El sistema permite coordinar servicios entre distintas bibliotecas.
+
+### Préstamo intercampus
+
+Coordina las bibliotecas del Campus de Cartuja.
+
+### Préstamo CBUA
+
+Coordina:
+
+- Usuarios.
+- Fondos documentales.
+- Inventarios.
+
+entre las diez universidades andaluzas que comparten Alma y Primo.
+
+---
+
+# Parte 1. Caracterización de flujos y servicios por nivel
+
+## Flujo 1. Localización y acceso a los documentos en las estanterías
+
+### Nivel técnico
+
+Podrían producirse problemas relacionados con:
+
+- Signaturas deterioradas.
+- Tejuelos ilegibles.
+- Documentos mal colocados.
+- Falta de señalización.
+
+Al tratarse de una colección de acceso libre, un documento mal ubicado equivale prácticamente a un documento perdido.
+
+### Nivel semántico
+
+Aunque el documento esté correctamente colocado, el usuario puede no comprender la organización de la colección porque:
+
+- Conviven dos sistemas de clasificación:
+  - CDU.
+  - Clasificación específica de Odontología.
+- Las revistas se organizan por título y no por materia.
+
+Esto puede dificultar la interpretación de la ubicación de los documentos.
+
+### Nivel efectivo
+
+Este flujo condiciona que el usuario:
+
+- Encuentre la información de forma autónoma.
+- Solicite ayuda al personal.
+- Abandone la búsqueda.
+- Decida volver o no a utilizar la colección.
+
+---
+
+## Flujo 2. Uso de la sala, los puestos de consulta y los ordenadores
+
+### Nivel técnico
+
+Los problemas técnicos pueden afectar a:
+
+- Ordenadores.
+- Red informática.
+- Wifi.
+- Enchufes.
+- Sistemas de impresión.
+
+Durante los periodos de exámenes una incidencia afecta simultáneamente a numerosos usuarios.
+
+### Nivel semántico
+
+El servicio puede funcionar correctamente y, aun así, generar problemas si las normas no se comprenden adecuadamente.
+
+Ejemplos:
+
+- Tiempo máximo de las sesiones de ordenador.
+- Normas de reserva de puestos.
+- Normas de silencio.
+- Diferenciación entre zonas de consulta y zonas de estudio.
+
+### Nivel efectivo
+
+La comprensión y funcionamiento del servicio influyen en:
+
+- Permanencia de los estudiantes.
+- Respeto de las normas.
+- Nivel de utilización.
+- Grado de satisfacción.
+
+---
+
+## Flujo 3. Atención y orientación en el mostrador
+
+### Nivel técnico
+
+Los problemas pueden estar relacionados con:
+
+- Disponibilidad del personal.
+- Cobertura del mostrador.
+- Teléfono.
+- Correo electrónico.
+- Información sobre horarios.
+
+La biblioteca cuenta con una plantilla reducida formada por:
+
+- Una jefa de servicio.
+- Cuatro técnicos.
+
+Por ello, una ausencia puede afectar significativamente la atención.
+
+### Nivel semántico
+
+El usuario puede no comprender la información ofrecida cuando se utilizan expresiones especializadas como:
+
+- "Está en periódicas".
+- "Está en el fondo de Odontología".
+- Signaturas CDU.
+
+También pueden producirse problemas cuando la información publicada no coincide con la práctica real.
+
+### Nivel efectivo
+
+La calidad de la atención condiciona:
+
+- La confianza del usuario.
+- La disposición a volver a solicitar ayuda.
+- El uso de otros servicios de la biblioteca.
+
+Una experiencia negativa puede influir en comportamientos futuros.
+
+---
+
+# Parte 2. Inventario de documentación disponible por dimensión (Modelo DeLone y McLean)
+
+## Caso: Biblioteca del Colegio Máximo
+
+| Dimensión | Hay datos reales | Fuente |
+|------------|------------|------------|
+| Calidad del sistema | No (solo percepción) | LibQual+ 2025-26, apartado 6.19 (CI1, CI2, CI5, CI6); ficha oficial |
+| Calidad de la información | No (solo percepción) | LibQual+ 2025-26, apartado 6.19 (CI3, CI4, CI7, CI8); ficha oficial |
+| Calidad del servicio | Sí (percibida) | LibQual+ 2025-26, apartados 5.19 y 6.19 (AF1-AF9) |
+| Uso | No (autodeclarado) | LibQual+ 2025-26, apartado 5.19 (F1) |
+| Satisfacción del usuario | Sí | LibQual+ 2025-26 y 2024-25 |
+| Beneficios netos | No | No existe documentación disponible |
+
+## Interpretación
+
+La dimensión mejor documentada es la **satisfacción del usuario**, medida mediante LibQual+.
+
+Sin embargo, no existen evidencias objetivas suficientes sobre:
+
+- Calidad técnica del sistema.
+- Calidad objetiva de la información.
+- Uso real del servicio.
+- Beneficios netos generados por la biblioteca.
+
+---
+
+# Parte 3. Situar el caso en el marco TQM
+
+## Principios TQM identificados
+
+### 1. Orientación al usuario
+
+Existe evidencia de adaptación a las necesidades de los usuarios.
+
+#### Evidencia
+
+El fondo de Odontología utiliza una clasificación específica distinta de la CDU utilizada en el resto de la colección.
+
+#### Fuente
+
+Ficha oficial de la biblioteca.
+
+---
+
+### 2. Medición de la satisfacción
+
+Existe una evaluación periódica de la percepción de los usuarios.
+
+#### Evidencia
+
+Encuesta LibQual+ con serie histórica desde el curso 2011-2012.
+
+#### Fuente
+
+LibQual+ (SECABA-Lab 2025-2026).
+
+---
+
+### 3. Mejora continua (parcial)
+
+#### Evidencia
+
+Existen datos comparables entre diferentes años.
+
+No obstante, no se observan acciones concretas derivadas de los resultados obtenidos.
+
+#### Fuente
+
+LibQual+ (SECABA-Lab 2025-2026).
+
+---
+
+### 4. Cierre del ciclo de mejora (parcial)
+
+#### Evidencia
+
+El Reglamento de la BUG contempla un procedimiento formal de Gestión de Quejas y Sugerencias.
+
+Sin embargo, no existe constancia pública de su utilización específica en el Colegio Máximo.
+
+#### Fuente
+
+Reglamento de la BUG.
+
+---
+
+### 5. Liderazgo y política de calidad (parcial)
+
+#### Evidencia
+
+La Biblioteca Universitaria de Granada dispone de:
+
+- Código Ético.
+- Reglamento general.
+
+Sin embargo, no existe una política de calidad específica para el Colegio Máximo.
+
+#### Fuentes
+
+- Código Ético de la BUG.
+- Reglamento de la BUG (NCG158/2).
+
+---
+
+## Aspectos que siguen sin evidencia
+
+### 6. Implicación del personal
+
+#### Evidencia
+
+No se dispone de información que demuestre la participación activa del personal en los procesos de mejora.
+
+#### Fuente
+
+No disponible.
+
+---
+
+### 7. Relaciones con proveedores
+
+#### Evidencia
+
+Los Criterios de Aceptación de Donaciones regulan únicamente la relación con los donantes.
+
+No existen evidencias sobre la gestión de relaciones con:
+
+- Editoriales.
+- Empresas de mantenimiento.
+- Proveedores tecnológicos.
+
+#### Fuente
+
+Criterios de Aceptación de Donaciones.
+
+---
+
+### 8. Enfoque en procesos propio del centro
+
+#### Evidencia
+
+Existen procedimientos generales de la UGR documentados en:
+
+- Normativa CSIRC.
+- Guía de Préstamo de la BUG.
+
+Sin embargo, no se identifican:
+
+- Indicadores propios del centro.
+- Tiempos de respuesta.
+- Tasas de error.
+- Métricas específicas de rendimiento.
+
+#### Fuentes
+
+- Normativa CSIRC.
+- Guía de Préstamo de la BUG.
+
+---
+
+# Conclusión general
+
+La Biblioteca del Colegio Máximo presenta varios elementos vinculados con el modelo de Gestión de la Calidad Total (TQM):
+
+- Orientación al usuario.
+- Medición periódica de la satisfacción.
+- Existencia de mecanismos formales de evaluación.
+- Procedimientos institucionales para la gestión de incidencias y sugerencias.
+
+No obstante, la evidencia disponible muestra una implantación parcial del enfoque TQM, ya que no existen datos suficientes sobre:
+
+- Participación del personal en la mejora continua.
+- Gestión de relaciones con proveedores.
+- Indicadores específicos de procesos.
+- Acciones concretas derivadas de los resultados obtenidos.
+
+Asimismo, desde la perspectiva del modelo de DeLone y McLean, la dimensión mejor documentada es la satisfacción del usuario, mientras que siguen faltando datos objetivos sobre calidad del sistema, calidad de la información, uso real y beneficios netos.
+
+En consecuencia, puede afirmarse que la Biblioteca del Colegio Máximo dispone de una 
