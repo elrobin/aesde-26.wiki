@@ -147,52 +147,60 @@ El principio TQM no se reconoce en la biblioteca:  Existe una falta de datos obj
 
 # Diseño del instrumento de calidad percibida
 
-Paso 1 — Revisión de las deficiencias de la Sesión 2
+**Paso 1 — Revisión de brechas en la Sesión 2 **
 
-Tras la reclasificación de los datos objetivos, la dimensión asociada a la "Calidad de la Accesibilidad" carecía de datos reales que la respaldaran. El diseño de este instrumento se centra en subsanar esta deficiencia midiendo la calidad percibida por el usuario.
+La dimensión asociada a “Calidad de Accesibilidad” quedó sin datos reales que la respalden. El diseño de este instrumento se enfoca en cubrir este vacío utilizando las categorías e ítems oficiales del modelo LibQUAL+ aplicado específicamente a la Biblioteca del Colegio Máximo (Documentación y Odontología). 
 
-Pasos 2 y 3 — Diseño de ítems y decisión de la comunidad
-Los siguientes 4 ítems utilizan una escala del 1 (totalmente en desacuerdo) al 9 (totalmente de acuerdo).
+**Paso 2 y 3 — Diseño de elementos y Decisión por parte de la comunidad **
 
-Ítem 1 (Dimensión: Control de la Información)
+## CUESTIONARIO 
 
-Pregunta: "El catálogo y los recursos electrónicos de la biblioteca son fáciles de usar y me permiten acceder rápidamente a la información."
+Responda a todos los ítems con una escala del 1 (totalmente en desacuerdo) al 9 (totalmente de acuerdo).
 
-Comunidad: General.
+**Ítem 1 (Dimensión: Control de la información) **
 
-Justificación: La accesibilidad técnica a los sistemas de la biblioteca y la facilidad para encontrar información son requisitos universales. Una pregunta común permite medir directamente la deficiencia en la "Calidad de la Accesibilidad" para ambas comunidades simultáneamente.
+Pregunta: "El acceso a recursos electrónicos es factible desde mi casa u oficina". 
 
-Ítem 2 (Dimensión: Control de la Información)
+Respuesta de 1 a 9: ---
 
-Pregunta específica:
+Comunidad: Común. 
 
-Para Comunicación y Documentación: "La biblioteca me proporciona acceso rápido a bases de datos y recursos específicos del área de Comunicación y Documentación."
+Justificación: La accesibilidad técnica remota y el acceso a plataformas en línea son requisitos universales que afectan por igual a todos los usuarios de la institución, sirviendo para medir directamente la brecha estructural en accesibilidad. 
 
-Para Odontología: «La biblioteca me proporciona acceso rápido a bases de datos y recursos clínicos específicos de Odontología».
+**Ítem 2 (Dimensión: Control de la información)**
 
-Comunidad: Especializada.
+Pregunta para Odontología: "Los manuales clínicos y el fondo especializado en Ciencias de la Salud en formato impreso cubren mis necesidades de información."
 
-Justificación: Las necesidades de uso e información de ambas comunidades son estructuralmente distintas. Una pregunta genérica no permitiría determinar si la colección especializada satisface eficazmente las demandas específicas de cada área.
+Pregunta para Comunicación y Documentación: "La bibliografía impresa sobre comunicación, bibliometría y organización del conocimiento cubre mis necesidades de información."
 
-Ítem 3 (Dimensión: La biblioteca como espacio)
-
-Pregunta específica:
-
-Para Comunicación y Documentación: «La biblioteca ofrece espacios tecnológicos y colaborativos adecuados para el trabajo en grupo y el desarrollo de proyectos».
-
-Para Odontología: «La biblioteca ofrece espacios tranquilos y libres de distracciones, adecuados para el estudio individual y la concentración».
+Respuesta de 1 a 9: ---
 
 Comunidad: Diferenciada.
 
-Justificación: La cultura de uso del espacio físico es opuesta. Los estudiantes de Odontología buscan silencio para un estudio más concentrado, mientras que la comunidad de Comunicación y Documentación requiere espacios que permitan la interacción y el trabajo práctico en grupo.
+Justificación: Las necesidades de información del fondo físico son estructuralmente distintas. Las monografías de Odontología tienen una peculiaridad tan marcada que requieren un método de clasificación ad hoc, mientras que Documentación se centra en metodología científica y evaluación de la ciencia. Preguntar por "materiales impresos" de forma genérica impediría detectar si una de las dos colecciones específicas está desactualizada o es insuficiente.
 
-Ítem 4 (Dimensión: Impacto del servicio)
+**Ítem 3 (Dimensión: La Biblioteca como Espacio)**
 
-Pregunta: «El personal de la biblioteca comprende mis necesidades de búsqueda y me guía eficazmente en el uso de las herramientas disponibles».
+Pregunta para Odontología: "La biblioteca dispone de espacios aislados y de silencio absoluto, fundamentales para mi estudio y concentración individual."
 
-Comunidad: General.
+Pregunta para Comunicación y Documentación: "La biblioteca ofrece espacios tecnológicos y zonas colaborativas adecuadas para el desarrollo de mis proyectos en grupo."
 
-Justificación: La competencia, el tacto y la proactividad del personal al apoyar a los estudiantes en su investigación con las herramientas que ofrece la biblioteca se evalúan de la misma manera por cualquier usuario. La necesidad de apoyo humano es una dimensión transversal a todos los cursos.
+Respuesta de 1 a 9: ---
 
-Paso 4: Reflexión final
-Las dimensiones elegidas se justifican por los análisis de las sesiones anteriores. Se priorizó el Control de la Información para abordar directamente la falta de datos en la "Calidad de la Accesibilidad". Se añadieron la Biblioteca como Lugar y el Impacto del Servicio porque, dadas las distintas culturas de uso de Comunicación/Documentación y Odontología, la calidad percibida solo puede comprenderse realmente midiendo cómo el espacio físico y el apoyo humano se adaptan a estas diferentes necesidades.
+Comunidad: Diferenciada.
+
+Justificación: La cultura de uso del espacio físico varía profundamente. Los estudiantes de Odontología tienden a valorar y exigir un entorno libre de distracciones para el estudio intensivo, lo que contrasta radicalmente con la necesidad de interactuar y utilizar infraestructuras tecnológicas para el trabajo práctico en grupo por parte de la comunidad de Comunicación y Documentación. Una pregunta común no mediría la verdadera calidad espacial percibida por cada perfil. 
+
+**Ítem 4 (Dimensión: Valor Afectivo del Servicio) **
+
+Pregunta: “El personal comprende las necesidades de sus usuarios”. 
+
+Respuesta de 1 a 9: ---
+
+Comunidad: Común. 
+
+Justificación: La empatía, la comprensión y la proactividad por parte del personal bibliotecario son habilidades transversales evaluadas de manera idéntica en todos los cursos, lo que refleja la calidad universal del apoyo humano. 
+
+**Paso 4: Reflexión final **
+
+En mi opinión, las dimensiones elegidas se alinean con las métricas del estudio LibQUAL+ indicadas para consulta. Se priorizó el Control de la Información para abordar la falta de datos documentales en la evaluación técnica que identifiqué en la sección 2, ya que es un aspecto crítico para comprender los patrones de comportamiento informativo de los estudiantes al buscar recursos. Además, se incluyeron La Biblioteca como Espacio y el Valor Afectivo del Servicio para evaluar la calidad de la infraestructura física y la efectividad de la interacción humana. Habiendo experimentado la realidad de un estudiante del área de Documentación, que cursó la asignatura de comportamiento informativo el año pasado, reconozco que es evidente que la experiencia del usuario (UX) no se limita a las interfaces del catálogo; también abarca el entorno físico y la empatía en la atención humana. Evaluar estas dimensiones en conjunto es la única manera de capturar con precisión cómo dos comunidades con necesidades de investigación y culturas de estudio tan dispares (Documentación y Comunicación y Odontología) coexisten y se apropian del ecosistema integral del Colégio Máximo.
