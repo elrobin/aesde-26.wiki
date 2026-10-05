@@ -157,7 +157,7 @@ La dimensión asociada a “Calidad de Accesibilidad” quedó sin datos reales 
 
 Responda a todos los ítems con una escala del 1 (totalmente en desacuerdo) al 9 (totalmente de acuerdo).
 
-**Ítem 1 (Dimensión: Control de la información) **
+**Ítem 1 (Dimensión: Control de la información)**
 
 Pregunta: "El acceso a recursos electrónicos es factible desde mi casa u oficina". 
 
@@ -191,7 +191,7 @@ Comunidad: Diferenciada.
 
 Justificación: La cultura de uso del espacio físico varía profundamente. Los estudiantes de Odontología tienden a valorar y exigir un entorno libre de distracciones para el estudio intensivo, lo que contrasta radicalmente con la necesidad de interactuar y utilizar infraestructuras tecnológicas para el trabajo práctico en grupo por parte de la comunidad de Comunicación y Documentación. Una pregunta común no mediría la verdadera calidad espacial percibida por cada perfil. 
 
-**Ítem 4 (Dimensión: Valor Afectivo del Servicio) **
+**Ítem 4 (Dimensión: Valor Afectivo del Servicio)**
 
 Pregunta: “El personal comprende las necesidades de sus usuarios”. 
 
@@ -201,6 +201,6 @@ Comunidad: Común.
 
 Justificación: La empatía, la comprensión y la proactividad por parte del personal bibliotecario son habilidades transversales evaluadas de manera idéntica en todos los cursos, lo que refleja la calidad universal del apoyo humano. 
 
-**Paso 4: Reflexión final **
+**Paso 4: Reflexión final**
 
 En mi opinión, las dimensiones elegidas se alinean con las métricas del estudio LibQUAL+ indicadas para consulta. Se priorizó el Control de la Información para abordar la falta de datos documentales en la evaluación técnica que identifiqué en la sección 2, ya que es un aspecto crítico para comprender los patrones de comportamiento informativo de los estudiantes al buscar recursos. Además, se incluyeron La Biblioteca como Espacio y el Valor Afectivo del Servicio para evaluar la calidad de la infraestructura física y la efectividad de la interacción humana. Habiendo experimentado la realidad de un estudiante del área de Documentación, que cursó la asignatura de comportamiento informativo el año pasado, reconozco que es evidente que la experiencia del usuario (UX) no se limita a las interfaces del catálogo; también abarca el entorno físico y la empatía en la atención humana. Evaluar estas dimensiones en conjunto es la única manera de capturar con precisión cómo dos comunidades con necesidades de investigación y culturas de estudio tan dispares (Documentación y Comunicación y Odontología) coexisten y se apropian del ecosistema integral del Colégio Máximo.
