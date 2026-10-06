@@ -59,7 +59,7 @@ No podemos saber que proveedores maneja exclusivamente la Biblioteca del Colegio
 | **Calidad Contextual** (*Contextual DQ*) | **Sí** | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Estrategia BUG 2024–2031 y Reglamento de la BUG (NCG158/2) |
 | **Calidad Representacional** (*Representational DQ*) | **Sí** | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026) y Reglamento de la BUG (NCG158/2) |
 | **Calidad de Accesibilidad** (*Accessibility DQ*) | **Sí** | Estudio de Calidad LibQUAL (SECABA-Lab 2025-2026), Normativa de Recursos Informáticos (CSIRC) y Guía de Préstamo / Protección de Datos |
-# T3S3
+# T2S3
 ## Íteams
 * Ítem 1 ( **Affect of Service** ): *«El personal de la biblioteca muestra buena disposición y la competencia necesaria para resolver mis consultas de información.»* .**Escala:** 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo)
 * Ítem 2 (Basado en **Gestión basada en hechos** ): *«Percibo que la biblioteca toma en consideración las sugerencias y necesidades expuestas por los usuarios para implementar mejoras reales en sus servicios e instalaciones.»*. **Escala:** 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo)
@@ -70,6 +70,15 @@ Todos los items son en común ya que en estas cuestiones no creo que haya tanta 
 
 ## ¿Por qué elegisteis esas dimensiones y no otras, dado lo que sabéis del caso?
 Porque estas son las dimensiones que veo que no se pueden saber con seguridad a partir de los datos dados por los documentos de la Biblioteca UGR, ya que estos incluyen las bibliotecas de todas las facultas, y no cada una por separado. Además creo que son las dimensiones que mas relevancia tiene para los usuarios de la biblioteca, tanto alumnos como profesores.
-
+# T3S1
+| Principio | Evidencia | Fuente | Nivel (BUG / Colegio Máximo / ambos) | ¿Se aplica o solo se declara? |
+| --- | --- | --- | --- | --- |
+|Enfoque al cliente |Si, porque ahí Encuestas de satisfacción de personas usuarias  |[Página de las encuestas](https://biblioteca.ugr.es/informacion/documentos/encuestas-satisfaccion-usuarios) |Ambos |Se aplica ya que se hace encuestas cada curso escolar |
+|Liderazgo |Si, con la normativa de la BUG, que contienen varios documentos de normas y objetivos |[Normativa de la BUG](https://biblioteca.ugr.es/informacion/documentos/normativa) |BUG |Se declara pero no se tiene un sistema de evaluación única para eso |
+|Compromiso de las personas |No |Ninguna |Ambos |Ni se aplica ni se declara |
+|Enfoque a procesos |No |Ninguna |Ambos |Ni se aplica ni se declara |
+|Mejora |Si, con la memorias académicas y de gestión |[Memorias académicas y de gestión](https://biblioteca.ugr.es/informacion/documentos/memorias) |Ambos, porque la BUG necesita los datos de la Biblioteca Colegio Máximo para hacer la memoria completa |Se aplica, ya que la memoria sirve como sistema de evaluación |
+|Toma de decisiones basada en la evidencia |Si, con las memorias académicas y de gestión ya que son por cada curso escolar y se mira si se ha mejorado o empeorado respecto al curso anterior, ademas de las encuestas cada curso escolar tambien |[Memorias académicas y de gestión](https://biblioteca.ugr.es/informacion/documentos/memorias) [Página de las encuestas](https://biblioteca.ugr.es/informacion/documentos/encuestas-satisfaccion-usuarios)|Ambos |Se aplica ya que puedes ver el cambio de un curso escolar a otro |
+|Gestión de las relaciones |A nivel interno si habra, por el servicio de Adquisiciones, pero a nivel publico no ahí evidencia |Ninguna |Ambos |Por lógica se declarara|
 
  
