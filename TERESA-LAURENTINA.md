@@ -50,6 +50,7 @@ Funciones de los sistemas de información:
 T2S1. Flujos de información y dimensiones del modelo de éxito de los sistemas de información
 
 Análisis de un flujo:
+
 Flujo 1: Solicitud de renovación de un préstamo bibliotecario
 
 Nivel técnico
