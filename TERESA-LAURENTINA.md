@@ -2,7 +2,7 @@ T1S1. Datos, información y flujos de información
 
 Dato real y documento real:
 
-- Dato real: El horario de apertura de la biblioteca, por ejemplo, de 8:30 a 20:30 Es un dato concreto que, sin más contexto, no explica por sí mismo todos los aspectos del funcionamiento de la biblioteca.
+- Dato real: El horario de apertura de la biblioteca, por ejemplo, de 8:30 a 20:30 es un dato concreto que, sin más contexto, no explica por sí mismo todos los aspectos del funcionamiento de la biblioteca.
 - Documento real: Las normas de acceso y utilización de las instalaciones de la Biblioteca del Colegio Máximo este documento recoge información organizada sobre el uso de sus espacios y servicios y cuenta con un soporte digital que permite identificarlo, consultarlo y conservarlo.
 
 ¿Por qué se han seleccionado?
