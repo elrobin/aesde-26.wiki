@@ -39,8 +39,7 @@ Las bases de datos permiten acceder a publicaciones científicas y otros recurso
 
 Tipo de sistema de información:
 
-El sistema de gestión bibliotecaria Alma puede clasificarse principalmente como un sistema de procesamiento de transacciones (TPS), porque permite registrar y gestionar operaciones habituales de la biblioteca.
-Por ejemplo, cuando se incorpora una nueva publicación, se registra su información bibliográfica y se actualizan los datos necesarios para que pueda localizarse y gestionarse también permite administrar operaciones relacionadas con los ejemplares y los préstamos.
+El sistema de gestión bibliotecaria Alma puede clasificarse principalmente como un sistema de procesamiento de transacciones (TPS), porque permite registrar y gestionar operaciones habituales de la biblioteca por ejemplo, cuando se incorpora una nueva publicación, se registra su información bibliográfica y se actualizan los datos necesarios para que pueda localizarse y gestionarse también permite administrar operaciones relacionadas con los ejemplares y los préstamos.
 
 Funciones de los sistemas de información:
 
