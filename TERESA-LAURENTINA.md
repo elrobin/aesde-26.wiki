@@ -54,13 +54,17 @@ Análisis de un flujo:
 Flujo 1: Solicitud de renovación de un préstamo bibliotecario
 
 Nivel técnico
+
 - Posible problema: El sistema de gestión bibliotecaria deja de estar disponible temporalmente.
 - Consecuencia: El usuario no puede acceder a su cuenta ni completar la solicitud de renovación.
+
 Nivel semántico
+
 - Posible problema: El sistema utiliza un mensaje poco claro para indicar que un préstamo no se puede renovar.
 - Consecuencia: El usuario no comprende el motivo del rechazo ni sabe qué pasos debe seguir para solucionar la situación.
 
 Nivel efectivo
+
 - Posible comportamiento del usuario: El estudiante puede acudir presencialmente al mostrador para resolver el problema, abandonar el intento de renovación o devolver el documento sin haber comprendido las instrucciones del sistema.
 
 Inventario de documentación disponible por dimensión:
@@ -79,8 +83,7 @@ Principios sobre los que se dispone de indicios:
 
 Orientación al usuario
 
-La orientación al usuario puede observarse en la disponibilidad de servicios de consulta, formación y acceso a recursos académicos estos servicios buscan responder a las necesidades de estudiantes, docentes e investigadores.
-No obstante, para determinar hasta qué punto se satisfacen esas necesidades, habría que consultar los resultados de las encuestas y las actuaciones realizadas a partir de ellos.
+La orientación al usuario puede observarse en la disponibilidad de servicios de consulta, formación y acceso a recursos académicos estos servicios buscan responder a las necesidades de estudiantes, docentes e investigadores no obstante, para determinar hasta qué punto se satisfacen esas necesidades, habría que consultar los resultados de las encuestas y las actuaciones realizadas a partir de ellos.
 
 Mejora continua
 
@@ -121,21 +124,24 @@ T2S3. Propuesta de indicadores para evaluar la calidad
 Ítem 1. Calidad del servicio — atención al usuario
 
 «Cuando necesito ayuda para localizar información académica, recibo una orientación clara y adecuada por parte del personal de la biblioteca».
+
 Escala: de 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo).
 
 Ítem 2. Gestión de la calidad — mejora basada en las necesidades
 
 «Las dificultades y propuestas comunicadas por los usuarios se tienen en cuenta para introducir cambios en los servicios de la biblioteca».
+
 Escala: de 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo).
 
 Ítem 3. Calidad del sistema — funcionamiento de los recursos tecnológicos
+
 «Las herramientas digitales de la biblioteca, como el catálogo y el acceso a los recursos electrónicos, funcionan correctamente cuando las necesito».
+
 Escala: de 1 (totalmente en desacuerdo) a 9 (totalmente de acuerdo).
 
 ¿Por qué se han seleccionado estas dimensiones?
 
-Se han elegido porque permiten estudiar tres aspectos diferentes de la experiencia de los usuarios: la atención recibida, la capacidad de la organización para introducir mejoras y la fiabilidad de sus herramientas tecnológicas.
-Además, los tres ítems pueden plantearse tanto a estudiantes de Odontología como a estudiantes de Comunicación y Documentación, ya que se refieren a necesidades compartidas por las personas que utilizan una biblioteca universitaria.
+Se han elegido porque permiten estudiar tres aspectos diferentes de la experiencia de los usuarios: la atención recibida, la capacidad de la organización para introducir mejoras y la fiabilidad de sus herramientas tecnológicas además, los tres ítems pueden plantearse tanto a estudiantes de Odontología como a estudiantes de Comunicación y Documentación, ya que se refieren a necesidades compartidas por las personas que utilizan una biblioteca universitaria.
 
 T3S1. Evaluación de los principios de gestión de la calidad
 
