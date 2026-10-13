@@ -285,7 +285,7 @@ URL / Fuente consultada: https://biblioteca.ugr.es/servicios/prestamo (e documen
 | **Gestión de las relaciones** | Diseño del Mapa de Alianzas, integración en consorcios (CBUA, REBIUN), convenios de impacto social (ONCE, centros penitenciarios) y proveedores. | Moreno Pascual (2016), págs. 89-90, 93-95, 97. https://biblioteca.ugr.es/servicios https://bibliotecaugr.libguides.com/maximo| Ambos (Los consorcios y acuerdos marco son a nivel BUG; las actividades sociales y culturales se adaptan localmente). | Se aplica activamente. Existen acuerdos formalizados, evaluación de resultados y proyectos conjuntos vigentes con el entorno. |
 
 
-#Aula: ISO 9001, ISO 9004 y EFQM
+# Aula: ISO 9001, ISO 9004 y EFQM
 
 **TAREA A:**
 
