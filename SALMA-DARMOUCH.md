@@ -520,4 +520,5 @@ No obstante, la evidencia disponible muestra una implantación parcial del enfoq
 
 Asimismo, desde la perspectiva del modelo de DeLone y McLean, la dimensión mejor documentada es la satisfacción del usuario, mientras que siguen faltando datos objetivos sobre calidad del sistema, calidad de la información, uso real y beneficios netos.
 
-En consecuencia, puede afirmarse que la Biblioteca del Colegio Máximo dispone de una 
+--------------------------------------------------------------------------------------------------------------------------------------------------
+La experiencia de la BUG
