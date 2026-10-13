@@ -15,6 +15,7 @@ Flujo formal y flujo informal:
 - Flujo informal: Un estudiante comenta directamente a un trabajador que varias mesas de estudio tienen enchufes que no funcionan la información se transmite verbalmente, sin que necesariamente exista un registro inicial de la incidencia.
 
 T1S2. Servicios y sistemas de información:
+
 Servicios de la biblioteca:
 
 La Biblioteca Universitaria de Granada ofrece diferentes servicios para facilitar el acceso a los recursos de información y apoyar las actividades académicas.
