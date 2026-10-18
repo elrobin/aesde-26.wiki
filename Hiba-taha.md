@@ -267,98 +267,62 @@ Se han seleccionado las dimensiones Affect of Service, Information Control y Lib
 
 
 
+------------------------------------------------------------------------------------------------------------------------------------------
 
 
+ Tarea A: la Biblioteca del Colegio Máximo en el gráfico de la norma
 
-Tarea A. Biblioteca del Colegio Máximo dentro del sistema ISO 9001
+| Parte del sistema | ¿Qué entra dentro del Colegio Máximo? | ¿Quién lo decide? |
+|---|---|---|
+| Entradas | Necesidades de sus usuarios (estudiantes, docentes e investigadores de los centros que atiende), peticiones, quejas y sugerencias | UGR/BUG (contexto y partes interesadas, 4.1 y 4.2); el Colegio Máximo aporta la información local |
+| Frontera (alcance) | Sus servicios (préstamo, sala, información bibliográfica, formación de usuarios) | **UGR**: la BUG se certifica dentro del certificado de la UGR |
+| Liderazgo | Dirección o responsable de la biblioteca, que aplica la política y asigna tareas al personal | UGR/BUG fijan la política de calidad; el Colegio Máximo la aplica |
+| Planificar | Objetivos y riesgos locales (por ejemplo, la rotación de becarios con Bibliomaker) | BUG (plan estratégico y objetivos); el Colegio Máximo concreta los suyos |
+| Hacer | Atención al público, préstamo, formación de becarios y gestión de colecciones del día a día | Colegio Máximo, con normativa de la BUG |
+| Verificar | Estadísticas locales, respuestas a LibQUAL+, participación en auditorías | BUG (LibQUAL+, anuario, auditorías); el Colegio Máximo aporta datos |
+| Actuar | Acciones correctivas locales tras una queja o no conformidad | Mixto: la BUG define el procedimiento y el Colegio Máximo ejecuta |
+| Salidas | Servicios prestados, satisfacción de los usuarios, datos del anuario | Colegio Máximo produce; BUG/UGR los consolidan |
 
-<head></head>
-Parte del sistema | ¿Qué entra dentro del Colegio Máximo? | ¿Quién lo decide?
--- | -- | --
-Entradas | Necesidades de estudiantes, profesores e investigadores; normativa de la UGR y de la BUG; recursos económicos y tecnológicos | Principalmente UGR y BUG
-Frontera (alcance) | La biblioteca forma parte del Sistema de Gestión de Calidad de la UGR; no tiene alcance propio independiente | UGR
-Liderazgo | Dirección de la BUG, responsables de biblioteca y órganos de gobierno universitarios | UGR y BUG
-Planificar | Objetivos de calidad, planificación de servicios, gestión de riesgos y oportunidades | UGR y BUG
-Hacer | Préstamo, consulta, formación de usuarios, acceso a recursos electrónicos, gestión documental | Colegio Máximo siguiendo directrices BUG
-Verificar | Encuestas LibQUAL+, estadísticas, auditorías internas y externas, indicadores de uso | BUG y UGR
-Actuar | Acciones correctivas, mejoras de servicios, revisión de procedimientos | BUG y UGR
-Salidas | Servicios bibliotecarios prestados, usuarios satisfechos, estadísticas de uso y resultados de calidad | Colegio Máximo dentro de la BUG
+Puesta en común: el Colegio Máximo está dentro del círculo, pero solo como una parte de lo que hay dentro. El alcance lo fija la UGR, y la biblioteca puede ser o no una de las auditadas cada año. Está cubierta por el certificado aunque no la auditen.
 
+LibQUAL+ en el gráfico: la encuesta es **Verificar** (9.1.2). Su resultado es una **salida** del sistema que vuelve a entrar como evidencia para decidir (9.1.3 y 9.3), y de ahí pasa a Planificar y Actuar.
 
+ Tarea B: evidencia, principio y cláusula
 
+| Evidencia (sesión 1) | Principio | Cláusula | ¿Documento o evidencia de resultados? |
+|---|---|---|---|
+| Carta de servicios | Enfoque al cliente | 5.1.2, 8.2 | Documento |
+| Política de calidad | Liderazgo | 5.2 | Documento |
+| Plan estratégico / objetivos de calidad | Mejora | 6.2 | Documento |
+| Plan de formación del personal | Compromiso de las personas | 7.2 | Documento |
+| Informes LibQUAL+ | Decisiones basadas en la evidencia | 9.1.2 | Evidencia de resultados |
+| Anuario estadístico | Decisiones basadas en la evidencia | 9.1.3 | Evidencia de resultados |
+| Informes de auditoría interna y externa | Mejora | 9.2 | Evidencia de resultados |
+| Actas de revisión por la dirección | Liderazgo / Decisiones | 9.3 | Evidencia de resultados |
+| Convenios o acuerdos con proveedores y otras bibliotecas | Gestión de las relaciones | 8.4 | Documento |
+| Sello EFQM 600+ | (ninguno concreto) | No demuestra ningún requisito de la ISO 9001 | Resultado de otro modelo |
 
-Tarea B. Cadena de evidencias
-<head></head>
-Evidencia | Principio | Cláusula ISO 9001 | Tipo
--- | -- | -- | --
-Carta de Servicios de la BUG | Enfoque al cliente | 5.1.2 y 8.2 | Documento
-Política de Calidad de la UGR | Liderazgo | Capítulo 5 | Documento
-Plan de formación del personal | Compromiso de las personas | 7.2 y 7.3 | Documento
-Mapa de procesos de la BUG | Enfoque a procesos | 4.4 | Documento
-Informes de acciones de mejora | Mejora | Capítulo 10 | Evidencia de resultados
-Anuario Estadístico BUG | Decisiones basadas en la evidencia | 9.1.3 | Evidencia de resultados
-Convenios y gestión de proveedores | Gestión de las relaciones | 8.4 | Documento
-Informe LibQUAL+ | Enfoque al cliente y decisiones basadas en la evidencia | 9.1.2 y 9.1.3 | Evidencia de resultados
+Cláusulas sin evidencia visible (candidatas a no conformidad):**
 
+- **6.1**: no aparece una gestión de riesgos pública (el caso de los becarios, por ejemplo).
+- **7.1.6**: no se ve cómo se gestiona el conocimiento de la organización.
+- **10.2**: los registros de no conformidades y acciones correctivas no son públicos.
+- **4.3**: el alcance puede no estar documentado de forma visible para el Colegio Máximo.
 
+ Tarea C: inventario de evidencias y datos del caso
 
+| Evidencia | Cláusula | Principio | Tipo | Nivel | ¿Desagregado por biblioteca? | ¿Serie temporal? | Acceso |
+|---|---|---|---|---|---|---|---|
+| Anuario estadístico BUG | 9.1.3 | Decisiones | Resultados | BUG | **Sí** (anexos) (?) | Sí (anual) | Público |
+| Informes LibQUAL+ | 9.1.2 | Enfoque al cliente | Resultados | BUG | (?) | Sí (desde 2006) | Público (?) |
+| Carta de servicios | 8.2 | Enfoque al cliente | Documento | BUG | No | Por versiones | Público |
+| Política de calidad | 5.2 | Liderazgo | Documento | UGR / BUG | No | Por versiones | Público |
+| Informes de auditoría | 9.2 | Mejora | Resultados | UGR | Parcial (solo bibliotecas auditadas) | Sí | Interno (?) |
+| Actas de revisión por la dirección | 9.3 | Liderazgo | Resultados | BUG | No | Sí | Interno (?) |
+| Sello EFQM 600+ | — | Mejora | Resultado de otro modelo | BUG | No | Sí (renovaciones) | Público |
 
+ Huecos detectados
 
-Posibles candidatas:
-
-7.2 Competencia.
-7.3 Toma de conciencia.
-7.4 Comunicación.
-
-
-Tarea C. Inventario de evidencias
-<head></head>
-Evidencia | Cláusula | Principio | Tipo | Nivel | ¿Dato desagregado por biblioteca? | ¿Serie temporal? | Acceso
--- | -- | -- | -- | -- | -- | -- | --
-Política de Calidad UGR | 5 | Liderazgo | Documento | UGR | No | No | Público
-Carta de Servicios BUG | 5.1.2 / 8.2 | Enfoque al cliente | Documento | BUG | No | No | Público
-Anuario Estadístico BUG | 9.1.3 | Decisiones basadas en la evidencia | Evidencia de resultados | BUG | Sí, en anexos | Sí | Público
-Informe LibQUAL+ | 9.1.2 | Enfoque al cliente | Evidencia de resultados | BUG | Parcial | Sí | Público
-Informes de auditoría | 9.2 | Decisiones basadas en la evidencia | Evidencia de resultados | UGR | No | Sí | Interno
-Actas de revisión | 9.3 | Liderazgo | Evidencia de resultados | UGR | No | Sí | Interno
-Procedimientos de préstamo | 8.1 | Enfoque a procesos | Documento | BUG | No | No | Público
-Planes de mejora | 10.2 | Mejora | Evidencia de resultados | BUG | No | Sí | Interno
-
-
-
-Huecos detectados
-1. Cláusulas sin evidencia
-7.2 Competencia.
-7.3 Toma de conciencia.
-7.4 Comunicación.
-Parte de la cláusula 6.1 sobre riesgos y oportunidades.
-
-Estas podrían generar observaciones o posibles no conformidades si no existen evidencias disponibles.
-
-2. Datos solo disponibles a nivel BUG
-Resultados globales de satisfacción.
-Indicadores estratégicos institucionales.
-Datos agregados de auditorías.
-Algunos objetivos de calidad.
-
-Estos datos dificultan evaluar específicamente el rendimiento de la Biblioteca del Colegio Máximo y compararlo con otras bibliotecas.
-
-Preguntas teóricas
-
-¿Encaja LibQUAL+ en el gráfico ISO?
-
-LibQUAL+ pertenece a la fase Verificar (capítulo 9).
-Los resultados de LibQUAL+ son una evidencia de resultados utilizada para la mejora continua.
-
-¿Si la BUG cambiara LibQUAL+ por un buzón de sugerencias cumpliría la ISO 9001?
-
-Sí, porque la norma exige medir la satisfacción, pero no exige un método concreto.
-Sin embargo, sería menos útil porque proporcionaría datos menos sistemáticos y comparables.
-
-¿Es excelente la BUG por estar certificada ISO 9001?
-
-No. La ISO 9001 solo demuestra que cumple unos requisitos mínimos.
-
-¿Es excelente por tener EFQM 600+?
-
-El sello 600+ indica un nivel muy alto de excelencia, pero para afirmarlo completamente habría que comparar resultados, indicadores y benchmarking con otras organizaciones.
+- Cláusulas sin evidencia:** 6.1 (riesgos), 7.1.6 (conocimiento) y 10.2 (no conformidades), como candidatas a no conformidad.
+- Datos que solo existen a nivel BUG:** satisfacción global, actas, política y carta de servicios. Sin desagregar, el Colegio Máximo no se puede comparar (Tema 4) ni tener indicadores propios (Tema 6).
+- Dato que sí permite avanzar:** los anexos del Anuario, que son la mejor candidata para desagregar y para series temporales (Tema 7).
