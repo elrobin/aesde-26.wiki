@@ -540,3 +540,55 @@ La experiencia de la BUG
 | **7. Gestión de las relaciones** | La Memoria 2021 (anexo) nombra entidades externas, entre ellas el Centro de Servicios de Informática y Redes de Comunicaciones y la Unidad de Calidad de las Universidades Andaluzas. No he leído en qué consiste cada relación. | Memoria EFQM 2021 (anexo) | BUG | **Se declara** (mencionadas), aplicación no verificada |
 | **7. Gestión de las relaciones** | **Ausencia:** no he localizado relaciones propias del centro con proveedores. | Páginas del Colegio Máximo consultadas | Colegio Máximo | **No localizada** |
 --------------------------------------------------------------------------------
+# Tarea A. La Biblioteca del Colegio Máximo en el gráfico de la norma ISO 9001
+
+| Parte del sistema | ¿Qué entra dentro del Colegio Máximo? | ¿Quién lo decide? |
+|---|---|---|
+| **Entradas** | Usuarios (estudiantes y profesorado de las dos facultades a las que sirve); fondos por materias de esas facultades; personal (jefa de servicio y cuatro técnicos especialistas); espacio e instalaciones. | **BUG/UGR** el presupuesto: la UGR asigna presupuesto a la BUG y la BUG lo reparte entre las bibliotecas de centro (Memoria EFQM 2018; Anuario 2008). **Facultades** la demanda de materias *(interpretación)*. Quién decide la dotación de personal: **no localizado**. |
+| **Frontera (alcance)** | El Colegio Máximo es uno de los 21 puntos de servicio de la BUG (Memoria EFQM 2018). **No tiene certificado ISO 9001 propio**: está dentro del certificado de la UGR, que se renueva cada año con auditorías a distintas bibliotecas de centro (Anuario BUG 2024, p. 39). Por tanto, está en el alcance, pero no se audita necesariamente cada año. | **UGR**: certificado y alcance. **Qué bibliotecas se auditan cada año:** no localizado. El Colegio Máximo no decide su propia frontera. |
+| **Liderazgo** | La jefa de servicio dirige el centro en el día a día (organigrama). La misión, visión y valores y la política de calidad no son del centro. | **UGR**: Política de Calidad de la UGR. **BUG**: misión, visión y valores, plan estratégico (Memoria EFQM 2018). **Colegio Máximo**: solo la gestión local. No localizo política propia. |
+| **Planificar** | Horario del centro y normas de acceso y uso complementarias (páginas del centro). | **BUG**: planificación económica y financiera (Memoria EFQM 2018). **Colegio Máximo**: horario y normas complementarias *(quién las aprueba: no localizado)*. |
+| **Hacer** | Servicios de préstamo, consulta y referencia y formación; atención en el mostrador; organización de la colección en sala *(según nuestra descripción del Tema 1)*. | **BUG**: procedimientos y Manual de Calidad (Memoria de gestión 2007; Memoria EFQM 2010). **Colegio Máximo**: ejecuta esos procedimientos. |
+| **Verificar** | Aporta datos: encuestas de usuarios, quejas y sugerencias que se presentan en su mostrador. No localizo seguimiento propio (indicadores, auditoría interna del centro). | **UGR**: auditoría de certificación ISO 9001. **BUG**: evaluación EFQM (sello 600 para 2024-2027) y encuestas de satisfacción (Memorias EFQM; Memoria académica 2006-07). |
+| **Actuar** | No localizo acciones correctivas o de mejora propias del centro. | **BUG**: planes y grupos de mejora (Memoria académica 2006-07). **UGR**: apoyo al mantenimiento del sistema mediante contrato programa con el Vicerrectorado (misma memoria). |
+| **Salidas** | Servicios prestados a los usuarios (préstamos, consultas, formación); usuarios satisfechos o no (resultados de encuesta); datos de uso del centro. | **BUG**: qué se mide y qué se publica (memorias EFQM, anuarios). **Colegio Máximo**: produce las salidas, pero no define cómo se evalúan. |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+# Tarea B. Cadena de evidencias: del documento a la cláusula
+## 1. De la evidencia a la cláusula
+
+| Evidencia (sesión 1) | Principio | Cláusula que demuestra | ¿Documento o evidencia de resultados? |
+|---|---|---|---|
+| Carta de Servicios de la BUG (BOJA 2012) | 1. Enfoque al cliente | 5.1.2 Enfoque al cliente; 8.2.1 Comunicación con el cliente *(interpretación)* | **Documento** |
+| Resultados de la encuesta de usuarios, publicados en la web (Memoria académica 2006-07) | 1. Enfoque al cliente | 9.1.2 Satisfacción del cliente | **Evidencia de resultados** (de 2006-07; no he localizado una más reciente) |
+| Ficha del Colegio Máximo: fondos por materias de sus dos facultades y clasificación específica de Odontología | 1. Enfoque al cliente | 8.5.1 a) Información que define las características del servicio *(interpretación)* | **Documento** |
+| Memoria EFQM 2010: política, objetivos y Manual de Calidad definidos en 2006 | 2. Liderazgo | 5.2 Política de calidad; 6.2 Objetivos de calidad; 7.5 Información documentada | **Documento** |
+| Política de Calidad de la UGR | 2. Liderazgo | 5.2 Política de calidad (es de la UGR, no de la BUG) | **Documento** |
+| Guía de Liderazgo (citada en la Memoria 2021, en intranet) | 2. Liderazgo | **No determinable:** no he visto su contenido | Presumiblemente documento |
+| Plan de Reconocimiento y Complemento de Productividad (citados en la Memoria 2021 y en Moreno Pascual, 2016) | 3. Compromiso de las personas | **No determinable:** solo constan nombrados. Podrían relacionarse con 7.2 o 7.3, pero no puedo afirmarlo | No determinable |
+| Organigrama del Colegio Máximo (jefa de servicio y cuatro técnicos especialistas, web de la Facultad) | 3. Compromiso de las personas | 5.3 Roles, responsabilidades y autoridades *(interpretación)* | **Documento** |
+| Sistema de gestión establecido en 2006 con Manual y procedimientos; certificado ISO 9001 en 2007 (Memoria EFQM 2010); la UGR declara hoy todos sus servicios certificados según ISO 9001:2015 (calidad.ugr.es) | 4. Enfoque a procesos | 4.4 Sistema de gestión y sus procesos; 7.5 Información documentada | Manual y procedimientos: **documento**. Certificación: **evidencia de resultados** (auditoría externa). Hoy el certificado es de la UGR, no propio de la BUG |
+| Normas de acceso y uso complementarias del Colegio Máximo | 4. Enfoque a procesos | 8.5.1 Provisión del servicio bajo condiciones controladas *(interpretación; no he leído el contenido)* | **Documento** |
+| Memorias EFQM (2010-2021) y Sello EFQM 600 para 2024-2027; Sello +500 y Premio Plata Iberoamericano de la Calidad (calidad.ugr.es) | 5. Mejora | 10.3 Mejora continua *(parcial: EFQM no es ISO 9001)* | Memorias: **documento**. Sellos y premio: **evidencia de resultados** de evaluaciones externas |
+| Encuesta de usuarios 2006-07 | 6. Decisiones basadas en la evidencia | 9.1.2 se cumple (se mide). **9.1.3 no queda demostrada:** no he localizado el análisis ni las decisiones derivadas | **Evidencia de resultados**, solo del primer paso |
+| Entidades externas nombradas en la Memoria 2021 (CSIRC, Unidad de Calidad de las Universidades Andaluzas) | 7. Gestión de las relaciones | **No determinable:** solo constan nombradas. Podría relacionarse con 4.2 u 8.4, pero no puedo afirmarlo | No determinable |
+| Ausencias en el Colegio Máximo (política propia, participación del personal, acciones de mejora, datos o decisiones propios, proveedores) | 2, 3, 5, 6 y 7 | **Ninguna.** No he localizado evidencia | — |
+
+## 2. Cláusulas sin ninguna evidencia (candidatas a no conformidad)
+
+| Cláusula | Qué exige | Estado |
+|---|---|---|
+| 4.1 Contexto de la organización | Analizar factores internos y externos | Sin evidencia |
+| 4.2 Partes interesadas | Determinar sus necesidades y requisitos | Sin evidencia (solo entidades nombradas) |
+| 4.3 Alcance del sistema | Definir y documentar el alcance | Sin evidencia pública. Debería figurar en el certificado de la UGR, que no he abierto |
+| 6.1 Riesgos y oportunidades | Planificar acciones sobre ellos | Sin evidencia |
+| 6.3 Planificación de los cambios | Gestionar los cambios del sistema | Sin evidencia |
+| 7.2 Competencia | Asegurar la competencia del personal | Sin evidencia (el Plan de Reconocimiento solo consta nombrado) |
+| 7.4 Comunicación | Definir qué, cuándo y a quién se comunica | Sin evidencia |
+| 8.3 Diseño y desarrollo | Diseñar nuevos servicios de forma controlada | Sin evidencia |
+| 8.4 Proveedores externos | Controlar lo suministrado externamente | Sin evidencia |
+| 8.7 Salidas no conformes | Identificar y controlar servicios fallidos | Sin evidencia |
+| 9.1.3 Análisis y evaluación | Analizar los datos para decidir | Parcial: se mide, pero no consta el análisis |
+| 9.2 Auditoría interna | Auditar a intervalos planificados | Sin evidencia pública |
+| 9.3 Revisión por la dirección | La dirección revisa el sistema | Sin evidencia pública |
+| 10.2 No conformidad y acción correctiva | Corregir y evitar que se repita | Sin evidencia pública |
