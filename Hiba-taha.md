@@ -283,9 +283,7 @@ Se han seleccionado las dimensiones Affect of Service, Information Control y Lib
 | Actuar | Acciones correctivas locales tras una queja o no conformidad | Mixto: la BUG define el procedimiento y el Colegio Máximo ejecuta |
 | Salidas | Servicios prestados, satisfacción de los usuarios, datos del anuario | Colegio Máximo produce; BUG/UGR los consolidan |
 
-Puesta en común: el Colegio Máximo está dentro del círculo, pero solo como una parte de lo que hay dentro. El alcance lo fija la UGR, y la biblioteca puede ser o no una de las auditadas cada año. Está cubierta por el certificado aunque no la auditen.
 
-LibQUAL+ en el gráfico: la encuesta es **Verificar** (9.1.2). Su resultado es una **salida** del sistema que vuelve a entrar como evidencia para decidir (9.1.3 y 9.3), y de ahí pasa a Planificar y Actuar.
 
  Tarea B: evidencia, principio y cláusula
 
@@ -302,18 +300,18 @@ LibQUAL+ en el gráfico: la encuesta es **Verificar** (9.1.2). Su resultado es u
 | Convenios o acuerdos con proveedores y otras bibliotecas | Gestión de las relaciones | 8.4 | Documento |
 | Sello EFQM 600+ | (ninguno concreto) | No demuestra ningún requisito de la ISO 9001 | Resultado de otro modelo |
 
-Cláusulas sin evidencia visible (candidatas a no conformidad):**
+Cláusulas sin evidencia visible :
 
-- **6.1**: no aparece una gestión de riesgos pública (el caso de los becarios, por ejemplo).
-- **7.1.6**: no se ve cómo se gestiona el conocimiento de la organización.
-- **10.2**: los registros de no conformidades y acciones correctivas no son públicos.
-- **4.3**: el alcance puede no estar documentado de forma visible para el Colegio Máximo.
+- 6.1: no aparece una gestión de riesgos pública (el caso de los becarios, por ejemplo).
+- 7.1.6: no se ve cómo se gestiona el conocimiento de la organización.
+- 10.2: los registros de no conformidades y acciones correctivas no son públicos.
+- 4.3: el alcance puede no estar documentado de forma visible para el Colegio Máximo.
 
  Tarea C: inventario de evidencias y datos del caso
 
 | Evidencia | Cláusula | Principio | Tipo | Nivel | ¿Desagregado por biblioteca? | ¿Serie temporal? | Acceso |
 |---|---|---|---|---|---|---|---|
-| Anuario estadístico BUG | 9.1.3 | Decisiones | Resultados | BUG | **Sí** (anexos) (?) | Sí (anual) | Público |
+| Anuario estadístico BUG | 9.1.3 | Decisiones | Resultados | BUG | Sí (anexos) (?) | Sí (anual) | Público |
 | Informes LibQUAL+ | 9.1.2 | Enfoque al cliente | Resultados | BUG | (?) | Sí (desde 2006) | Público (?) |
 | Carta de servicios | 8.2 | Enfoque al cliente | Documento | BUG | No | Por versiones | Público |
 | Política de calidad | 5.2 | Liderazgo | Documento | UGR / BUG | No | Por versiones | Público |
@@ -323,6 +321,7 @@ Cláusulas sin evidencia visible (candidatas a no conformidad):**
 
  Huecos detectados
 
-- Cláusulas sin evidencia:** 6.1 (riesgos), 7.1.6 (conocimiento) y 10.2 (no conformidades), como candidatas a no conformidad.
-- Datos que solo existen a nivel BUG:** satisfacción global, actas, política y carta de servicios. Sin desagregar, el Colegio Máximo no se puede comparar (Tema 4) ni tener indicadores propios (Tema 6).
-- Dato que sí permite avanzar:** los anexos del Anuario, que son la mejor candidata para desagregar y para series temporales (Tema 7).
+- Cláusulas sin evidencia:
+ 6.1 (riesgos)
+ 7.1.6 (conocimiento) 
+10.2 (no conformidades)
