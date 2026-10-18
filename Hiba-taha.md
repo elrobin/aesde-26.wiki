@@ -272,30 +272,92 @@ Se han seleccionado las dimensiones Affect of Service, Information Control y Lib
 
 Tarea A. Biblioteca del Colegio Máximo dentro del sistema ISO 9001
 
-<head></head>
-Parte del sistema | ¿Qué entra dentro del Colegio Máximo? | ¿Quién lo decide?
--- | -- | --
-Entradas | Necesidades de estudiantes, profesores e investigadores; normativa UGR; recursos económicos y humanos | UGR y BUG
-Frontera (alcance) | Servicios bibliotecarios prestados en el Colegio Máximo | UGR
-Liderazgo | Dirección de la BUG y responsables de la biblioteca | BUG y UGR
-Planificar | Objetivos de calidad, gestión de riesgos, planes de mejora | BUG
-Hacer | Préstamo, consulta, formación de usuarios, gestión de colecciones | Colegio Máximo siguiendo directrices de la BUG
-Verificar | Encuestas LibQUAL+, estadísticas, auditorías | BUG y UGR
-Actuar | Acciones correctivas y mejoras derivadas de auditorías y encuestas | BUG
-Salidas | Servicios prestados, usuarios satisfechos, indicadores de rendimiento | Colegio Máximo
+{| class="wikitable"
+! Parte del sistema
+! ¿Qué entra dentro del Colegio Máximo?
+! ¿Quién lo decide?
+|-
+| Entradas
+| Necesidades de estudiantes, profesores e investigadores; normativa; recursos humanos y materiales
+| UGR y BUG
+|-
+| Frontera (alcance)
+| Servicios bibliotecarios prestados por la Biblioteca del Colegio Máximo
+| UGR
+|-
+| Liderazgo
+| Dirección de la BUG, dirección de la UGR y responsables de la biblioteca
+| UGR y BUG
+|-
+| Planificar
+| Objetivos de calidad, gestión de riesgos y planes de mejora
+| BUG
+|-
+| Hacer
+| Préstamo, consulta, formación de usuarios y gestión de colecciones
+| Colegio Máximo siguiendo directrices de la BUG
+|-
+| Verificar
+| Encuestas LibQUAL+, auditorías e indicadores estadísticos
+| BUG y UGR
+|-
+| Actuar
+| Acciones correctivas y mejora continua
+| BUG
+|-
+| Salidas
+| Servicios bibliotecarios, satisfacción de usuarios y resultados de gestión
+| Colegio Máximo
+|}
+``
 
 Tarea B. Cadena de evidencias
-<head></head>
-Evidencia | Principio | Cláusula ISO 9001 | Tipo
--- | -- | -- | --
-Carta de Servicios de la BUG | Enfoque al cliente | 5.1.2, 8.2 | Documento
-Política de Calidad de la UGR | Liderazgo | Capítulo 5 | Documento
-Plan Estratégico de la BUG | Mejora | 6.2, 10.3 | Documento
-Informe LibQUAL+ | Decisiones basadas en la evidencia | 9.1.2, 9.1.3 | Evidencia de resultados
-Anuario Estadístico de la BUG | Decisiones basadas en la evidencia | 9.1.1 y 9.1.3 | Evidencia de resultados
-Normativa de préstamo | Enfoque a procesos | 4.4, 8.1 | Documento
-Informes de auditoría | Mejora | 9.2 y 10.2 | Evidencia de resultados
-Convenios con proveedores | Gestión de las relaciones | 8.4 | Documento
+{| class="wikitable"
+! Evidencia
+! Principio
+! Cláusula que demuestra
+! ¿Documento o evidencia de resultados?
+|-
+| Carta de Servicios de la BUG
+| Enfoque al cliente
+| 5.1.2 y 8.2
+| Documento
+|-
+| Política de Calidad de la UGR
+| Liderazgo
+| Capítulo 5
+| Documento
+|-
+| Plan Estratégico de la BUG
+| Mejora
+| 6.2 y 10.3
+| Documento
+|-
+| Informe LibQUAL+
+| Decisiones basadas en la evidencia
+| 9.1.2 y 9.1.3
+| Evidencia de resultados
+|-
+| Anuario Estadístico de la BUG
+| Decisiones basadas en la evidencia
+| 9.1.1 y 9.1.3
+| Evidencia de resultados
+|-
+| Normativa de préstamo
+| Enfoque a procesos
+| 4.4 y 8.1
+| Documento
+|-
+| Informes de auditoría
+| Mejora
+| 9.2 y 10.2
+| Evidencia de resultados
+|-
+| Convenios con proveedores
+| Gestión de las relaciones
+| 8.4
+| Documento
+|}
 
 Cláusulas sin evidencia clara
 
@@ -307,15 +369,70 @@ Posibles candidatas:
 
 
 Tarea C. Inventario de evidencias
-<head></head>
-Evidencia | Cláusula | Principio | Tipo | Nivel | ¿Desagregado por biblioteca? | ¿Serie temporal? | Acceso
--- | -- | -- | -- | -- | -- | -- | --
-Política de Calidad | 5 | Liderazgo | Documento | UGR | No | Sí | Público
-Carta de Servicios | 8.2 | Enfoque al cliente | Documento | BUG | No | Sí | Público
-Normativa de préstamo | 4.4, 8.1 | Enfoque a procesos | Documento | BUG | No | No | Público
-Anuario Estadístico | 9.1 | Decisiones basadas en evidencia | Evidencia de resultados | BUG | Sí | Sí | Público
-Informe LibQUAL+ | 9.1.2 | Enfoque al cliente | Evidencia de resultados | BUG | Parcialmente | Sí | Público
-Informe de auditoría | 9.2 | Mejora | Evidencia de resultados | UGR | No | Sí | Interno
+{| class="wikitable"
+! Evidencia
+! Cláusula
+! Principio
+! Tipo
+! Nivel
+! ¿Dato desagregado por biblioteca?
+! ¿Serie temporal?
+! Acceso
+|-
+| Política de Calidad
+| 5
+| Liderazgo
+| Documento
+| UGR
+| No
+| Sí
+| Público
+|-
+| Carta de Servicios
+| 8.2
+| Enfoque al cliente
+| Documento
+| BUG
+| No
+| Sí
+| Público
+|-
+| Normativa de préstamo
+| 4.4 y 8.1
+| Enfoque a procesos
+| Documento
+| BUG
+| No
+| No
+| Público
+|-
+| Anuario Estadístico
+| 9.1
+| Decisiones basadas en la evidencia
+| Evidencia de resultados
+| BUG
+| Sí
+| Sí
+| Público
+|-
+| Informe LibQUAL+
+| 9.1.2
+| Enfoque al cliente
+| Evidencia de resultados
+| BUG
+| Parcialmente
+| Sí
+| Público
+|-
+| Informe de auditoría
+| 9.2
+| Mejora
+| Evidencia de resultados
+| UGR
+| No
+| Sí
+| Interno
+|}
 
 
 
