@@ -264,3 +264,94 @@ Se propone un cuestionario único con algunos ítems adaptados según la comunid
 3. Reflexión final
 
 Se han seleccionado las dimensiones Affect of Service, Information Control y Library as Place porque permiten medir aspectos de calidad percibida que no aparecen reflejados en estadísticas o memorias de la biblioteca. Estas dimensiones cubren los principales huecos detectados en la sesión anterior, especialmente la percepción del servicio, la facilidad de acceso a la información y la adecuación de los espacios. De este modo se complementan los datos objetivos con la opinión real de los usuarios.
+
+
+
+
+
+
+Tarea A. Biblioteca del Colegio Máximo dentro del sistema ISO 9001
+
+<head></head>
+Parte del sistema | ¿Qué entra dentro del Colegio Máximo? | ¿Quién lo decide?
+-- | -- | --
+Entradas | Necesidades de estudiantes, profesores e investigadores; normativa UGR; recursos económicos y humanos | UGR y BUG
+Frontera (alcance) | Servicios bibliotecarios prestados en el Colegio Máximo | UGR
+Liderazgo | Dirección de la BUG y responsables de la biblioteca | BUG y UGR
+Planificar | Objetivos de calidad, gestión de riesgos, planes de mejora | BUG
+Hacer | Préstamo, consulta, formación de usuarios, gestión de colecciones | Colegio Máximo siguiendo directrices de la BUG
+Verificar | Encuestas LibQUAL+, estadísticas, auditorías | BUG y UGR
+Actuar | Acciones correctivas y mejoras derivadas de auditorías y encuestas | BUG
+Salidas | Servicios prestados, usuarios satisfechos, indicadores de rendimiento | Colegio Máximo
+
+Tarea B. Cadena de evidencias
+<head></head>
+Evidencia | Principio | Cláusula ISO 9001 | Tipo
+-- | -- | -- | --
+Carta de Servicios de la BUG | Enfoque al cliente | 5.1.2, 8.2 | Documento
+Política de Calidad de la UGR | Liderazgo | Capítulo 5 | Documento
+Plan Estratégico de la BUG | Mejora | 6.2, 10.3 | Documento
+Informe LibQUAL+ | Decisiones basadas en la evidencia | 9.1.2, 9.1.3 | Evidencia de resultados
+Anuario Estadístico de la BUG | Decisiones basadas en la evidencia | 9.1.1 y 9.1.3 | Evidencia de resultados
+Normativa de préstamo | Enfoque a procesos | 4.4, 8.1 | Documento
+Informes de auditoría | Mejora | 9.2 y 10.2 | Evidencia de resultados
+Convenios con proveedores | Gestión de las relaciones | 8.4 | Documento
+
+Cláusulas sin evidencia clara
+
+Posibles candidatas:
+
+7.2 Competencia.
+7.3 Toma de conciencia.
+7.4 Comunicación.
+
+
+Tarea C. Inventario de evidencias
+<head></head>
+Evidencia | Cláusula | Principio | Tipo | Nivel | ¿Desagregado por biblioteca? | ¿Serie temporal? | Acceso
+-- | -- | -- | -- | -- | -- | -- | --
+Política de Calidad | 5 | Liderazgo | Documento | UGR | No | Sí | Público
+Carta de Servicios | 8.2 | Enfoque al cliente | Documento | BUG | No | Sí | Público
+Normativa de préstamo | 4.4, 8.1 | Enfoque a procesos | Documento | BUG | No | No | Público
+Anuario Estadístico | 9.1 | Decisiones basadas en evidencia | Evidencia de resultados | BUG | Sí | Sí | Público
+Informe LibQUAL+ | 9.1.2 | Enfoque al cliente | Evidencia de resultados | BUG | Parcialmente | Sí | Público
+Informe de auditoría | 9.2 | Mejora | Evidencia de resultados | UGR | No | Sí | Interno
+
+
+
+Huecos detectados
+1. Cláusulas sin evidencia
+7.2 Competencia.
+7.3 Toma de conciencia.
+7.4 Comunicación.
+Parte de la cláusula 6.1 sobre riesgos y oportunidades.
+
+Estas podrían generar observaciones o posibles no conformidades si no existen evidencias disponibles.
+
+2. Datos solo disponibles a nivel BUG
+Resultados globales de satisfacción.
+Indicadores estratégicos institucionales.
+Datos agregados de auditorías.
+Algunos objetivos de calidad.
+
+Estos datos dificultan evaluar específicamente el rendimiento de la Biblioteca del Colegio Máximo y compararlo con otras bibliotecas.
+
+Preguntas teóricas
+
+¿Encaja LibQUAL+ en el gráfico ISO?
+
+LibQUAL+ pertenece a la fase Verificar (capítulo 9).
+Los resultados de LibQUAL+ son una evidencia de resultados utilizada para la mejora continua.
+
+¿Si la BUG cambiara LibQUAL+ por un buzón de sugerencias cumpliría la ISO 9001?
+
+Sí, porque la norma exige medir la satisfacción, pero no exige un método concreto.
+Sin embargo, sería menos útil porque proporcionaría datos menos sistemáticos y comparables.
+
+¿Es excelente la BUG por estar certificada ISO 9001?
+
+No. La ISO 9001 solo demuestra que cumple unos requisitos mínimos.
+
+¿Es excelente por tener EFQM 600+?
+
+El sello 600+ indica un nivel muy alto de excelencia, pero para afirmarlo completamente habría que comparar resultados, indicadores y benchmarking con otras organizaciones.
