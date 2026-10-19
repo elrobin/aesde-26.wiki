@@ -80,5 +80,11 @@ Porque estas son las dimensiones que veo que no se pueden saber con seguridad a 
 |Mejora |Si, con la memorias académicas y de gestión |[Memorias académicas y de gestión](https://biblioteca.ugr.es/informacion/documentos/memorias) |Ambos, porque la BUG necesita los datos de la Biblioteca Colegio Máximo para hacer la memoria completa |Se aplica, ya que la memoria sirve como sistema de evaluación |
 |Toma de decisiones basada en la evidencia |Si, con las memorias académicas y de gestión ya que son por cada curso escolar y se mira si se ha mejorado o empeorado respecto al curso anterior, ademas de las encuestas cada curso escolar tambien |[Memorias académicas y de gestión](https://biblioteca.ugr.es/informacion/documentos/memorias) [Página de las encuestas](https://biblioteca.ugr.es/informacion/documentos/encuestas-satisfaccion-usuarios)|Ambos |Se aplica ya que puedes ver el cambio de un curso escolar a otro |
 |Gestión de las relaciones |A nivel interno si habra, por el servicio de Adquisiciones, pero a nivel publico no ahí evidencia |Ninguna |Ambos |Por lógica se declarara|
-
+# T4S1
+| Tipo | Socio | Qué se compara | ¿Producto, servicio o práctica? | Por qué este socio | Fuente de los datos |
+|---|---|---|---|---|---|---|
+| Interno |Biblioteca de Filosofía y Letras |Formación |Porque ambos están dentro y conforman de la Biblioteca de la UGR | Las distintas formaciones que dan cada una y las encuestas de satisfacción de cada formación |
+| Competitivo |Biblioteca Universidad de Málaga|Base de datos |Porque ambas son bibliotecas universitarias de la misma comunidad autónoma y el perfil de publicación es muy parecido según Scimago|Las bases de datos que puedes acceder gracias a estar en una biblioteca u otra |
+| Funcional |Biblioteca Francisco Ayala |Servicio de préstamo bibliotecario |Porque ambas bibliotecas tienen servicio de préstamo. |Documento que explique como funciona, o el propio personal de la biblioteca |
+| Genérico |Centro de documentación musical de Andalucía |La administración y aprovechamiento de los espacios que se tienen|Porque ambos tienen un espacio limitado que tienen que aprovechar bien para las actividades que hacen y los servicios que ofrecen |Plano de ambos espacios y encuesta de satisfacción sobre los espacios |
  
