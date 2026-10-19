@@ -82,7 +82,7 @@ Porque estas son las dimensiones que veo que no se pueden saber con seguridad a 
 |Gestión de las relaciones |A nivel interno si habra, por el servicio de Adquisiciones, pero a nivel publico no ahí evidencia |Ninguna |Ambos |Por lógica se declarara|
 # T4S1
 | Tipo | Socio | Qué se compara | ¿Producto, servicio o práctica? | Por qué este socio | Fuente de los datos |
-|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|
 | Interno |Biblioteca de Filosofía y Letras |Formación |Porque ambos están dentro y conforman de la Biblioteca de la UGR | Las distintas formaciones que dan cada una y las encuestas de satisfacción de cada formación |
 | Competitivo |Biblioteca Universidad de Málaga|Base de datos |Porque ambas son bibliotecas universitarias de la misma comunidad autónoma y el perfil de publicación es muy parecido según Scimago|Las bases de datos que puedes acceder gracias a estar en una biblioteca u otra |
 | Funcional |Biblioteca Francisco Ayala |Servicio de préstamo bibliotecario |Porque ambas bibliotecas tienen servicio de préstamo. |Documento que explique como funciona, o el propio personal de la biblioteca |
