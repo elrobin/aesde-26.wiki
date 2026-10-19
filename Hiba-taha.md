@@ -325,3 +325,15 @@ Cláusulas sin evidencia visible :
  6.1 (riesgos)
  7.1.6 (conocimiento) 
 10.2 (no conformidades)
+ 
+
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+| Tipo | Socio | ¿Qué se compara? | ¿Producto, servicio o práctica? | ¿Por qué este socio? | Indicador para validar el socio | Fuente de los datos |
+| --- | --- | --- | --- | --- | --- | --- |
+| Interno | Biblioteca de Ciencias de la UGR | Gestión de espacios de estudio y préstamo | Servicio | Pertenece a la misma BUG y comparte normativa y sistemas de gestión | Nº de préstamos anuales y puestos de lectura | Estadísticas de la BUG |
+| Competitivo | Biblioteca Universitaria de la Universidad de Málaga (UMA) | Atención al usuario, préstamo, formación y recursos digitales | Servicio | Es una biblioteca universitaria pública comparable en tamaño y funciones a la del Colegio Máximo | Nº de bibliotecas, servicios ofrecidos, horarios y recursos electrónicos | Web de la Biblioteca UMA [biblioteca.uma.es](https://www.biblioteca.uma.es/), [uma.es](https://www.uma.es/biblioteca-universitaria-uma/info/154568/bibliotecas-universitarias/) |
+| Funcional | Biblioteca de la Universidad de Sevilla | Formación en competencias informacionales y apoyo a la investigación | Práctica | Realiza funciones similares aunque pertenezca a otra universidad | Nº de cursos y actividades formativas ofertadas | Web institucional de la biblioteca |
+| Genérico | Google Scholar | Localización y recuperación de información académica | Práctica | No es una biblioteca universitaria, pero destaca en búsqueda y acceso a información científica | Tiempo de localización de documentos y facilidad de uso | Google Scholar y estudios de uso académico |
+
