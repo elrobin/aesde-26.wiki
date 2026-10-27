@@ -163,3 +163,25 @@ Propuesta de benchmarking para la web del grupo:
 | Competitivo | Biblioteca de la Facultad de Comunicación y Documentación de la Universidad de Sevilla | Formación en competencias informacionales y apoyo a los TFG | Servicio | Atiende a una comunidad académica muy similar a la del Colegio Máximo, especialmente en Comunicación y Documentación, por lo que es un referente directo para valorar la calidad del servicio. | Número de acciones formativas realizadas y grado de satisfacción de los asistentes. | Memoria o anuario de la Biblioteca Universitaria de Sevilla y su oferta publicada de formación. |
 | Funcional   | Biblioteca Pública Provincial de Granada | Animación lectora, actividades culturales y formación de usuarios | Práctica | Aunque su misión es distinta lectura pública frente a apoyo universitario , cumple la misma función de atraer usuarios, formarlos y fomentar el uso de la biblioteca mediante actividades. | Número anual de actividades realizadas, asistentes y valoración de satisfacción. | Memoria de actividades y datos publicados por la Red de Bibliotecas Públicas de la Junta de Andalucía. |
 | Genérico    | Reserva de pistas e instalaciones deportivas municipales de Granada | Reserva y gestión de espacios; control de reservas no utilizadas | Práctica | No es una biblioteca, pero comparte el problema operativo de gestionar recursos limitados salas, puestos o espacios y evitar reservas no utilizadas. | Porcentaje de reservas confirmadas en línea y tasa de reservas no utilizadas (*no-show*). | Portal municipal de reservas deportivas del Ayuntamiento de Granada; si los datos no están publicados, pueden solicitarse al servicio municipal. |
+
+T4S2
+1) Motivación
+
+La Biblioteca del Colegio Máximo debería hacer benchmarking para conocer cómo trabajan otras bibliotecas y aprender de aquellas que ofrecen buenos resultados esto le permitiría detectar qué aspectos funcionan bien y cuáles se podrían mejorar, tanto en sus colecciones como en sus servicios y en la forma de organizar el trabajo además, teniendo en cuenta el análisis de calidad del Tema 2 y la auditoría del Tema 3, podría encontrar soluciones a los problemas detectados, aprovechar mejor sus recursos y ofrecer una atención más adecuada a las necesidades de sus usuarios en definitiva, se trata de aprender de otras bibliotecas para mejorar poco a poco y ofrecer un servicio de mayor calidad.
+
+2) Objetos de comparación
+
+Dos productos, dos servicios y dos procesos de la biblioteca:
+- Productos: colección bibliográfica y catálogo bibliográfico.
+- Servicios: préstamo bibliotecario y formación de usuarios.
+- Procesos: adquisición y selección de fondos; catalogación y tratamiento técnico de documento
+
+3) Plan de comparación
+
+4) Criterio de clasificación: por qué es un producto, un servicio o un proceso, según las definiciones de la ISO 9000:2026.
+
+- Producto: Es el resultado de una actividad de la biblioteca que puede existir sin que sea necesaria una interacción directa con el usuario Por ejemplo, la colección bibliográfica y el catálogo, que son recursos que la biblioteca pone a disposición de sus usuarios.
+
+- Servicio: implica una actividad que se realiza entre la biblioteca y el usuario para satisfacer una necesidad por ejemplo, el préstamo bibliotecario y la formación de usuarios, que requieren atención o interacción con las personas.
+
+- Proceso: es un conjunto de actividades relacionadas entre sí que transforma unas entradas en resultados por ejemplo, la adquisición de fondos y la catalogación, que incluyen distintas tareas para que los documentos puedan incorporarse a la colección y consultarse.
