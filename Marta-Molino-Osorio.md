@@ -87,4 +87,19 @@ Porque estas son las dimensiones que veo que no se pueden saber con seguridad a 
 | Competitivo |Biblioteca Universidad de Málaga|Base de datos |Porque ambas son bibliotecas universitarias de la misma comunidad autónoma y el perfil de publicación es muy parecido según Scimago|Las bases de datos que puedes acceder gracias a estar en una biblioteca u otra |
 | Funcional |Biblioteca Francisco Ayala |Servicio de préstamo bibliotecario |Porque ambas bibliotecas tienen servicio de préstamo. |Documento que explique como funciona, o el propio personal de la biblioteca |
 | Genérico |Centro de documentación musical de Andalucía |La administración y aprovechamiento de los espacios que se tienen|Porque ambos tienen un espacio limitado que tienen que aprovechar bien para las actividades que hacen y los servicios que ofrecen |Planos de ambos espacios y encuesta de satisfacción sobre los espacios |
+# T4S2
+<html><body>
+<!--StartFragment--><html><head></head><body>
+Objeto | Tipo de objeto | Criterio de clasificación | Organización de comparación | Tipo de benchmarking
+-- | -- | -- | -- | --
+Colección de Monografías | Producto | Las monografías son el objeto principal de una biblioteca, sin ellas no existiría la biblioteca  | Biblioteca de la Facultad de Ciencias de la Documentación (UCM), Biblioteca Facultad de Traducción y Documentación (USAL), Biblioteca de la Facultad de Odontología (US)| Competitivo
+ Bases de datos | Producto | Las bases de datos es un producto que aunque se puede acceder desde cualquier lugar de la Biblioteca de la UGR, cada biblioteca paga y administra la suscripción de cada base de datos que le interesa según la Facultad en donde este  |Biblioteca de Filosofía y Letras, Biblioteca de Farmacía, Biblioteca de Derecho, todas de la UGR |  
+ Préstamo | Servicio |   |   |  
+ Formación | Servicio |   |   | 
+ Catalogación | Proceso |   |   |  
+ Expurgo | Proceso |   |   |
+
+</body></html><!--EndFragment-->
+</body>
+</html>
  
