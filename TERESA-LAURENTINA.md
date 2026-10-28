@@ -178,6 +178,27 @@ Dos productos, dos servicios y dos procesos de la biblioteca:
 
 3) Plan de comparación
 
+<html><body>
+<!--StartFragment--><html><head></head><body><div><div></div><div><div><div><div>
+Objeto | Tipo de objeto | Criterio de clasificación | Organización de comparación | Tipo de benchmarking
+-- | -- | -- | -- | --
+Colección bibliográfica especializada | Producto | Es el resultado de la selección y adquisición de documentos que la biblioteca pone a disposición de los usuarios, sin que sea necesaria una interacción directa para que exista. | Biblioteca de la Facultad de Comunicación de la Universidad de Sevilla | Funcional
+Colección bibliográfica especializada | Producto | Permite comparar la actualidad, la cobertura temática y la adecuación de los fondos a las necesidades de los usuarios. | Biblioteca de la Facultad de Ciencias de la Información de la Universidad Complutense de Madrid | Funcional
+Catálogo bibliográfico | Producto | Es un recurso informativo organizado que permite localizar y consultar los documentos de la biblioteca. | Biblioteca de la Universidad de Córdoba | Funcional
+Catálogo bibliográfico | Producto | Permite comparar la calidad de los registros, la actualización de los datos y la facilidad de búsqueda. | Biblioteca de la Universidad de Sevilla | Funcional
+Préstamo bibliotecario | Servicio | Implica una actividad entre la biblioteca y el usuario para facilitar el acceso a los documentos. | Biblioteca de la Universidad de Córdoba | Competitivo
+Préstamo bibliotecario | Servicio | Permite comparar los plazos, las renovaciones, las reservas y la satisfacción de los usuarios. | Biblioteca de la Universidad de Sevilla | Competitivo
+Formación de usuarios | Servicio | Requiere la interacción entre el personal bibliotecario y los usuarios para enseñarles a buscar y utilizar información. | Biblioteca de la Universidad Complutense de Madrid | Funcional
+Formación de usuarios | Servicio | Permite comparar los cursos, los tutoriales y los recursos para mejorar las competencias informacionales. | Biblioteca de la Universidad de Córdoba | Funcional
+Adquisición y selección de fondos | Proceso | Es un conjunto de actividades relacionadas que incluye detectar necesidades, seleccionar documentos, adquirirlos y recibirlos. | Otras bibliotecas de la Universidad de Granada | Interno
+Adquisición y selección de fondos | Proceso | Permite comparar los tiempos de adquisición, los criterios de selección y la gestión del presupuesto. | Biblioteca de la Universidad de Sevilla | Funcional
+Catalogación y tratamiento técnico | Proceso | Es una secuencia de actividades que organiza y describe los documentos para facilitar su localización y consulta. | Otras bibliotecas de la Universidad de Granada | Interno
+Catalogación y tratamiento técnico | Proceso | Permite comparar los tiempos de catalogación, los errores en los registros y el tiempo que tardan los documentos en estar disponibles. | Biblioteca de la Universidad de Córdoba | Funcional
+
+</div></div></div></div></div></body></html><!--EndFragment-->
+</body>
+</html>
+
 4) Criterio de clasificación: por qué es un producto, un servicio o un proceso, según las definiciones de la ISO 9000:2026.
 
 - Producto: Es el resultado de una actividad de la biblioteca que puede existir sin que sea necesaria una interacción directa con el usuario Por ejemplo, la colección bibliográfica y el catálogo, que son recursos que la biblioteca pone a disposición de sus usuarios.
