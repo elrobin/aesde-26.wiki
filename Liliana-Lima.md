@@ -367,4 +367,6 @@ He tomado 2021 como punto de partida, aunque soy consciente de que todavía fue 
 ### 5. Limitaciones del indicador
 
 Los datos muestran que la UGR ha tenido una evolución positiva, con un crecimiento del 53% en los préstamos, frente al 33% de la media de las universidades andaluzas. Sin embargo, considero importante señalar que este indicador permite conocer los resultados obtenidos, pero no explica qué medidas han contribuido a conseguirlos. Por ejemplo, no podemos saber si este crecimiento se debe a la adquisición de nuevas colecciones, a la ampliación de los horarios, a la mejora de los sistemas de autopréstamo o a otras iniciativas de las bibliotecas. Para comprender mejor estas diferencias, sería necesario complementar el análisis cuantitativo con un *benchmarking* cualitativo que permitiera identificar y comparar las prácticas desarrolladas por las distintas universidades.
+
+
 [Benchmarking_AESDE_UGR_Resultados.xlsx](https://github.com/user-attachments/files/34625159/Benchmarking_AESDE_UGR_Resultados.xlsx)
