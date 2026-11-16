@@ -99,7 +99,7 @@ Porque estas son las dimensiones que veo que no se pueden saber con seguridad a 
 # T5S1
 ## Cuestiones de contexto
 |Cuestión | Interna o externa | Dimensión (PESTEL o interna) | Fortaleza, debilidad, oportunidad o amenaza? |
-|---|---|---|---|---|
+|---|---|---|---|
 |Carta de servicios | Interna | Interna | Fortaleza |
 |Las nuevas manera de recuperación con la IA| Externa | Tecnológica | Oportunidad |
 |Posibles cambios en las leyes por el posible cambio de gobierno | Externa | Político | Amenaza |
@@ -107,8 +107,8 @@ Porque estas son las dimensiones que veo que no se pueden saber con seguridad a 
 ## Cambio climático
 Si es relevante para la universidad, ya que la universidad y por tanto la biblioteca necesitan cumplir las exigencias de sostenibilidad que afectan entre otras cosas, al gasto de recursos naturales (agua, luz) que puede hacer la biblioteca.
 ## Partes interesadas
-|
-</body></html><!--EndFragment-->
-</body>
-</html>
+|Parte interesada| Requisito pertinente ¿Qué espera de la biblioteca| Poder (alto/bajo) | Interés (alto/bajo)|
+|---|---|---|---|
+
+
  
