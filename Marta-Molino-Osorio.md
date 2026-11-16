@@ -90,12 +90,12 @@ Porque estas son las dimensiones que veo que no se pueden saber con seguridad a 
 # T4S2
 | Objeto | Tipo de objeto | Criterio de clasificación | Organización de comparación | Tipo de benchmarking |
 |---|---|---|---|---|
-| Colección de monografías | Producto | Las monografías son el objeto principal de una biblioteca; sin ellas no existiría la biblioteca. | Biblioteca de la Facultad de Ciencias de la Documentación (UCM), Biblioteca de la Facultad de Traducción y Documentación (USAL), Biblioteca de la Facultad de Odontología (US) | Competitivo |
-| Bases de datos | Producto | Aunque se puede acceder a las bases de datos desde cualquier lugar de la Biblioteca de la UGR, cada biblioteca paga y administra la suscripción de las que le interesan según la Facultad en la que esté. | Biblioteca de Filosofía y Letras, Biblioteca de Farmacia y Biblioteca de Derecho, todas de la UGR | |
-| Préstamo | Servicio | | | |
-| Formación | Servicio | | | |
-| Catalogación | Proceso | | | |
-| Expurgo | Proceso | | | |
+| Colección de monografías | Producto | Cantidad de monografías de interés de la colección de mas o menos el mismo tamaño | Competitivo | Biblioteca de la Facultad de Filosofía y Letras de la Universidad de Zaragoza, Biblioteca de la Facultad de Bellas Artes de Murcia |   
+| Bases de datos | Producto | Cantidad de base de datos relevantes para cada Grado que se imparte | Biblioteca de Filosofía y Letras, Biblioteca de Farmacia y Biblioteca de Derecho, todas de la UGR |Interno |
+| Préstamo | Servicio |Opinión de los usuarios al servicio de prestamos |Funcional |Biblioteca Municipal de Dúrcal, Biblioteca Municipal Francisco Ayala |
+| Formación | Servicio |Servicio que dan las bibliotecas universitarias para formar tanto a alumnas, como a investigadores |Biblioteca de Filosofía y Letras UGR, Biblioteca de Farmacia y Biblioteca de Derecho UGR |Interno |
+| Catalogación | Proceso |Nivel de la catalogación medida según la dificultad de recuperación de la información |Biblioteca de Andalucía, Centro de documentación Musical |Funcional |
+| Expurgo | Proceso |Criterios de expurgo |Archivo de la Real Chancillería, Archivo de Simancas | Genérico|
 # T5S1
 ## Cuestiones de contexto
 |Cuestión | Interna o externa | Dimensión (PESTEL o interna) | Fortaleza, debilidad, oportunidad o amenaza? |
