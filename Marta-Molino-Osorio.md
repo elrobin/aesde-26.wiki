@@ -88,17 +88,26 @@ Porque estas son las dimensiones que veo que no se pueden saber con seguridad a 
 | Funcional |Biblioteca Francisco Ayala |Servicio de préstamo bibliotecario |Porque ambas bibliotecas tienen servicio de préstamo. |Documento que explique como funciona, o el propio personal de la biblioteca |
 | Genérico |Centro de documentación musical de Andalucía |La administración y aprovechamiento de los espacios que se tienen|Porque ambos tienen un espacio limitado que tienen que aprovechar bien para las actividades que hacen y los servicios que ofrecen |Planos de ambos espacios y encuesta de satisfacción sobre los espacios |
 # T4S2
-<html><body>
-<!--StartFragment--><html><head></head><body>
-Objeto | Tipo de objeto | Criterio de clasificación | Organización de comparación | Tipo de benchmarking
--- | -- | -- | -- | --
-Colección de Monografías | Producto | Las monografías son el objeto principal de una biblioteca, sin ellas no existiría la biblioteca  | Biblioteca de la Facultad de Ciencias de la Documentación (UCM), Biblioteca Facultad de Traducción y Documentación (USAL), Biblioteca de la Facultad de Odontología (US)| Competitivo
- Bases de datos | Producto | Las bases de datos es un producto que aunque se puede acceder desde cualquier lugar de la Biblioteca de la UGR, cada biblioteca paga y administra la suscripción de cada base de datos que le interesa según la Facultad en donde este  |Biblioteca de Filosofía y Letras, Biblioteca de Farmacía, Biblioteca de Derecho, todas de la UGR |  
- Préstamo | Servicio |   |   |  
- Formación | Servicio |   |   | 
- Catalogación | Proceso |   |   |  
- Expurgo | Proceso |   |   |
-
+| Objeto | Tipo de objeto | Criterio de clasificación | Organización de comparación | Tipo de benchmarking |
+|---|---|---|---|---|
+| Colección de monografías | Producto | Las monografías son el objeto principal de una biblioteca; sin ellas no existiría la biblioteca. | Biblioteca de la Facultad de Ciencias de la Documentación (UCM), Biblioteca de la Facultad de Traducción y Documentación (USAL), Biblioteca de la Facultad de Odontología (US) | Competitivo |
+| Bases de datos | Producto | Aunque se puede acceder a las bases de datos desde cualquier lugar de la Biblioteca de la UGR, cada biblioteca paga y administra la suscripción de las que le interesan según la Facultad en la que esté. | Biblioteca de Filosofía y Letras, Biblioteca de Farmacia y Biblioteca de Derecho, todas de la UGR | |
+| Préstamo | Servicio | | | |
+| Formación | Servicio | | | |
+| Catalogación | Proceso | | | |
+| Expurgo | Proceso | | | |
+# T5S1
+## Cuestiones de contexto
+|Cuestión | Interna o externa | Dimensión (PESTEL o interna) | Fortaleza, debilidad, oportunidad o amenaza? |
+|---|---|---|---|---|
+|Carta de servicios | Interna | Interna | Fortaleza |
+|Las nuevas manera de recuperación con la IA| Externa | Tecnológica | Oportunidad |
+|Posibles cambios en las leyes por el posible cambio de gobierno | Externa | Político | Amenaza |
+|REBIUN| Externa| Competitivo | Debilidad |
+## Cambio climático
+Si es relevante para la universidad, ya que la universidad y por tanto la biblioteca necesitan cumplir las exigencias de sostenibilidad que afectan entre otras cosas, al gasto de recursos naturales (agua, luz) que puede hacer la biblioteca.
+## Partes interesadas
+|
 </body></html><!--EndFragment-->
 </body>
 </html>
