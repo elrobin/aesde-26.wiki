@@ -109,6 +109,9 @@ Si es relevante para la universidad, ya que la universidad y por tanto la biblio
 ## Partes interesadas
 |Parte interesada| Requisito pertinente ¿Qué espera de la biblioteca| Poder (alto/bajo) | Interés (alto/bajo)|
 |---|---|---|---|
-
+|Alumnos de grado, tanto de Documentación, Comunicación y Odontología| Espera poner tener y obtener la información necearía de los temas tratados en el grado| Poder alto | Interés alto|
+| Profesores e investigadores | Tener acceso a información de interés y a bases de datos relevantes| Poder alto | Interés alto|
+| Gente no universitaria| Poder acceder a la información de la biblioteca de manera comoda y sin dificultades| Poder bajo | Interés bajo|
+|Alumnos de master y doctorado| Poder tener acceso a la información de manera remota, base de datos especializadas en sus temas de estudio, prestamo interbibliotecario| Poder alto | Interes alto|
 
  
