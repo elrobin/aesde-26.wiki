@@ -601,4 +601,30 @@ La experiencia de la BUG
 | **Funcional** | Servicio de Atención al Contribuyente de Ciudad Real (Junta de Comunidades de Castilla-La Mancha) | Cómo se atiende en mostrador: tiempo de espera, identificación de quien atiende y seguimiento publicado de los compromisos | **Práctica** | Otro sector con la misma función (atender y orientar en persona), donde la sesión indica que hay más apertura y menos actitud defensiva. Publica el cumplimiento de su Carta de Servicios cada trimestre | Tiempo medio de espera frente a su compromiso (menos de 10 o de 20 minutos según el tipo de atención) | Informes "Cumplimiento objetivos Carta de Servicios" (jccm.es) |
 | **Genérico** | Aeropuerto Federico García Lorca Granada-Jaén (Aena) | Cómo se orienta a personas que no conocen el espacio: señalización y facilidad de desplazamiento | **Práctica** | Como en el caso de las facturas de Xerox, se busca a quien mejor hace un proceso concreto, sea del sector que sea. Equivale al problema de localizar documentos en estantería | Puntuación de señalización y facilidad de desplazamiento en la Encuesta de Calidad Percibida (escala 1-5) | Notas de prensa de Aena sobre la Encuesta de Calidad Percibida (aena.es) |
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+# Contexto de la organización: Biblioteca del Colegio Máximo (UGR)
 
+## 1. Cuestiones del contexto
+
+| Cuestión | Interna o externa | Dimensión | ¿FODA? |
+|---|---|---|---|
+| Google Scholar y los asistentes de IA compiten con Primo y las bases de datos como primera fuente de búsqueda *(interpretación)* | Externa | Tecnológica | Amenaza |
+| Pertenencia al CBUA: sistema común Alma/Primo y préstamo CBUA e interbibliotecario | Externa | Económica | Oportunidad |
+| Plantilla de cinco personas: una ausencia deja el mostrador sin cubrir | Interna | Interna (personas) | Debilidad |
+| Fondo en libre acceso con dos clasificaciones (CDU y Odontología), lo que dificulta la localización | Interna | Interna (procesos y colección) | Debilidad |
+| Medición periódica de la satisfacción con LibQual+ desde 2011-12 | Interna | Interna (sistema de gestión) | Fortaleza |
+
+
+## 2. Cambio climático
+
+**Sí, es una cuestión pertinente**, aunque con un alcance modesto. Granada tiene olas de calor cada vez más frecuentes, y el Colegio Máximo es un espacio de 489 m² cuyo uso se concentra en los exámenes, en pleno calor de junio y septiembre. El servicio de sala y de puestos de lectura ya es vulnerable a averías, a la caída de la red y a picos de demanda (Flujo 2). El calor extremo afecta al confort, a la permanencia de los estudiantes en la sala y al funcionamiento de los equipos, y puede llevarlos a estudiar en otro sitio. Además, la UGR tiene compromisos de sostenibilidad que el centro puede apoyar con su consumo energético y con la Sanción Solidaria, que ya tiene un enfoque social. Descartarlo dejaría fuera un riesgo real que la cláusula 6.1 exigiría planificar. Sin embargo, no se ha verificado el estado de la climatización del edificio, y esa decisión depende de la UGR y no del centro, de modo que el margen de acción propio es limitado.
+
+## 3. Partes interesadas
+
+| Parte interesada | Requisito pertinente (¿qué espera de la biblioteca?) | Poder | Interés |
+|---|---|---|---|
+| Estudiantes de Comunicación y Documentación y de Odontología | Encontrar documentos sin ayuda, puestos y ordenadores operativos en exámenes, y normas claras | Bajo | Alto |
+| Profesorado de las dos facultades | Bibliografía recomendada por asignatura (Leganto), recursos electrónicos y formación a medida | Alto | Alto |
+| BUG y UGR (Rectorado, Vicerrectorado y Unidad de Calidad) *(no usuarios)* | Que el centro cumpla los procedimientos del sistema ISO 9001 y EFQM y aporte datos y evidencias | Alto | Alto |
+| Editoriales y proveedores de recursos y de equipamiento *(no usuarios)* | Licencias respetadas, contratos claros y pagos puntuales | Alto | Bajo |
+| CBUA y las otras nueve universidades socias *(no usuarios)* | Reciprocidad en el préstamo y uso correcto de Alma y CatCBUA | Alto | Bajo |
