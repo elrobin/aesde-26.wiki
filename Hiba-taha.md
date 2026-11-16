@@ -352,13 +352,13 @@ Cláusulas sin evidencia visible :
 ------------------------------------------------------------------------------------------------------------------------------------------
 1. Cuestiones del contexto
 
-| Cuestión | Interna / externa | Dimensión | F / D / O / A | 
-|---|---|---|---|---|
-| Los usuarios resuelven cada vez más sus búsquedas con IA generativa y Google Scholar, en lugar de usar el catálogo y las bases de datos. | Externa | Tecnológica / competitiva | Amenaza | 
-| Los acuerdos de acceso abierto negociados por consorcios (CBUA, CRUE) permiten publicar en abierto sin coste extra para los autores. | Externa | Política / legal | Oportunidad | 
-| Los precios de las suscripciones a revistas suben más rápido que el presupuesto de la biblioteca. | Externa | Económica | Amenaza | 
-| El personal tiene poca formación en gestión de datos de investigación y ciencia abierta. | Interna | Conocimientos | Debilidad | 
-| La Estrategia BUG 2024-2031 marca una dirección clara, con alianzas ya establecidas (CBUA, REBIUN). | Interna | Dirección estratégica | Fortaleza | 
+| Cuestión | Interna / externa | Dimensión | F / D / O / A |
+|---|---|---|---|
+| Los usuarios resuelven cada vez más sus búsquedas con IA generativa y Google Scholar, en lugar de usar el catálogo y las bases de datos. | Externa | Tecnológica / competitiva | Amenaza |
+| Los acuerdos de acceso abierto negociados por consorcios (CBUA, CRUE) permiten publicar en abierto sin coste extra para los autores. | Externa | Política / legal | Oportunidad |
+| Los precios de las suscripciones a revistas suben más rápido que el presupuesto de la biblioteca. | Externa | Económica | Amenaza |
+| El personal tiene poca formación en gestión de datos de investigación y ciencia abierta. | Interna | Conocimientos | Debilidad |
+| La Estrategia BUG 2024-2031 marca una dirección clara, con alianzas ya establecidas (CBUA, REBIUN). | Interna | Dirección estratégica | Fortaleza |
 
 2. Cambio climático
 
@@ -367,9 +367,9 @@ Sí, es una cuestión pertinente. Granada sufre olas de calor cada vez más frec
 3. Partes interesadas
 
 | Parte interesada | Requisito pertinente | Poder | Interés |
-|---|---|---|---|---|
-| Estudiantes | Espacios de estudio, horarios amplios y acceso rápido a la bibliografía. | Bajo | Alto | 
-| Vicerrectorado / equipo de gobierno de la UGR | Servicio eficiente, cumplimiento de la estrategia y buen uso del presupuesto. | Alto | Alto | 
+|---|---|---|---|
+| Estudiantes | Espacios de estudio, horarios amplios y acceso rápido a la bibliografía. | Bajo | Alto |
+| Vicerrectorado / equipo de gobierno de la UGR | Servicio eficiente, cumplimiento de la estrategia y buen uso del presupuesto. | Alto | Alto |
 | Editoriales y proveedores (p. ej., Elsevier) | Renovación de los contratos de suscripción en sus condiciones. | Alto | Bajo |
-| CBUA y REBIUN | Participación activa y cooperación en la compra y el préstamo. | Bajo | Alto | 
-| ANECA / Junta de Andalucía | Datos e indicadores de calidad y apoyo a la evaluación de la investigación. | Alto | Bajo | 
+| CBUA y REBIUN | Participación activa y cooperación en la compra y el préstamo. | Bajo | Alto |
+| ANECA / Junta de Andalucía | Datos e indicadores de calidad y apoyo a la evaluación de la investigación. | Alto | Bajo |
