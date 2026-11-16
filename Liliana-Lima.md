@@ -370,3 +370,33 @@ Los datos muestran que la UGR ha tenido una evolución positiva, con un crecimie
 
 
 [Benchmarking_AESDE_UGR_Resultados.xlsx](https://github.com/user-attachments/files/34625159/Benchmarking_AESDE_UGR_Resultados.xlsx)
+
+
+# Aula: La organización y su entorno - El contexto de la organización
+
+### 1. Cuestiones del contexto
+
+| Cuestión | Interna o externa | Dimensión (PESTEL o interna) | ¿Fortaleza, debilidad, oportunidad o amenaza? |
+| :--- | :--- | :--- | :--- |
+| Herramientas de Inteligencia Artificial generativa y buscadores comerciales como ChatGPT y Google Scholar (Universidad de Granada, 2024, https://biblioteca.ugr.es/) | Externa | Tecnológica (PESTEL) | Amenaza, ya que los estudiantes pueden eludir el catálogo y los servicios de la biblioteca al recurrir a motores que ofrecen respuestas inmediatas sin control de veracidad académica. |
+| Financiación consorciada de licencias electrónicas y acuerdos transformativos mediante el CBUA (CBUA / UGR, 2024, http://cbua.es) | Externa | Económica (PESTEL) | Oportunidad, pues optimiza los recursos presupuestarios al garantizar el acceso a revistas electrónicas y costear tasas APC sin sobrecostes locales directos. |
+| Marco normativo estatal sobre acceso abierto y depósito de producción científica (LOSU y Ley de la Ciencia) (Moreno Pascual, 2016, http://biblioteca.ugr.es/investigacion/digibug) | Externa | Legal (PESTEL) | Oportunidad, dado que posiciona al repositorio institucional DIGIBUG como el servicio central indispensable para garantizar el cumplimiento de la ley. |
+| Infraestructura física especializada de 489 m² con 170 puestos de lectura y espacio Bibliomaker Máximo (Universidad de Granada, 2024, https://bibliotecaugr.libguides.com/maximo) | Interna | Recursos e infraestructura (Interna) | Fortaleza, ya que dota al centro de un espacio funcional en libre acceso para el aprendizaje y la creación digital de sus facultades de referencia. |
+| Falta de un organigrama formal propio y de registros estadísticos desagregados de uso y satisfacción (Moreno Pascual, 2016, https://biblioteca.ugr.es/informacion/organizacion) | Interna | Dirección estratégica y estructura (Interna) | Debilidad, porque imposibilita cuantificar el rendimiento técnico real de la sala y dificulta la toma de decisiones basada en la evidencia local. |
+
+
+### 2. Cambio climático
+
+Desde la perspectiva del apartado 4.1 de la norma ISO 9001:2026, la organización debe determinar únicamente aquellas cuestiones externas que afecten de manera directa a su propósito específico y a su capacidad para proporcionar servicios que satisfagan los requisitos de los usuarios. En este caso, los procesos nucleares de la unidad local son la consulta en sala, el préstamo, la formación y el acceso a recursos digitales mediante el catálogo Granatensis, tratándose de actividades informativas y pedagógicas desarrolladas en espacios interiores que no dependen críticamente de variables meteorológicas ni de oscilaciones climáticas directas. Además, la gestión de la eficiencia energética, las auditorías de consumo eléctrico y climatización, y el control de la huella de carbono corresponden a las políticas institucionales de la Gerencia de la Universidad de Granada en el marco de su Sistema de Gestión Ambiental (ISO 14001) y planes centralizados de infraestructura, y no al personal operativo de la biblioteca del centro. Por tanto, tras ser formalmente analizado, se concluye que el cambio climático queda fuera de las cuestiones que condicionan la conformidad y los resultados del sistema de gestión de la calidad de esta unidad local.
+
+
+
+### 3. Partes interesadas
+
+| Parte interesada | Requisito pertinente ¿Qué espera de la biblioteca? | Poder (alto/bajo) | Interés (alto/bajo) |
+| :--- | :--- | :--- | :--- |
+| Proveedores y editoriales de bases de datos científicas como Elsevier (Moreno Pascual, 2016, http://biblioteca.ugr.es/biblioteca-electronica/bases-datos) | Exigen el estricto cumplimiento de los acuerdos de licencia electrónica y la formalización puntual de los pagos contractuales. | Alto, porque tienen la capacidad de suspender el suministro de colecciones electrónicas esenciales para la universidad. | Bajo, ya que su operativa comercial se centra en la negociación marco y no en las dinámicas locales de la sala de estudio. |
+| Consorcio de Bibliotecas Universitarias de Andalucía - CBUA (Universidad de Granada, 2024, http://cbua.es) | Demanda la participación coordinada en adquisiciones conjuntas, el uso del catálogo colectivo andaluz y el cumplimiento del préstamo interbibliotecario. | Alto, dado que gestiona de manera centralizada una partida económica superior a 3,2 millones de euros en recursos compartidos. | Alto, puesto que requiere la alineación técnica continua de todos los centros asociados para asegurar la eficacia de la red. |
+| Vicerrectorado de Calidad y Gerencia de la UGR (Universidad de Granada, 2024, https://calidad.ugr.es/) | Demanda el cumplimiento de los compromisos de la Carta de Servicios y la superación anual de la auditoría de certificación ISO 9001 institucional. | Alto, al ostentar la potestad legal para asignar las partidas presupuestarias anuales y autorizar las plantillas de personal. | Alto, pues los resultados de evaluación y excelencia de la biblioteca computan directamente en la reputación global de la universidad. |
+| Estudiantes de Grado y Posgrado de Documentación y Odontología (Universidad de Granada, 2024, https://bibliotecaugr.libguides.com/maximo) | Esperan instalaciones confortables, disponibilidad de manuales obligatorios, conectividad fiable y un horario de apertura continuado. | Bajo, debido a que a nivel individual no poseen capacidad directa de decisión presupuestaria ni normativa sobre el centro. | Alto, porque dependen de los recursos, espacios y puestos de estudio de la sala para el rendimiento de su actividad académica cotidiana. |
+| Profesorado e Investigadores (PDI) de las facultades del centro (Moreno Pascual, 2016, http://biblioteca.ugr.es/servicios) | Requieren asesoramiento especializado en sexenios y acreditaciones, suscripción a revistas temáticas y tramitación ágil de APCs en abierto. | Alto, ya que integran los consejos de departamento y comisiones académicas con influencia en las políticas bibliotecarias. | Alto, al estar ligada su producción investigadora y evaluación profesional a los recursos provistos por el sistema. |
