@@ -200,3 +200,27 @@ Dos productos, dos servicios y dos procesos de la biblioteca:
 - Servicio: implica una actividad que se realiza entre la biblioteca y el usuario para satisfacer una necesidad por ejemplo, el préstamo bibliotecario y la formación de usuarios, que requieren atención o interacción con las personas.
 
 - Proceso: es un conjunto de actividades relacionadas entre sí que transforma unas entradas en resultados por ejemplo, la adquisición de fondos y la catalogación, que incluyen distintas tareas para que los documentos puedan incorporarse a la colección y consultarse.
+
+T5S1
+Cuestiones de texto
+
+| Cuestión | Interna o externa | Dimensión (PESTEL o interna) | Fortaleza, debilidad, oportunidad o amenaza |
+|---|---|---|---|
+| Existencia de una estrategia propia (BUG 2024–2031). | Interna | Interna: planificación y gestión | Fortaleza |
+| Participación en redes como CBUA y REBIUN. | Externa | Política / Legal | Oportunidad |
+| Adaptación a las nuevas tecnologías y a la digitalización. | Externa | Tecnológica | Oportunidad / Amenaza |
+| Competencia de plataformas digitales comerciales y proveedores privados de información científica. | Externa | Tecnológica / Económica | Amenaza |
+| Necesidad de mejorar la calidad de los servicios y responder a las expectativas de los usuarios. | Interna | Interna: calidad y orientación al usuario | Debilidad / Oportunidad |
+
+2. Cambio climático
+Sí, es una cuestión pertinente porque puede afectar a las instalaciones, la conservación de las colecciones y el bienestar de los usuarios la biblioteca debe contribuir a la sostenibilidad mediante el ahorro energético, la reducción del consumo de papel y el uso responsable de los recursos.
+
+3. Partes interesadas
+
+| Parte interesada | Requisito pertinente: ¿Qué espera de la biblioteca? | Poder | Interés |
+|---|---|---|---|
+| Estudiantes | Acceso a recursos bibliográficos y electrónicos, espacios de estudio y atención de calidad. | Alto | Alto |
+| Personal docente e investigador (PDI) | Acceso a información científica, apoyo a la investigación y difusión de publicaciones. | Alto | Alto |
+| Equipo de gobierno de la UGR | Eficiencia en la gestión, cumplimiento de objetivos y alineación con la estrategia universitaria. | Alto | Alto |
+| Personal de la biblioteca | Buenas condiciones laborales, formación continua y recursos suficientes. | Medio | Alto |
+| CBUA y REBIUN | Cooperación, intercambio de recursos y participación en proyectos conjuntos. | Alto | Alto |
