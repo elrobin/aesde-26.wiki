@@ -202,6 +202,7 @@ Dos productos, dos servicios y dos procesos de la biblioteca:
 - Proceso: es un conjunto de actividades relacionadas entre sí que transforma unas entradas en resultados por ejemplo, la adquisición de fondos y la catalogación, que incluyen distintas tareas para que los documentos puedan incorporarse a la colección y consultarse.
 
 T5S1
+
 Cuestiones de texto
 
 | Cuestión | Interna o externa | Dimensión (PESTEL o interna) | Fortaleza, debilidad, oportunidad o amenaza |
