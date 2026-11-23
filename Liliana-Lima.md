@@ -404,3 +404,40 @@ Desde la perspectiva del apartado 4.1 de la norma ISO 9001:2026, la organizació
 
 
 fórmula: =ARRAYFORMULA(REGEXREPLACE(IMPORTFEED("https://www.ugr.es/rss.xml"; "items title"; FALSO; 20); "<[^>]+>"; ""))
+
+
+# Aula: Del concepto al indicador
+
+1. Préstamo domiciliario
+
+Servicio | Produce | Objetivo | Factor crítico de éxito
+Préstamo domiciliario | Transacciones de préstamo y devolución de ejemplares físicos a los usuarios | Conseguir que, durante el curso académico 2026-2027, al menos el 80% de los usuarios encuentren disponibles los ejemplares físicos de bibliografía recomendada en el momento de solicitarlos, manteniendo un nivel de satisfacción con el servicio igual o superior a 4 sobre 5 | Disponibilidad real en estantería (adecuación de la política de ejemplares múltiples y cumplimiento estricto de los plazos de devolución) y agilidad en la gestión del mostrador |
+
+| Campo | Descripción|
+|---|---|
+| Nombre | Tasa de disponibilidad de la bibliografía recomendada |
+| Servicio | Préstamo domiciliario |
+| Objetivo al que responde | Conseguir que, durante el curso académico 2026-2027, al menos el 80% de los usuarios encuentren disponibles los ejemplares físicos de bibliografía recomendada en el momento de solicitarlos |
+| Concepto y dimensión | Calidad del servicio · rendimiento |
+| Fórmula | (préstamos entregados en la fecha acordada o antes / préstamos entregados) × 100 |
+| Definiciones | "Fecha acordada": la fecha del contrato de préstamo aceptado por el cliente. |
+| Fuente de los datos | https://biblioteca.ugr.es/servicios/prestamo |
+| Periodicidad | trimestralmente |
+| Meta | > 80% |
+
+2. Préstamo intercampus y CBUA
+
+Servicio | Produce | Objetivo | Factor crítico de éxito
+Préstamo intercampus y CBUA | Operaciones de préstamo y devolución de copias físicas y/o digitales para usuarios de diferentes campus | Conseguir que, durante el curso académico 2026-2027, al menos el 95% de los usuarios encuentren disponibles los ejemplares físicos de bibliografía recomendada en el momento de solicitarlos, manteniendo un nivel de satisfacción con el servicio igual o superior a 4,5 sobre 5  | Acceso a múltiples copias físicas y al funcionamiento de los sistemas de coordinación entre facultades/bibliotecas, así como a la plataforma en línea. |
+
+| Campo | Descripción|
+|---|---|
+| Nombre | Tasa de disponibilidad de la bibliografía recomendada en diferentes facultades/bibliotecas|
+| Servicio | Préstamo intercampus y CBUA |
+| Objetivo al que responde | Conseguir que, durante el curso académico 2026-2027, al menos el 95% de los usuarios encuentren disponibles los ejemplares físicos de bibliografía recomendada en el momento de solicitarlos |
+| Concepto y dimensión | Calidad del servicio · rendimiento |
+| Fórmula | |
+| Definiciones | Condiciones aceptadas para que el estudiante pueda utilizar libremente el sitio web |
+| Fuente de los datos | https://biblioteca.ugr.es/servicios/prestamo |
+| Periodicidad | cuatrimestralmente |
+| Meta | > 95% |
