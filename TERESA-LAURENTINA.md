@@ -231,6 +231,7 @@ T6S1
 Paso 1. Reparto
 
 Préstamo de portátiles y otros dispositivos
+
 Sala de lectura y puestos de estudio
  
 
@@ -240,3 +241,63 @@ Paso 2.La cadena
 |---|---|---|---|
 | Préstamo de portátiles y otros dispositivos | Préstamo temporal de portátiles, tabletas y otros dispositivos electrónicos a los usuarios de la biblioteca. | Atender al menos el 90 % de las solicitudes de préstamo de dispositivos durante el curso académico 2026-2027. | Disponer de suficientes dispositivos en buen estado, garantizar su mantenimiento y gestionar correctamente los préstamos y devoluciones. |
 | Sala de lectura y puestos de estudio | Espacios habilitados para la lectura, el estudio individual y el trabajo académico. | Alcanzar una ocupación media de al menos el 75 % de los puestos de estudio disponibles durante el curso académico 2026-2027. | Mantener espacios adecuados, suficientes puestos, mobiliario cómodo, buena iluminación, silencio y conexión wifi. |
+
+Paso 3. Las fichas de indicadores
+
+Indicador 1. Porcentaje de solicitudes de préstamo atendidas (Rendimiento)
+
+| Campo | |
+|---|---|
+| Nombre | Porcentaje de solicitudes de préstamo atendidas |
+| Servicio | Préstamo de portátiles y otros dispositivos |
+| Objetivo al que responde | Atender al menos el 90 % de las solicitudes de préstamo durante el curso 2026-2027. |
+| Concepto y dimensión | Mide la capacidad del servicio para responder a las solicitudes de los usuarios. Dimensión: eficacia. |
+| Fórmula | (Solicitudes atendidas / Total de solicitudes recibidas) × 100 |
+| Definiciones | Se considera solicitud atendida aquella en la que se ha proporcionado el dispositivo solicitado. |
+| Fuente de los datos | Registro de préstamos y solicitudes de la biblioteca. |
+| Periodicidad | Mensual. |
+| Limitaciones | No mide la satisfacción del usuario ni la calidad del dispositivo. |
+
+Indicador 2. Nivel de satisfacción con el préstamo de dispositivos (Satisfacción)
+
+| Campo | |
+|---|---|
+| Nombre | Nivel de satisfacción de los usuarios con el préstamo de dispositivos |
+| Servicio | Préstamo de portátiles y otros dispositivos |
+| Objetivo al que responde | Conseguir una valoración media mínima de 4 sobre 5 durante el curso 2026-2027. |
+| Concepto y dimensión | Mide la opinión de los usuarios sobre la calidad del servicio. Dimensión: satisfacción. |
+| Fórmula | Suma de las puntuaciones obtenidas / Número total de respuestas. |
+| Definiciones | Encuesta de satisfacción con una escala del 1 (muy insatisfecho) al 5 (muy satisfecho). |
+| Fuente de los datos | Encuestas realizadas a los usuarios de la biblioteca. |
+| Periodicidad | Trimestral. |
+| Limitaciones | Las respuestas dependen de la participación voluntaria de los usuarios. |
+
+Servicio 2. Sala de lectura y puestos de estudio
+
+Indicador 3. Porcentaje de ocupación de los puestos de estudio (Rendimiento)
+
+| Campo | |
+|---|---|
+| Nombre | Porcentaje de ocupación de los puestos de estudio |
+| Servicio | Sala de lectura y puestos de estudio |
+| Objetivo al que responde | Alcanzar una ocupación media mínima del 75 % durante el curso 2026-2027. |
+| Concepto y dimensión | Mide el grado de utilización de los puestos disponibles. Dimensión: eficiencia y utilización. |
+| Fórmula | (Número de puestos ocupados / Número total de puestos disponibles) × 100 |
+| Definiciones | Se consideran ocupados los puestos que están siendo utilizados por los usuarios en el momento de la medición. |
+| Fuente de los datos | Recuentos de ocupación realizados por el personal de la biblioteca. |
+| Periodicidad | Diaria, con cálculo de la media mensual. |
+| Limitaciones | La ocupación varía según la época del año y los horarios. |
+
+Indicador 4. Nivel de satisfacción con la sala de lectura (Satisfacción)
+
+| Campo | |
+|---|---|
+| Nombre | Nivel de satisfacción de los usuarios con la sala de lectura |
+| Servicio | Sala de lectura y puestos de estudio |
+| Objetivo al que responde | Obtener una valoración media mínima de 4 sobre 5 durante el curso 2026-2027. |
+| Concepto y dimensión | Mide la percepción de los usuarios sobre las condiciones de la sala. Dimensión: satisfacción. |
+| Fórmula | Suma de las puntuaciones obtenidas / Número total de respuestas. |
+| Definiciones | Encuesta valorada del 1 al 5 sobre comodidad, iluminación, limpieza, silencio y disponibilidad de puestos. |
+| Fuente de los datos | Encuestas de satisfacción realizadas a los usuarios. |
+| Periodicidad | Trimestral. |
+| Limitaciones | La percepción es subjetiva y depende de las necesidades de cada usuario. |
