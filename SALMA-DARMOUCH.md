@@ -608,7 +608,7 @@ La experiencia de la BUG
 
 | Cuestión | Interna o externa | Dimensión | ¿FODA? |
 |---|---|---|---|
-| Herramientas de Inteligencia Artificial generativa y buscadores comerciales como ChatGPT y Google Scholar (Universidad de Granada, 2024, https://biblioteca.ugr.es/) | Externa | Tecnológica | Amenaza, ya que los estudiantes pueden eludir el catálogo y los servicios de la biblioteca al recurrir a motores que ofrecen respuestas inmediatas sin control de veracidad académica. |
+| Herramientas de Inteligencia Artificial generativa y buscadores comerciales como ChatGPT y Google Scholar | Externa | Tecnológica | Amenaza, ya que los estudiantes pueden eludir el catálogo y los servicios de la biblioteca al recurrir a motores que ofrecen respuestas inmediatas sin control de veracidad académica. |
 | Pertenencia al CBUA: sistema común Alma/Primo y préstamo CBUA e interbibliotecario | Externa | Económica | Oportunidad |
 | Plantilla de cinco personas: una ausencia deja el mostrador sin cubrir | Interna | Interna (personas) | Debilidad |
 | Fondo en libre acceso con dos clasificaciones (CDU y Odontología), lo que dificulta la localización | Interna | Interna (procesos y colección) | Debilidad |
