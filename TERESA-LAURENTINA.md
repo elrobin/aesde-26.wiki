@@ -225,3 +225,17 @@ Sí, es una cuestión pertinente porque puede afectar a las instalaciones, la co
 | Equipo de gobierno de la UGR | Eficiencia en la gestión, cumplimiento de objetivos y alineación con la estrategia universitaria. | Alto | Alto |
 | Personal de la biblioteca | Buenas condiciones laborales, formación continua y recursos suficientes. | Medio | Alto |
 | CBUA y REBIUN | Cooperación, intercambio de recursos y participación en proyectos conjuntos. | Alto | Alto |
+
+T6S1
+
+Paso 1. Reparto
+
+    Préstamo de portátiles y otros dispositivos
+    Sala de lectura y puestos de estudio
+
+Paso 2.La cadena
+
+| Servicio | Produce | Objetivo | Factor crítico de éxito |
+|---|---|---|---|
+| Préstamo de portátiles y otros dispositivos | Préstamo temporal de portátiles, tabletas y otros dispositivos electrónicos a los usuarios de la biblioteca. | Atender al menos el 90 % de las solicitudes de préstamo de dispositivos durante el curso académico 2026-2027. | Disponer de suficientes dispositivos en buen estado, garantizar su mantenimiento y gestionar correctamente los préstamos y devoluciones. |
+| Sala de lectura y puestos de estudio | Espacios habilitados para la lectura, el estudio individual y el trabajo académico. | Alcanzar una ocupación media de al menos el 75 % de los puestos de estudio disponibles durante el curso académico 2026-2027. | Mantener espacios adecuados, suficientes puestos, mobiliario cómodo, buena iluminación, silencio y conexión wifi. |
