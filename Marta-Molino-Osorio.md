@@ -113,5 +113,26 @@ Si es relevante para la universidad, ya que la universidad y por tanto la biblio
 | Profesores e investigadores | Tener acceso a información de interés y a bases de datos relevantes| Poder alto | Interés alto|
 | Gente no universitaria| Poder acceder a la información de la biblioteca de manera comoda y sin dificultades| Poder bajo | Interés bajo|
 |Alumnos de master y doctorado| Poder tener acceso a la información de manera remota, base de datos especializadas en sus temas de estudio, prestamo interbibliotecario| Poder alto | Interes alto|
+#T6S1
+## Servicios
+|Servicio|Produce|Objetivo|Factor crítico de éxito|
+|---|---|---|---|
+|Ordenadores y puestos de consulta|Sitios para estudiar y acceso a internet| Que ambos estén en sitios accesibles, estén limpios, que haya suficientes para los usuarios| Ordenadores fácilmente accesibles y actualizados y puestos de consulta limpios y cerca de los materiales de consulta|
+|Catálogo (Granatensis)|Lugar en internet para consultar los documentos que tienen la biblioteca| Que sea una herramienta útil y accesible 24h para la consulta de las colecciones de documentos de la biblioteca| La satisfacción del usuario con la herramienta|
+## Indicadores
+| Campo |Ordenadores y puestos de consulta |
+|---|---|
+| Nombre | |
+| Servicio | |
+| Objetivo al que responde | |
+| Concepto y dimensión | |
+| Fórmula | |
+| Definiciones | |
+| Fuente de los datos | |
+| Periodicidad | |
+| Meta | |
+| Sentido | |
+| Limitaciones | |
+
 
  
