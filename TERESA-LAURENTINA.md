@@ -230,8 +230,9 @@ T6S1
 
 Paso 1. Reparto
 
-    Préstamo de portátiles y otros dispositivos
-    Sala de lectura y puestos de estudio
+Préstamo de portátiles y otros dispositivos
+Sala de lectura y puestos de estudio
+ 
 
 Paso 2.La cadena
 
