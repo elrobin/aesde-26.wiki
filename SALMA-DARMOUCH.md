@@ -628,3 +628,78 @@ La experiencia de la BUG
 | BUG y UGR (Rectorado, Vicerrectorado y Unidad de Calidad) *(no usuarios)* | Que el centro cumpla los procedimientos del sistema ISO 9001 y EFQM y aporte datos y evidencias | Alto | Alto |
 | Editoriales y proveedores de recursos y de equipamiento *(no usuarios)* | Licencias respetadas, contratos claros y pagos puntuales | Alto | Bajo |
 | CBUA y las otras nueve universidades socias *(no usuarios)* | Reciprocidad en el préstamo y uso correcto de Alma y CatCBUA | Alto | Bajo |
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+# Servicios elegidos
+1. Información y referencia en el mostrador
+## Paso 2. La cadena
+
+| Servicio | Produce | Objetivo | Factor crítico de éxito |
+|---|---|---|---|
+| Información y referencia en el mostrador | Respuestas a las consultas de los usuarios | Aumentar la proporción de consultas que se resuelven en el momento durante el curso 2026-27 respecto al curso anterior | Personal bien formado y con buen conocimiento de los recursos |
+| Formación de usuarios | Sesiones de formación | Aumentar las asistencias a formación por usuario durante el curso 2026-27 respecto al curso anterior | Buena difusión de las sesiones y coordinación con el profesorado |
+
+---
+
+## Paso 3. Las fichas
+
+### Información y referencia en el mostrador
+
+#### Ficha: Consultas resueltas en el momento
+
+| Campo | |
+|---|---|
+| Nombre | Proporción de consultas resueltas en el momento |
+| Servicio | Información y referencia en el mostrador |
+| Objetivo al que responde | Aumentar la proporción de consultas que se resuelven en el momento |
+| Concepto y dimensión | Calidad del servicio. Dimensión: eficacia |
+| Fórmula | Consultas resueltas en el momento ÷ Total de consultas |
+| Definiciones | **Consulta:** pregunta de un usuario en el mostrador. **Resuelta en el momento:** el usuario recibe respuesta sin tener que volver ni ser derivado a otra persona |
+| Fuente de los datos | Registro de consultas del personal del mostrador |
+| Periodicidad | Anual |
+| Limitaciones | Depende de que el personal anote todas las consultas. Una consulta resuelta no siempre es una respuesta correcta |
+
+#### Ficha: Satisfacción con la atención
+
+| Campo | |
+|---|---|
+| Nombre | Satisfacción con la atención en el mostrador |
+| Servicio | Información y referencia en el mostrador |
+| Objetivo al que responde | Que los usuarios estén satisfechos con la atención recibida |
+| Concepto y dimensión | Calidad percibida. Dimensión: satisfacción del usuario |
+| Fórmula | Suma de las puntuaciones de las encuestas ÷ Número de encuestas |
+| Definiciones | **Puntuación:** valoración de muy insatisfecho a muy satisfecho en una encuesta breve |
+| Fuente de los datos | Encuesta de satisfacción a los usuarios |
+| Periodicidad | Anual |
+| Limitaciones | Responde poca gente y suele ser la más satisfecha o la más molesta. Mide la opinión, no la calidad real de la respuesta |
+
+---
+
+### Formación de usuarios
+
+#### Ficha: Asistencias a formación
+
+| Campo | |
+|---|---|
+| Nombre | Asistencias a formación por usuario potencial |
+| Servicio | Formación de usuarios |
+| Objetivo al que responde | Aumentar las asistencias a formación |
+| Concepto y dimensión | Uso del servicio. Dimensión: alcance |
+| Fórmula | Número de asistencias a sesiones ÷ Número de usuarios potenciales |
+| Definiciones | **Asistencia:** una persona que participa en una sesión. **Usuario potencial:** estudiantes, profesorado y personal de la universidad |
+| Fuente de los datos | Listas de asistencia y datos de población de la universidad |
+| Periodicidad | Anual |
+| Limitaciones | Mide cantidad, no si se ha aprendido. Una persona que asiste a varias sesiones cuenta varias veces |
+
+#### Ficha: Satisfacción con la formación
+
+| Campo | |
+|---|---|
+| Nombre | Satisfacción con la formación recibida |
+| Servicio | Formación de usuarios |
+| Objetivo al que responde | Que, al aumentar las asistencias, la calidad de la formación se mantenga |
+| Concepto y dimensión | Calidad percibida. Dimensión: satisfacción del usuario |
+| Fórmula | Suma de las puntuaciones de las encuestas ÷ Número de encuestas |
+| Definiciones | **Puntuación:** valoración de muy insatisfecho a muy satisfecho en una encuesta al terminar la sesión |
+| Fuente de los datos | Encuesta al final de cada sesión |
+| Periodicidad | Anual |
+| Limitaciones | Responde solo parte de los asistentes. Mide la opinión, no el aprendizaje |
