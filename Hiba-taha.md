@@ -380,6 +380,17 @@ Sí, es una cuestión pertinente. Granada sufre olas de calor cada vez más frec
 -----------------------------------------------------------------------------------------------------------------------------------------
 
 Tarea: fichas de indicadores para la Biblioteca del Colegio Máximo
+PASO 1 : 
+Los dos servicios elegidos . 
+--> Herramientas de apoyo (gestores bibliográficos, Turnitin, herramientas de IA)
+-->Colección y adquisiciones
+
+PASO 2 : 
+| Servicio | Produce | Objetivo | Factor crítico de éxito |
+|---|---|---|---|
+| Herramientas de apoyo (gestores bibliográficos, Turnitin, herramientas de IA) | Acceso y cuentas activas en gestores bibliográficos y Turnitin; asesorías y sesiones de apoyo; guías y tutoriales; resolución de incidencias | Aumentar un 20 % el número de usuarios activos de los gestores bibliográficos y Turnitin entre el inicio y el cierre del curso 2026-27, respecto al curso 2025-26, medido con las estadísticas de los proveedores | Que el alumnado y el profesorado conozcan las herramientas y la ayuda que ofrece la biblioteca, con difusión coordinada con el profesorado y con las sesiones de formación |
+|  Colección y adquisiciones | Colección impresa y electrónica seleccionada, adquirida y catalogada; acceso a recursos electrónicos; informes de evaluación de la colección | Que al cierre del curso 2026-27 esté disponible en el catálogo al menos el 90 % de los títulos de la bibliografía recomendada en las guías docentes del Colegio Máximo, medido con el cruce guías docentes-catálogo | Acceso a las guías docentes actualizadas y coordinación con el profesorado para recibir sus peticiones a tiempo, con presupuesto suficiente |
+
 
 
 
