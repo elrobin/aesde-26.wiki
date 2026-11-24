@@ -377,7 +377,6 @@ Los datos muestran que la UGR ha tenido una evolución positiva, con un crecimie
 ### 1. Cuestiones del contexto
 
 | Cuestión | Interna o externa | Dimensión (PESTEL o interna) | ¿Fortaleza, debilidad, oportunidad o amenaza? |
-| :--- | :--- | :--- | :--- |
 | Herramientas de Inteligencia Artificial generativa y buscadores comerciales como ChatGPT y Google Scholar (Universidad de Granada, 2024, https://biblioteca.ugr.es/) | Externa | Tecnológica (PESTEL) | Amenaza, ya que los estudiantes pueden eludir el catálogo y los servicios de la biblioteca al recurrir a motores que ofrecen respuestas inmediatas sin control de veracidad académica. |
 | Financiación consorciada de licencias electrónicas y acuerdos transformativos mediante el CBUA (CBUA / UGR, 2024, http://cbua.es) | Externa | Económica (PESTEL) | Oportunidad, pues optimiza los recursos presupuestarios al garantizar el acceso a revistas electrónicas y costear tasas APC sin sobrecostes locales directos. |
 | Marco normativo estatal sobre acceso abierto y depósito de producción científica (LOSU y Ley de la Ciencia) (Moreno Pascual, 2016, http://biblioteca.ugr.es/investigacion/digibug) | Externa | Legal (PESTEL) | Oportunidad, dado que posiciona al repositorio institucional DIGIBUG como el servicio central indispensable para garantizar el cumplimiento de la ley. |
@@ -394,7 +393,6 @@ Desde la perspectiva del apartado 4.1 de la norma ISO 9001:2026, la organizació
 ### 3. Partes interesadas
 
 | Parte interesada | Requisito pertinente ¿Qué espera de la biblioteca? | Poder (alto/bajo) | Interés (alto/bajo) |
-| :--- | :--- | :--- | :--- |
 | Proveedores y editoriales de bases de datos científicas como Elsevier (Moreno Pascual, 2016, http://biblioteca.ugr.es/biblioteca-electronica/bases-datos) | Exigen el estricto cumplimiento de los acuerdos de licencia electrónica y la formalización puntual de los pagos contractuales. | Alto, porque tienen la capacidad de suspender el suministro de colecciones electrónicas esenciales para la universidad. | Bajo, ya que su operativa comercial se centra en la negociación marco y no en las dinámicas locales de la sala de estudio. |
 | Consorcio de Bibliotecas Universitarias de Andalucía - CBUA (Universidad de Granada, 2024, http://cbua.es) | Demanda la participación coordinada en adquisiciones conjuntas, el uso del catálogo colectivo andaluz y el cumplimiento del préstamo interbibliotecario. | Alto, dado que gestiona de manera centralizada una partida económica superior a 3,2 millones de euros en recursos compartidos. | Alto, puesto que requiere la alineación técnica continua de todos los centros asociados para asegurar la eficacia de la red. |
 | Vicerrectorado de Calidad y Gerencia de la UGR (Universidad de Granada, 2024, https://calidad.ugr.es/) | Demanda el cumplimiento de los compromisos de la Carta de Servicios y la superación anual de la auditoría de certificación ISO 9001 institucional. | Alto, al ostentar la potestad legal para asignar las partidas presupuestarias anuales y autorizar las plantillas de personal. | Alto, pues los resultados de evaluación y excelencia de la biblioteca computan directamente en la reputación global de la universidad. |
@@ -413,31 +411,56 @@ fórmula: =ARRAYFORMULA(REGEXREPLACE(IMPORTFEED("https://www.ugr.es/rss.xml"; "i
 Servicio | Produce | Objetivo | Factor crítico de éxito
 Préstamo domiciliario | Transacciones de préstamo y devolución de ejemplares físicos a los usuarios | Conseguir que, durante el curso académico 2026-2027, al menos el 80% de los usuarios encuentren disponibles los ejemplares físicos de bibliografía recomendada en el momento de solicitarlos, manteniendo un nivel de satisfacción con el servicio igual o superior a 4 sobre 5 | Disponibilidad real en estantería (adecuación de la política de ejemplares múltiples y cumplimiento estricto de los plazos de devolución) y agilidad en la gestión del mostrador |
 
-| Campo | Descripción|
-|---|---|
-| Nombre | Tasa de disponibilidad de la bibliografía recomendada |
-| Servicio | Préstamo domiciliario |
-| Objetivo al que responde | Conseguir que, durante el curso académico 2026-2027, al menos el 80% de los usuarios encuentren disponibles los ejemplares físicos de bibliografía recomendada en el momento de solicitarlos |
-| Concepto y dimensión | Calidad del servicio · rendimiento |
-| Fórmula | (préstamos entregados en la fecha acordada o antes / préstamos entregados) × 100 |
-| Definiciones | "Fecha acordada": la fecha del contrato de préstamo aceptado por el cliente. |
-| Fuente de los datos | https://biblioteca.ugr.es/servicios/prestamo |
-| Periodicidad | trimestralmente |
-| Meta | > 80% |
+| Campo | Descripción |
+| :--- | :--- |
+| **Nombre** | Tasa de disponibilidad inmediata de la bibliografía recomendada en préstamo domiciliario |
+| **Servicio** | Préstamo domiciliario |
+| **Objetivo al que responde** | Conseguir que, durante el curso académico 2026-2027, al menos el 80 % de los usuarios encuentren disponibles los ejemplares físicos de bibliografía recomendada en el momento de solicitarlos. |
+| **Concepto y dimensión** | Calidad del servicio (rendimiento objetivo) · Eficacia (ISO 9000:2026, 3.7.17)10 y Confiabilidad / Disponibilidad (ISO 9000:2026, 3.5.12 y 3.10.1)1112. |
+| **Fórmula** | $(\text{N.º de solicitudes de bibliografía recomendada atendidas en el momento} \div \text{N.º total de solicitudes de bibliografía recomendada}) \times 100$ |
+| **Definiciones** | **Bibliografía recomendada:** Títulos vinculados a las guías docentes de Comunicación, Documentación y Odontología en Leganto (integrado en PRADO) y Granatensis513.<br>**Disponibilidad inmediata:** Ejemplar físico en situación "en estantería / prestable" en el momento de la consulta o petición en mostrador. |
+| **Fuente de los datos** | Módulo de analítica de Alma / Granatensis (datos internos TPS y MIS/DSS)7, listas de lectura de Leganto5 y página normativa del servicio (https://biblioteca.ugr.es/servicios/prestamo)1415. |
+| **Limitaciones** | 1. El Anuario BUG 2024 publica el volumen total de préstamo a domicilio de toda la UGR (312.618 préstamos en 2024), pero no desagrega los datos para el Colegio Máximo, por lo que requiere extracción interna desde Alma48.<br>2. Si solo se miden préstamos ejecutados, no se captura la demanda insatisfecha (usuarios que ven el ejemplar prestado en Granatensis y no formalizan reserva).<br>3. No contabiliza el acceso alternativo a versiones electrónicas del manual. |
+| **Meta** | ≥ 80 % |
+
+| Campo | Descripción |
+| :--- | :--- |
+| **Nombre** | Índice de satisfacción global de los usuarios con el servicio de préstamo domiciliario |
+| **Servicio** | Préstamo domiciliario |
+| **Objetivo al que responde** | Mantener un nivel de satisfacción con el servicio de préstamo domiciliario igual o superior a 4 sobre 5 durante el curso académico 2026-2027. |
+| **Concepto y dimensión** | Calidad percibida (subjetiva) · Affect of Service / Information Control (LibQUAL+ / ServQual)1617. |
+| **Fórmula** | $\sum \text{Puntuaciones otorgadas por los encuestados (escala 1–5)} \div \text{N.º total de respuestas válidas al ítem de préstamo}$ |
+| **Definiciones** | **Satisfacción global:** Valoración subjetiva del usuario sobre la rapidez, claridad de plazos, trato en mostrador y disponibilidad del servicio1618. |
+| **Fuente de los datos** | Encuestas de satisfacción de usuarios (tótems en bibliotecas / colaboración con Secaba Lab y LibQUAL+) recogidas en el Anuario BUG 2024 (donde la satisfacción global de la BUG alcanzó 4,83 sobre 5 con 7.969 participantes en 2024/2025)6. |
+| **Limitaciones** | El Anuario BUG 2024 ofrece la puntuación global de la BUG (4,83/5), pero no publica el desglose específico por centro para el Colegio Máximo ni exclusivo para el mostrador de préstamo68; además, depende de la tasa de respuesta voluntaria. |
+| **Meta** | ≥ 4,0 sobre 5 (tomando como referencia el 4,83/5 alcanzado a nivel global de la BUG)6. |
+
 
 2. Préstamo intercampus y CBUA
 
 Servicio | Produce | Objetivo | Factor crítico de éxito
 Préstamo intercampus y CBUA | Operaciones de préstamo y devolución de copias físicas y/o digitales para usuarios de diferentes campus | Conseguir que, durante el curso académico 2026-2027, al menos el 95% de los usuarios encuentren disponibles los ejemplares físicos de bibliografía recomendada en el momento de solicitarlos, manteniendo un nivel de satisfacción con el servicio igual o superior a 4,5 sobre 5  | Acceso a múltiples copias físicas y al funcionamiento de los sistemas de coordinación entre facultades/bibliotecas, así como a la plataforma en línea. |
 
-| Campo | Descripción|
-|---|---|
-| Nombre | Tasa de disponibilidad de la bibliografía recomendada en diferentes facultades/bibliotecas|
-| Servicio | Préstamo intercampus y CBUA |
-| Objetivo al que responde | Conseguir que, durante el curso académico 2026-2027, al menos el 95% de los usuarios encuentren disponibles los ejemplares físicos de bibliografía recomendada en el momento de solicitarlos |
-| Concepto y dimensión | Calidad del servicio · rendimiento |
-| Fórmula | |
-| Definiciones | Condiciones aceptadas para que el estudiante pueda utilizar libremente el sitio web |
-| Fuente de los datos | https://biblioteca.ugr.es/servicios/prestamo |
-| Periodicidad | cuatrimestralmente |
-| Meta | > 95% |
+| Campo | Descripción |
+| :--- | :--- |
+| **Nombre** | Tasa de cumplimiento (éxito) de solicitudes de préstamo intercampus y CBUA |
+| **Servicio** | Préstamo intercampus y CBUA |
+| **Objetivo al que responde** | Alcanzar durante el curso 2026-2027 una tasa de cumplimiento igual o superior al 95 % en las solicitudes válidas de préstamo intercampus y CBUA. |
+| **Concepto y dimensión** | Calidad del servicio (rendimiento objetivo) · Eficacia (ISO 9000:2026, 3.7.17)10 y Confiabilidad (ISO 9000:2026, 3.5.12)11. |
+| **Fórmula** | $(\text{N.º de solicitudes intercampus y CBUA servidas satisfactoriamente} \div \text{N.º total de solicitudes válidas cursadas}) \times 100$ |
+| **Definiciones** | **Solicitud válida cursada:** Petición realizada por un usuario autorizado de la UGR a través de Granatensis o del catálogo CBUA sobre un ejemplar elegible para préstamo37.<br>**Solicitud servida:** Ejemplar recibido en la Biblioteca del Colegio Máximo y puesto a disposición del solicitante. |
+| **Fuente de los datos** | Sistema integrado Alma / Granatensis7, estadísticas consorciadas del Anuario BUG 2024 (en 2024 se registraron 1.556 préstamos CBUA, frente a 536 en 2020; y en préstamo interbibliotecario 3.421 servidos y 2.284 solicitados)421 y normativa en https://biblioteca.ugr.es/servicios/prestamo1415. |
+| **Limitaciones** | 1. El Anuario BUG 2024 refleja el volumen total de préstamos CBUA de la BUG (1.556), pero no diferencia cuántas peticiones se originaron en el Colegio Máximo ni distingue en esa cifra entre solicitudes cursadas y denegadas48.<br>2. La disponibilidad final en préstamos CBUA depende de políticas y tiempos de respuesta de bibliotecas externas a la UGR. |
+| **Meta** | ≥ 95 % |
+
+| Campo | Descripción |
+| :--- | :--- |
+| **Nombre** | Tiempo medio de suministro de ejemplares en préstamo intercampus y CBUA |
+| **Servicio** | Préstamo intercampus y CBUA |
+| **Objetivo al que responde** | Garantizar la agilidad logística necesaria para sostener un nivel de satisfacción con el servicio igual o superior a 4,5 sobre 5 durante el curso 2026-2027. |
+| **Concepto y dimensión** | Calidad del servicio (rendimiento objetivo) · Capacidad de respuesta / Característica de tiempo: puntualidad (ISO 9000:2026, 3.10.1)1216. |
+| **Fórmula** | $\sum (\text{Fecha de aviso de disponibilidad al usuario} - \text{Fecha de solicitud en Granatensis}) \div \text{N.º total de solicitudes servidas}$ |
+| **Definiciones** | **Tiempo de suministro:** Días hábiles transcurridos desde el registro de la solicitud en Granatensis hasta el envío del correo electrónico automático avisando al usuario para recoger el documento en el Colegio Máximo719. |
+| **Fuente de los datos** | Registros de flujo de circulación en Alma (fechas de solicitud y recepción en mostrador)7 y seguimiento de satisfacción en encuestas de la BUG (4,83/5 global en 2024/2025; 8,35/10 en Valor afectivo LibQUAL+)6. |
+| **Limitaciones** | Los días no lectivos, periodos vacacionales o retrasos en el correo interno/mensajería externa pueden distorsionar la media aritmética si no se excluyen de la serie o se analiza también la mediana. |
+| **Meta** | ≤ 3 días hábiles (intercampus UGR) / ≤ 5 días hábiles (CBUA), manteniendo una satisfacción ≥ 4,5 sobre 5. |
