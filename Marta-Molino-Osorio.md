@@ -117,8 +117,7 @@ Si es relevante para la universidad, ya que la universidad y por tanto la biblio
 ## Servicios
 |Servicio|Produce|Objetivo|Factor crítico de éxito|
 |---|---|---|---|
-|Ordenadores y puestos de consulta|Sitios para estudiar y acceso a internet| Que ambos estén en sitios accesibles, estén limpios, que haya suficientes para los usuarios| Ordenadores fácilmente accesibles y actualizados y puestos de consulta limpios y cerca de los materiales de consulta|
-|Catálogo (Granatensis)|Lugar en internet para consultar los documentos que tienen la biblioteca| Que sea una herramienta útil y accesible 24h para la consulta de las colecciones de documentos de la biblioteca| La satisfacción del usuario con la herramienta|
+|Espacios|Sitios adecuados para lectura, consulta, | Que ambos estén en sitios accesibles, estén limpios, que haya suficientes para los usuarios| Ordenadores fácilmente accesibles y actualizados y puestos de consulta limpios y cerca de los materiales de consulta|
 ## Indicadores
 | Campo |Ordenadores y puestos de consulta |
 |---|---|
