@@ -1,4 +1,5 @@
 Welcome to the aesde-26 wiki!
+------------------------------------------------------------------------------------------------------------------------------------------
 1.Un dato real
   170 puestos de consulta en la Biblioteca del Colegio Máximo
 2. Un documento real
@@ -39,7 +40,7 @@ Estructura, equipamiento y fondos de la Biblioteca del Colegio Máximo. Universi
 
 
 
-
+------------------------------------------------------------------------------------------------------------------------------------------
 
 
 
@@ -102,7 +103,7 @@ El catálogo Granatensis y los registros bibliográficos almacenan información 
 
 El servicio de préstamo intercampus permite coordinar distintas bibliotecas de la UGR para que un usuario pueda solicitar materiales ubicados en otro campus. Esto requiere compartir información sobre disponibilidad, usuarios y circulación de documentos entre diferentes unidades bibliotecarias.
 
-
+------------------------------------------------------------------------------------------------------------------------------------------
 
 Fase1: 
 1. Préstamo de libros
@@ -156,7 +157,7 @@ Fase2:
 
 
 
-
+------------------------------------------------------------------------------------------------------------------------------------------
 
 
 Parte 1 — Situar el caso en el marco TQM
@@ -210,7 +211,7 @@ Parte 2 — Reclasificar los datos objetivos según Wang & Strong
 
 
 
-
+-----------------------------------------------------------------------------------------------------------------------------------------
 1. Ítems tipo LibQUAL+ (Biblioteca del Colegio Máximo)
 
 Ítem 1 – Affect of Service
@@ -373,3 +374,13 @@ Sí, es una cuestión pertinente. Granada sufre olas de calor cada vez más frec
 | Editoriales y proveedores (p. ej., Elsevier) | Renovación de los contratos de suscripción en sus condiciones. | Alto | Bajo |
 | CBUA y REBIUN | Participación activa y cooperación en la compra y el préstamo. | Bajo | Alto |
 | ANECA / Junta de Andalucía | Datos e indicadores de calidad y apoyo a la evaluación de la investigación. | Alto | Bajo |
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+Tarea: fichas de indicadores para la Biblioteca del Colegio Máximo
+
+
+
+
