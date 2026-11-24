@@ -392,6 +392,73 @@ PASO 2 :
 |  Colección y adquisiciones | Colección impresa y electrónica seleccionada, adquirida y catalogada; acceso a recursos electrónicos; informes de evaluación de la colección | Que al cierre del curso 2026-27 esté disponible en el catálogo al menos el 90 % de los títulos de la bibliografía recomendada en las guías docentes del Colegio Máximo, medido con el cruce guías docentes-catálogo | Acceso a las guías docentes actualizadas y coordinación con el profesorado para recibir sus peticiones a tiempo, con presupuesto suficiente |
 
 
+PASO 3 : 
+
+Servicio 9. Herramientas de apoyo.
+
+| Campo | |
+|---|---|
+| Nombre | Variación de usuarios activos de gestores bibliográficos y Turnitin |
+| Servicio | 9. Herramientas de apoyo |
+| Objetivo al que responde | Aumentar un 20 % el número de usuarios activos de los gestores bibliográficos y Turnitin en el curso 2026-27 respecto al 2025-26 |
+| Concepto y dimensión | Uso de las herramientas. Dimensión: rendimiento (eficacia) |
+| Fórmula | ((Usuarios activos curso actual − Usuarios activos curso anterior) / Usuarios activos curso anterior) × 100 |
+| Definiciones | Usuario activo: persona con cuenta institucional que ha iniciado sesión o ha realizado al menos una acción (crear/editar referencias, enviar un documento a análisis) en el curso. Herramientas incluidas: gestores bibliográficos contratados y Turnitin. Se cuentan personas distintas, no sesiones. Curso: 1 septiembre – 31 agosto |
+| Fuente de los datos | Paneles de estadísticas de administración de cada proveedor (gestor bibliográfico y Turnitin) |
+| Periodicidad | Recogida trimestral; cálculo y análisis anual al cierre del curso |
+| Meta | ≥ +20 % respecto al curso 2025-26 |
+| Sentido | Ascendente (más es mejor) |
+| Limitaciones | Cada proveedor define "activo" de forma distinta; una persona puede tener cuentas en varias herramientas y duplicarse al sumar; no mide si el uso es correcto ni si se debe a la biblioteca; las herramientas de IA quedan fuera por falta de estadísticas |
+
+
+| Campo | |
+|---|---|
+| Nombre | Valoración media de utilidad de las asesorías y sesiones de apoyo |
+| Servicio | 9. Herramientas de apoyo |
+| Objetivo al que responde | Aumentar el uso de las herramientas: la calidad percibida de la ayuda es un factor que explica que se sigan usando |
+| Concepto y dimensión | Satisfacción de los usuarios. Dimensión: percepción de calidad |
+| Fórmula | Suma de las puntuaciones recibidas / Número de respuestas (escala 1-5) |
+| Definiciones | Puntuación: respuesta a "¿Te ha resultado útil esta asesoría o sesión?" (1 = nada útil, 5 = muy útil). Asesoría o sesión: ayuda individual o grupal sobre gestores bibliográficos o Turnitin, presencial o en línea |
+| Fuente de los datos | Encuesta breve tras cada asesoría o sesión (formulario en línea con enlace o QR) |
+| Periodicidad | Recogida continua; cálculo trimestral y anual |
+| Meta | ≥ 4,0 sobre 5 |
+| Sentido | Ascendente |
+| Limitaciones | La encuesta hoy probablemente no existe y habrá que crearla; sesgo de respuesta (contestan más quienes quedaron contentos); solo mide a quien recibe ayuda, no al resto de usuarios; con pocas respuestas la media es poco fiable |
+
+
+Servicio 10. Colección y adquisiciones.
+
+| Campo | |
+|---|---|
+| Nombre | Disponibilidad de la bibliografía recomendada |
+| Servicio | 10. Colección y adquisiciones |
+| Objetivo al que responde | Que al cierre del curso 2026-27 esté disponible en el catálogo al menos el 90 % de los títulos de la bibliografía recomendada en las guías docentes |
+| Concepto y dimensión | Adecuación de la colección a las necesidades docentes. Dimensión: rendimiento (eficacia) |
+| Fórmula | (Títulos de la bibliografía recomendada disponibles en el catálogo / Total de títulos de la bibliografía recomendada) × 100 |
+| Definiciones | Bibliografía recomendada: títulos indicados como básicos o recomendados en las guías docentes vigentes del curso. Disponible: localizable en Granatensis en formato impreso o con acceso electrónico activo. Cada título se cuenta una sola vez aunque aparezca en varias guías |
+| Fuente de los datos | Guías docentes del curso y catálogo (Granatensis); cruce manual o semiautomático (exportación de referencias y búsqueda por ISBN o título) |
+| Periodicidad | Anual, al cierre del curso (con una medición intermedia en febrero para actuar a tiempo) |
+| Meta | ≥ 90 % |
+| Sentido | Ascendente |
+| Limitaciones | El cruce requiere trabajo manual y bibliografía normalizada en las guías; ediciones distintas del mismo título pueden falsear el resultado; disponible no significa suficientes ejemplares ni que se use; si no hay medición previa, el primer año sirve de línea de base |
+
+| Campo | |
+|---|---|
+| Nombre | Satisfacción del profesorado con la colección para su docencia |
+| Servicio | 10. Colección y adquisiciones |
+| Objetivo al que responde | Que la bibliografía recomendada esté disponible: mide si el profesorado percibe que la colección cubre sus necesidades |
+| Concepto y dimensión | Percepción de la adecuación de la colección. Dimensión: satisfacción de los usuarios |
+| Fórmula | Suma de las puntuaciones recibidas / Número de respuestas (escala 1-5) |
+| Definiciones | Puntuación: respuesta a "¿La colección de la biblioteca cubre las necesidades bibliográficas de tus asignaturas?" (1 = nada, 5 = totalmente). Profesorado: personal docente del Colegio Máximo con asignaturas en el curso |
+| Fuente de los datos | Encuesta anual al profesorado (puede incorporarse a la encuesta general de satisfacción de la biblioteca) |
+| Periodicidad | Anual, al final del curso |
+| Meta | ≥ 4,0 sobre 5 |
+| Sentido | Ascendente |
+| Limitaciones | Probablemente no exista y haya que crearla; la participación del profesorado suele ser baja; la percepción puede no coincidir con los datos reales de disponibilidad; no recoge la opinión del alumnado |
+
+
+
+
 
 
 
