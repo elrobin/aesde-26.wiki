@@ -393,7 +393,7 @@ PASO 3 :
 | Campo | |
 |---|---|
 | Nombre | Tasa de resolución en primer contacto |
-| Servicio | 7. Información y referencia en el mostrador (punto de información) |
+| Servicio | consulta y referencia en el mostrador  |
 | Objetivo al que responde | Que al menos el 85 % de las consultas recibidas en el punto de información se resuelvan en el primer contacto en el curso 2026-27 |
 | Concepto y dimensión | Eficacia en la resolución de consultas. Dimensión: rendimiento (eficacia) |
 | Definiciones | Consulta: solicitud de información o ayuda de un usuario, registrada en el punto de información por cualquier canal (presencial, teléfono, correo o chat). Se clasifica por tema: acceso a recursos electrónicos, localización de documentos, bibliografía recomendada, servicios (sala, reprografía, digitalización) u otras. Resuelta en primer contacto: respondida en el momento, sin derivar a otra persona o servicio ni aplazar la respuesta. Curso: 1 septiembre – 31 agosto |
@@ -405,7 +405,7 @@ PASO 3 :
 | Campo | |
 |---|---|
 | Nombre | Valoración media de la atención recibida en el punto de información |
-| Servicio | 7. Información y referencia en el mostrador (punto de información) |
+| Servicio | consulta  y referencia en el mostrador  |
 | Objetivo al que responde | Que las consultas se resuelvan de forma satisfactoria para el usuario: la calidad percibida complementa la resolución en primer contacto |
 | Concepto y dimensión | Satisfacción de los usuarios con la atención. Dimensión: percepción de calidad |
 | Definiciones | Puntuación: respuesta a "¿Cómo valoras la atención recibida en el punto de información?" (1 = muy mala, 5 = muy buena). Usuario: persona de la comunidad universitaria que ha planteado una consulta |
