@@ -640,66 +640,12 @@ La experiencia de la BUG
 
 ---
 
-## Paso 3. Las fichas
-
-### Información y referencia en el mostrador
-
-#### Ficha: Consultas resueltas en el momento
-
-| Campo | |
+## Paso 3. 
+| Campo | Contenido |
 |---|---|
-| Nombre | Proporción de consultas resueltas en el momento |
-| Servicio | Información y referencia en el mostrador |
-| Objetivo al que responde | Aumentar la proporción de consultas que se resuelven en el momento |
-| Concepto y dimensión | Calidad del servicio. Dimensión: eficacia |
-| Fórmula | Consultas resueltas en el momento ÷ Total de consultas |
-| Definiciones | **Consulta:** pregunta de un usuario en el mostrador. **Resuelta en el momento:** el usuario recibe respuesta sin tener que volver ni ser derivado a otra persona |
-| Fuente de los datos | Registro de consultas del personal del mostrador |
-| Periodicidad | Anual |
-| Limitaciones | Depende de que el personal anote todas las consultas. Una consulta resuelta no siempre es una respuesta correcta |
-
-#### Ficha: Satisfacción con la atención
-
-| Campo | |
-|---|---|
-| Nombre | Satisfacción con la atención en el mostrador |
-| Servicio | Información y referencia en el mostrador |
-| Objetivo al que responde | Que los usuarios estén satisfechos con la atención recibida |
-| Concepto y dimensión | Calidad percibida. Dimensión: satisfacción del usuario |
-| Fórmula | Suma de las puntuaciones de las encuestas ÷ Número de encuestas |
-| Definiciones | **Puntuación:** valoración de muy insatisfecho a muy satisfecho en una encuesta breve |
-| Fuente de los datos | Encuesta de satisfacción a los usuarios |
-| Periodicidad | Anual |
-| Limitaciones | Responde poca gente y suele ser la más satisfecha o la más molesta. Mide la opinión, no la calidad real de la respuesta |
-
----
-
-### Formación de usuarios
-
-#### Ficha: Asistencias a formación
-
-| Campo | |
-|---|---|
-| Nombre | Asistencias a formación por usuario potencial |
-| Servicio | Formación de usuarios |
-| Objetivo al que responde | Aumentar las asistencias a formación |
-| Concepto y dimensión | Uso del servicio. Dimensión: alcance |
-| Fórmula | Número de asistencias a sesiones ÷ Número de usuarios potenciales |
-| Definiciones | **Asistencia:** una persona que participa en una sesión. **Usuario potencial:** estudiantes, profesorado y personal de la universidad |
-| Fuente de los datos | Listas de asistencia y datos de población de la universidad |
-| Periodicidad | Anual |
-| Limitaciones | Mide cantidad, no si se ha aprendido. Una persona que asiste a varias sesiones cuenta varias veces |
-
-#### Ficha: Satisfacción con la formación
-
-| Campo | |
-|---|---|
-| Nombre | Satisfacción con la formación recibida |
-| Servicio | Formación de usuarios |
-| Objetivo al que responde | Que, al aumentar las asistencias, la calidad de la formación se mantenga |
-| Concepto y dimensión | Calidad percibida. Dimensión: satisfacción del usuario |
-| Fórmula | Suma de las puntuaciones de las encuestas ÷ Número de encuestas |
-| Definiciones | **Puntuación:** valoración de muy insatisfecho a muy satisfecho en una encuesta al terminar la sesión |
-| Fuente de los datos | Encuesta al final de cada sesión |
-| Periodicidad | Anual |
-| Limitaciones | Responde solo parte de los asistentes. Mide la opinión, no el aprendizaje |
+| **Nombre** | Formación |
+| **Servicio** | Formación: cursos ofrecidos por la Biblioteca para las personas usuarias |
+| **Objetivo al que responde** | Aumentar las asistencias a formación por usuario durante el curso 2026-27 respecto al curso anterior |
+| **Definiciones** | **Programación completa por centros:** cursos ofrecidos por la Biblioteca en el curso 2026/2027, que incluye la inscripción para los talleres virtuales; **Cursos a la carta:** cursos solicitados mediante formulario de petición (sin créditos); **Talleres virtuales:** cursos y talleres formativos de la plataforma de la Biblioteca (eCampus); **Talleres con reconocimiento de créditos:** talleres sujetos a condiciones de participación |
+| **Fuente de los datos** | Programación completa por centros (biblioteca.ugr.es/static/GestorCursos/*/cursos/bibliotecas); Formulario de petición de cursos a la carta (biblioteca.ugr.es/servicios/formacion/cursos-carta); Plataforma de Cursos y Talleres Formativos Virtuales (ecampus.ugr.es) |
+| **Limitaciones** | La oferta se reparte en varios canales: programación por centros, talleres virtuales y cursos a la carta; los cursos a la carta no otorgan créditos; los talleres con reconocimiento de créditos tienen condiciones de participación propias |
