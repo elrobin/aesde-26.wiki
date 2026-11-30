@@ -119,19 +119,23 @@ Si es relevante para la universidad, ya que la universidad y por tanto la biblio
 |---|---|---|---|
 |Espacios|Sitios adecuados para lectura, consulta, | Que ambos estén en sitios accesibles, estén limpios, que haya suficientes para los usuarios| Ordenadores fácilmente accesibles y actualizados y puestos de consulta limpios y cerca de los materiales de consulta|
 ## Indicadores
-| Campo |Ordenadores y puestos de consulta |
+### Primer indicador
+| Campo |Descripción |
 |---|---|
-| Nombre | |
-| Servicio | |
-| Objetivo al que responde | |
-| Concepto y dimensión | |
-| Fórmula | |
-| Definiciones | |
-| Fuente de los datos | |
-| Periodicidad | |
-| Meta | |
-| Sentido | |
-| Limitaciones | |
-
+| Nombre |Cantidad de personas que utilizan el bibliomaker |
+| Servicio |Bibliomaker |
+| Objetivo al que responde |Número de personas que utilizan el biblimaker |
+| Definiciones |Cuantas personas van al espacio del bibliomaker durante el horario de la biblioteca |
+| Fuente de los datos |Registro de reserva del bibliomaker |
+| Limitaciones |Esas personas pueden no aparecer aunque hayan reservado la sala con anticipación. Además no se sabe cuanto tiempo estuvieron |
+### Segundo indicador
+| Campo |Descripción |
+|---|---|
+| Nombre |Cantidad de personas que utilizan los puestos de ordenadores |
+| Servicio |Puestos de ordenadores |
+| Objetivo al que responde |Saber cuantas personas requieren los ordenadores y si ahí suficientes para la demanda|
+| Definiciones |Número de personas que utilizan los puestos de ordenadores |
+| Fuente de los datos |Registro de personas que piden un puesto de ordenador |
+| Limitaciones |No se lleva un registro de lista de espera para utilizar los puestos, si estan libres los puestos se registra a la primera persona que quiere utilizarlo |
 
  
