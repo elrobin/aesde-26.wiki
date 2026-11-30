@@ -408,18 +408,19 @@ fórmula: =ARRAYFORMULA(REGEXREPLACE(IMPORTFEED("https://www.ugr.es/rss.xml"; "i
 
 1. Préstamo domiciliario
 
-Servicio | Produce | Objetivo | Factor crítico de éxito
-Préstamo domiciliario | Transacciones de préstamo y devolución de ejemplares físicos a los usuarios | Conseguir que, durante el curso académico 2026-2027, al menos el 80% de los usuarios encuentren disponibles los ejemplares físicos de bibliografía recomendada en el momento de solicitarlos, manteniendo un nivel de satisfacción con el servicio igual o superior a 4 sobre 5 | Disponibilidad real en estantería (adecuación de la política de ejemplares múltiples y cumplimiento estricto de los plazos de devolución) y agilidad en la gestión del mostrador |
+| Servicio | Produce | Objetivo | Factor crítico de éxito |
+| :--- | :--- || :--- | :--- |
+|Préstamo domiciliario | Transacciones de préstamo y devolución de ejemplares físicos a los usuarios | Conseguir que, durante el curso académico 2026-2027, al menos el 80% de los usuarios encuentren disponibles los ejemplares físicos de bibliografía recomendada en el momento de solicitarlos, manteniendo un nivel de satisfacción con el servicio igual o superior a 4 sobre 5 | Disponibilidad real en estantería (adecuación de la política de ejemplares múltiples y cumplimiento estricto de los plazos de devolución) y agilidad en la gestión del mostrador |
 
 | Campo | Descripción |
 | :--- | :--- |
 | **Nombre** | Tasa de disponibilidad inmediata de la bibliografía recomendada en préstamo domiciliario |
 | **Servicio** | Préstamo domiciliario |
 | **Objetivo al que responde** | Conseguir que, durante el curso académico 2026-2027, al menos el 80 % de los usuarios encuentren disponibles los ejemplares físicos de bibliografía recomendada en el momento de solicitarlos. |
-| **Concepto y dimensión** | Calidad del servicio (rendimiento objetivo) · Eficacia (ISO 9000:2026, 3.7.17)10 y Confiabilidad / Disponibilidad (ISO 9000:2026, 3.5.12 y 3.10.1)1112. |
+| **Concepto y dimensión** | Calidad del servicio (rendimiento objetivo) · Eficacia (ISO 9000:2026, 3.7.17)10 y Confiabilidad / Disponibilidad (ISO 9000:2026, 3.5.12 y 3.10.1) |
 | **Fórmula** | $(\text{N.º de solicitudes de bibliografía recomendada atendidas en el momento} \div \text{N.º total de solicitudes de bibliografía recomendada}) \times 100$ |
 | **Definiciones** | **Bibliografía recomendada:** Títulos vinculados a las guías docentes de Comunicación, Documentación y Odontología en Leganto (integrado en PRADO) y Granatensis513.<br>**Disponibilidad inmediata:** Ejemplar físico en situación "en estantería / prestable" en el momento de la consulta o petición en mostrador. |
-| **Fuente de los datos** | Módulo de analítica de Alma / Granatensis (datos internos TPS y MIS/DSS)7, listas de lectura de Leganto5 y página normativa del servicio (https://biblioteca.ugr.es/servicios/prestamo)1415. |
+| **Fuente de los datos** | Módulo de analítica de Alma / Granatensis (datos internos TPS y MIS/DSS)7, listas de lectura de Leganto5 y página normativa del servicio (https://biblioteca.ugr.es/servicios/prestamo). |
 | **Limitaciones** | 1. El Anuario BUG 2024 publica el volumen total de préstamo a domicilio de toda la UGR (312.618 préstamos en 2024), pero no desagrega los datos para el Colegio Máximo, por lo que requiere extracción interna desde Alma48.<br>2. Si solo se miden préstamos ejecutados, no se captura la demanda insatisfecha (usuarios que ven el ejemplar prestado en Granatensis y no formalizan reserva).<br>3. No contabiliza el acceso alternativo a versiones electrónicas del manual. |
 | **Meta** | ≥ 80 % |
 
@@ -428,12 +429,12 @@ Préstamo domiciliario | Transacciones de préstamo y devolución de ejemplares 
 | **Nombre** | Índice de satisfacción global de los usuarios con el servicio de préstamo domiciliario |
 | **Servicio** | Préstamo domiciliario |
 | **Objetivo al que responde** | Mantener un nivel de satisfacción con el servicio de préstamo domiciliario igual o superior a 4 sobre 5 durante el curso académico 2026-2027. |
-| **Concepto y dimensión** | Calidad percibida (subjetiva) · Affect of Service / Information Control (LibQUAL+ / ServQual)1617. |
+| **Concepto y dimensión** | Calidad percibida (subjetiva) · Affect of Service / Information Control (LibQUAL+ / ServQual). |
 | **Fórmula** | $\sum \text{Puntuaciones otorgadas por los encuestados (escala 1–5)} \div \text{N.º total de respuestas válidas al ítem de préstamo}$ |
-| **Definiciones** | **Satisfacción global:** Valoración subjetiva del usuario sobre la rapidez, claridad de plazos, trato en mostrador y disponibilidad del servicio1618. |
-| **Fuente de los datos** | Encuestas de satisfacción de usuarios (tótems en bibliotecas / colaboración con Secaba Lab y LibQUAL+) recogidas en el Anuario BUG 2024 (donde la satisfacción global de la BUG alcanzó 4,83 sobre 5 con 7.969 participantes en 2024/2025)6. |
+| **Definiciones** | **Satisfacción global:** Valoración subjetiva del usuario sobre la rapidez, claridad de plazos, trato en mostrador y disponibilidad del servicio. |
+| **Fuente de los datos** | Encuestas de satisfacción de usuarios (tótems en bibliotecas / colaboración con Secaba Lab y LibQUAL+) recogidas en el Anuario BUG 2024 (donde la satisfacción global de la BUG alcanzó 4,83 sobre 5 con 7.969 participantes en 2024/2025). |
 | **Limitaciones** | El Anuario BUG 2024 ofrece la puntuación global de la BUG (4,83/5), pero no publica el desglose específico por centro para el Colegio Máximo ni exclusivo para el mostrador de préstamo68; además, depende de la tasa de respuesta voluntaria. |
-| **Meta** | ≥ 4,0 sobre 5 (tomando como referencia el 4,83/5 alcanzado a nivel global de la BUG)6. |
+| **Meta** | ≥ 4,0 sobre 5 (tomando como referencia el 4,83/5 alcanzado a nivel global de la BUG). |
 
 
 2. Préstamo intercampus y CBUA
@@ -446,11 +447,11 @@ Préstamo intercampus y CBUA | Operaciones de préstamo y devolución de copias 
 | **Nombre** | Tasa de cumplimiento (éxito) de solicitudes de préstamo intercampus y CBUA |
 | **Servicio** | Préstamo intercampus y CBUA |
 | **Objetivo al que responde** | Alcanzar durante el curso 2026-2027 una tasa de cumplimiento igual o superior al 95 % en las solicitudes válidas de préstamo intercampus y CBUA. |
-| **Concepto y dimensión** | Calidad del servicio (rendimiento objetivo) · Eficacia (ISO 9000:2026, 3.7.17)10 y Confiabilidad (ISO 9000:2026, 3.5.12)11. |
+| **Concepto y dimensión** | Calidad del servicio (rendimiento objetivo) · Eficacia (ISO 9000:2026, 3.7.17)10 y Confiabilidad (ISO 9000:2026, 3.5.12). |
 | **Fórmula** | $(\text{N.º de solicitudes intercampus y CBUA servidas satisfactoriamente} \div \text{N.º total de solicitudes válidas cursadas}) \times 100$ |
 | **Definiciones** | **Solicitud válida cursada:** Petición realizada por un usuario autorizado de la UGR a través de Granatensis o del catálogo CBUA sobre un ejemplar elegible para préstamo37.<br>**Solicitud servida:** Ejemplar recibido en la Biblioteca del Colegio Máximo y puesto a disposición del solicitante. |
-| **Fuente de los datos** | Sistema integrado Alma / Granatensis7, estadísticas consorciadas del Anuario BUG 2024 (en 2024 se registraron 1.556 préstamos CBUA, frente a 536 en 2020; y en préstamo interbibliotecario 3.421 servidos y 2.284 solicitados)421 y normativa en https://biblioteca.ugr.es/servicios/prestamo1415. |
-| **Limitaciones** | 1. El Anuario BUG 2024 refleja el volumen total de préstamos CBUA de la BUG (1.556), pero no diferencia cuántas peticiones se originaron en el Colegio Máximo ni distingue en esa cifra entre solicitudes cursadas y denegadas48.<br>2. La disponibilidad final en préstamos CBUA depende de políticas y tiempos de respuesta de bibliotecas externas a la UGR. |
+| **Fuente de los datos** | Sistema integrado Alma / Granatensis7, estadísticas consorciadas del Anuario BUG 2024 (en 2024 se registraron 1.556 préstamos CBUA, frente a 536 en 2020; y en préstamo interbibliotecario 3.421 servidos y 2.284 solicitados) y normativa en https://biblioteca.ugr.es/servicios/prestamo1415. |
+| **Limitaciones** | 1. El Anuario BUG 2024 refleja el volumen total de préstamos CBUA de la BUG (1.556), pero no diferencia cuántas peticiones se originaron en el Colegio Máximo ni distingue en esa cifra entre solicitudes cursadas y denegadas48.<br>. La disponibilidad final en préstamos CBUA depende de políticas y tiempos de respuesta de bibliotecas externas a la UGR. |
 | **Meta** | ≥ 95 % |
 
 | Campo | Descripción |
@@ -458,9 +459,188 @@ Préstamo intercampus y CBUA | Operaciones de préstamo y devolución de copias 
 | **Nombre** | Tiempo medio de suministro de ejemplares en préstamo intercampus y CBUA |
 | **Servicio** | Préstamo intercampus y CBUA |
 | **Objetivo al que responde** | Garantizar la agilidad logística necesaria para sostener un nivel de satisfacción con el servicio igual o superior a 4,5 sobre 5 durante el curso 2026-2027. |
-| **Concepto y dimensión** | Calidad del servicio (rendimiento objetivo) · Capacidad de respuesta / Característica de tiempo: puntualidad (ISO 9000:2026, 3.10.1)1216. |
+| **Concepto y dimensión** | Calidad del servicio (rendimiento objetivo) · Capacidad de respuesta / Característica de tiempo: puntualidad (ISO 9000:2026, 3.10.1) |
 | **Fórmula** | $\sum (\text{Fecha de aviso de disponibilidad al usuario} - \text{Fecha de solicitud en Granatensis}) \div \text{N.º total de solicitudes servidas}$ |
 | **Definiciones** | **Tiempo de suministro:** Días hábiles transcurridos desde el registro de la solicitud en Granatensis hasta el envío del correo electrónico automático avisando al usuario para recoger el documento en el Colegio Máximo719. |
-| **Fuente de los datos** | Registros de flujo de circulación en Alma (fechas de solicitud y recepción en mostrador)7 y seguimiento de satisfacción en encuestas de la BUG (4,83/5 global en 2024/2025; 8,35/10 en Valor afectivo LibQUAL+)6. |
+| **Fuente de los datos** | Registros de flujo de circulación en Alma (fechas de solicitud y recepción en mostrador)7 y seguimiento de satisfacción en encuestas de la BUG (4,83/5 global en 2024/2025; 8,35/10 en Valor afectivo LibQUAL+). |
 | **Limitaciones** | Los días no lectivos, periodos vacacionales o retrasos en el correo interno/mensajería externa pueden distorsionar la media aritmética si no se excluyen de la serie o se analiza también la mediana. |
 | **Meta** | ≤ 3 días hábiles (intercampus UGR) / ≤ 5 días hábiles (CBUA), manteniendo una satisfacción ≥ 4,5 sobre 5. |
+
+
+# Datos para el **Dashboard** recopilados con IA
+
+## Indicador 1:
+
+### 1. Datos reales de Préstamo y Uso (Nivel BUG — Anuario biblioteca 2024)
+
+El *Anuario biblioteca 2024* publica los volúmenes globales de toda la red de la BUG, sin desagregación pública por centro para los préstamos:
+
+| Indicador / Métrica | 2020 | 2021 | 2022 | 2023 | 2024 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Préstamo a domicilio (UGR) | 158.389 | 210.742 | 325.225 | 280.743 | 312.618 |
+| Préstamo a domicilio (CBUA) | 536 | 350 | 1.289 | 1.387 | 1.556 |
+| Préstamo interbibliotecario (servidos) | 2.916 | 3.464 | 3.044 | 3.294 | 3.421 |
+| Préstamo interbibliotecario (solicitados) | 2.468 | 2.690 | 2.094 | 2.328 | 2.284 |
+
+**Otros datos reales de colección, catálogo y presupuesto en 2024 (nivel BUG):**
+
+* **Inversión en Bibliografía básica (2024):** 422.876 €.
+* **Monografías en papel (2024):** 895.730 títulos y 1.444.953 ejemplares (ítems).
+* **Consultas al catálogo Granatensis (2024):** 4.436.770 consultas, lo que equivale a 68,18 acciones en Granatensis por persona usuaria.
+
+### 2. Datos reales sobre Bibliografía Recomendada y Gestión de Préstamos
+
+* **Integración de Leganto en PRADO:** En 2024, se concluyó la integración de la herramienta Leganto (gestión de listas de lectura) en todas las asignaturas de grado en la plataforma PRADO, permitiendo la consulta directa de la bibliografía recomendada desde la plataforma de docencia virtual de la UGR, además de la consulta a través de Granatensis. (No se publican datos estadísticos de utilización o disponibilidad dentro de Leganto).
+* **Revisión de ejemplares en préstamo:** En 2024, el Equipo de Mejora de Personas usuarias realizó una *"Revisión de perfiles y ejemplares en préstamo"*.
+* **Reglas operativas del servicio:** Las renovaciones son automáticas en caso de que no existan reservas previas de otras personas usuarias, y las sanciones por retraso pueden sustituirse por la donación de material escolar (*Sanción Solidaria*, que recogió 522 ítems en 2024).
+
+### 3. Datos reales específicos de la Biblioteca del Colegio Máximo
+
+En los documentos del centro y en los anexos del *Anuario biblioteca 2024*, constan los siguientes datos reales de la unidad local:
+
+* **Infraestructura y acceso:** 489 m² de superficie, 170 puestos de consulta y 63 ordenadores de trabajo y consulta.
+* **Organización del fondo:** Todos los fondos están en acceso libre, organizados según la CDU (con excepción de las publicaciones periódicas, ordenadas alfabéticamente por título, y de las monografías de Odontología, que siguen un método *Ad Hoc*).
+* **Enlace a la bibliografía recomendada:** La Biblioguía del Colegio Máximo remite directamente al catálogo Granatensis con la bibliografía recomendada de los grados de las facultades de Comunicación y Documentación y de Odontología.
+* **Equipo humano (2024):** 5 personas en total (1 de escala A1 y 4 de escala C1/GIII).
+* **Horario presencial:** De lunes a viernes, de 8:30 h a 20:30 h (o de 8:30/9:00 h a 20:30/21:00 h según el calendario oficial de la UGR).
+
+### 4. Definiciones normativas reales verificadas (UNE-EN ISO 9000:2026)
+
+Los códigos de la norma citados en tu tabla corresponden exactamente a las siguientes definiciones oficiales en la norma proporcionada:
+
+* **3.7.17 eficacia:** *"Grado en el que se realizan las actividades planificadas y se logran los resultados planificados"*.
+* **3.5.12 confiabilidad:** *"Capacidad para desempeñar cómo y cuándo se requiera"*.
+* **3.10.1 característica:** *"Rasgo diferenciador"* (incluyendo en la Nota 3, apartado d, las características de tiempo: puntualidad, confiabilidad, disponibilidad, continuidad).
+
+### Síntesis de la brecha para el cálculo del indicador
+
+Para obtener el valor numérico real de la *Tasa de disponibilidad inmediata de la bibliografía recomendada* en el Colegio Máximo, sería necesario acceder a los registros internos del módulo de analítica de Alma (para filtrar préstamos y peticiones por biblioteca/ubicación y por lista de lectura de Leganto), dado que los datos públicos del informe únicamente cubren el volumen agregado de la BUG y la infraestructura física del centro local.
+
+## Indicador 2:
+
+### 1. Datos reales de Satisfacción de las Personas Usuarias (Nivel BUG — Anuario biblioteca 2024)
+
+El *Anuario biblioteca 2024* (pág. 40) presenta los resultados agregados de las encuestas de satisfacción realizadas a la comunidad universitaria, sin desagregación por biblioteca de centro:
+
+| Métrica / Dimensión (Encuestas de satisfacción 2024/2025) | Resultado Real (Nivel BUG) |
+| :--- | :---: |
+| Satisfacción global (escala 1–5) | 4,83 sobre 5 |
+| Número total de participantes (tótems en las bibliotecas) | 7.969 participantes |
+| Valor afectivo (*Affect of Service*) | 8,35 (+1,46 %) |
+| Biblioteca como espacio (*Library as Place*) | 8,02 (+0,38 %) |
+| Control de la información (*Information Control*) | 7,92 (+1,28 %) |
+
+* **Metodología de recogida:** Estas mediciones se realizan a través de tótems instalados en las bibliotecas y en colaboración con el laboratorio Secaba Lab.
+* **Otros indicadores de satisfacción en la BUG (2024):** El mismo anuario registra un 94 % de NPS entre los responsables directivos de la UGR, 4,50 sobre 5 de satisfacción global (y 78 % de NPS) entre *partners* y proveedores, 4,48 sobre 5 en las acciones formativas y 8,09 de satisfacción global del personal de la biblioteca (con un 87,09 % de personas satisfechas).
+
+### 2. Datos reales sobre Instrumentos de Evaluación y Situación en el Colegio Máximo
+
+* **Análisis LibQUAL+ y Benchmarking:** En 2024, el Equipo de Mejora de Personas usuarias trabajó específicamente en la *"Revisión de perfiles y ejemplares en préstamo"*, en el análisis de LibQUAL 2023, en grupos focales y en un informe de *benchmarking* sobre encuestas de satisfacción.
+* **Mecanismos continuos de escucha (Moreno Pascual, 2016):** La BUG recoge la percepción de las personas usuarias a través de la página web, el sistema de quejas y sugerencias, desideratas, comentarios en encuestas, grupos focales y la monitorización de los compromisos de la *Carta de Servicios*, presentando históricamente tendencias positivas o sostenidas.
+* **Registro específico en el Colegio Máximo:** En la documentación propia del centro del Colegio Máximo, no existen informes publicados con resultados de encuestas de satisfacción locales; la única vía de retorno directamente referenciada en la página del centro es el formulario institucional de *«Quejas, sugerencias y felicitaciones»*.
+
+### 3. Datos reales de Contexto del Servicio de Préstamo Domiciliario
+
+Aunque la satisfacción no esté aislada por servicio, el *Anuario biblioteca 2024* confirma que el servicio de préstamo a domicilio de la UGR registró **312.618 préstamos en 2024** (nivel global BUG). La operativa del servicio contempla renovaciones automáticas (cuando no existen reservas previas), devoluciones en la biblioteca de origen o en buzones de devolución y la opción de sustituir sanciones por retraso mediante la entrega de material escolar (*Sanción Solidaria*).
+
+### 4. Marco Conceptual Verificado
+
+* **Dimensiones LibQUAL+ / ServQual:** En los apuntes teóricos, el modelo LibQUAL+ reorganiza las cinco dimensiones de ServQual (fiabilidad, capacidad de respuesta, seguridad, empatía y elementos tangibles) en tres dimensiones principales: **Trato con el personal** (*Affect of Service*) —que agrupa fiabilidad, capacidad de respuesta, empatía y seguridad—, **Control de la información** (*Information Control*) y **La biblioteca como espacio** (*Library as Place*).
+* **Referencia normativa (ISO 9000:2026):** El concepto de *satisfacción del cliente* se encuentra indexado en la norma bajo el código **3.9.13**.
+
+### Síntesis de la brecha para el cálculo del indicador
+
+Para obtener el resultado numérico real del *Índice de satisfacción global con el servicio de préstamo domiciliario* en el Colegio Máximo, sería necesario consultar los registros internos desagregados de las encuestas realizadas con Secaba Lab (o de los tótems locales y del estudio LibQUAL+), filtrando simultáneamente las respuestas de las personas usuarias del Colegio Máximo y la puntuación atribuida al ítem específico del préstamo domiciliario.
+
+## Indicador 3:
+
+### 1. Datos reales de Préstamo CBUA e Interbibliotecario (Nivel BUG — Anuario biblioteca 2024)
+
+El *Anuario biblioteca 2024* publica las series estadísticas agregadas para toda la red de la BUG (sin desagregación por biblioteca de centro ni separación explícita para el préstamo intercampus interno de la UGR):
+
+| Indicador / Métrica | 2020 | 2021 | 2022 | 2023 | 2024 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Préstamo a domicilio (CBUA) | 536 | 350 | 1.289 | 1.387 | 1.556 |
+| Préstamo interbibliotecario (servidos) | 2.916 | 3.464 | 3.044 | 3.294 | 3.421 |
+| Préstamo interbibliotecario (solicitados) | 2.468 | 2.690 | 2.094 | 2.328 | 2.284 |
+
+**Otros datos reales de cooperación y consorcio en 2024 (nivel BUG):**
+
+* **Redes de préstamo interbibliotecario (Cooperación internacional):** En 2024, se registraron 146 documentos servidos y 104 documentos solicitados.
+* **Recursos gestionados a través del CBUA:** En 2024, el presupuesto complementario gestionado a través del Consorcio de Bibliotecas Universitarias de Andalucía (CBUA) alcanzó los 3.229.535 €.
+* **Revisión normativa:** En el marco de la cooperación con el CBUA en 2024, se realizó la revisión de la normativa del Préstamo CBUA.
+
+*(Nota metodológica: Los valores de préstamo interbibliotecario en el Anuario muestran volúmenes totales de documentos servidos a otras bibliotecas y solicitados por la BUG, no representando directamente la tasa de éxito sobre peticiones de una misma cohorte; en el caso del préstamo CBUA, únicamente se publica el total de préstamos efectuados —1.556 en 2024— sin indicar cuántas peticiones fueron denegadas).*
+
+### 2. Datos reales sobre el Flujo Operativo y el Sistema (Alma / Granatensis)
+
+* **Alcance del servicio de préstamo:** Las personas usuarias pueden solicitar materiales de su propia facultad, de otros campus de la UGR, de otras universidades andaluzas (CBUA) o de instituciones externas.
+* **Flujo logístico entre campus:** Cuando una persona usuaria solicita un ejemplar de otra biblioteca de la red, el sistema coordina la preparación en la biblioteca de origen, organiza el envío por correo interno, avisa al equipo de la facultad de destino a su llegada y envía un correo electrónico automático a la persona usuaria para que pase a recoger el documento.
+* **Plataforma tecnológica (ILS):** La gestión interna está soportada por el programa Alma y por el catálogo público Primo (Granatensis), donde el módulo transaccional (TPS) registra en tiempo real las transacciones de préstamo y devolución, y el módulo de analítica (MIS/DSS) compila estos datos para informes de gestión.
+* **Reglas de devolución y renovación:** Las renovaciones son automáticas en caso de que no existan reservas previas de otras personas usuarias, y las devoluciones se realizan en la biblioteca de origen o en buzones de devolución.
+
+### 3. Datos reales específicos de la Biblioteca del Colegio Máximo
+
+* **Ausencia de métricas locales públicas:** La documentación propia de la Biblioteca del Colegio Máximo no publica estadísticas desagregadas de préstamos intercampus o CBUA. La extracción y el análisis de las métricas reales de préstamo por punto de servicio requieren una consulta técnica directa al Sistema Integrado de Gestión Bibliotecaria (ILS) a través de la Unidad de Estadística de la BUG.
+* **Enlace al catálogo:** La Biblioguía del Colegio Máximo remite a sus personas usuarias (de las facultades de Comunicación y Documentación y de Odontología) al catálogo Granatensis, puerta de entrada para la consulta y solicitud de ejemplares.
+
+### 4. Definiciones normativas reales verificadas (UNE-EN ISO 9000:2026)
+
+Los códigos de la norma citados en la ficha del indicador corresponden exactamente a las siguientes definiciones oficiales en la norma proporcionada:
+
+* **3.7.17 eficacia:** *"Grado en el que se realizan las actividades planificadas y se logran los resultados planificados"*.
+* **3.5.12 confiabilidad:** *"Capacidad para desempeñar cómo y cuándo se requiera"*.
+
+### Síntesis de la brecha para el cálculo del indicador
+
+Para obtener el valor numérico real de la *Tasa de cumplimiento (éxito) de solicitudes de préstamo intercampus y CBUA* en la Biblioteca del Colegio Máximo, sería necesario extraer los registros internos del módulo de analítica de Alma (filtrando las peticiones iniciadas por personas usuarias o con punto de recogida en el Colegio Máximo, y cruzando el total de peticiones válidas presentadas con las peticiones efectivamente satisfechas/entregadas).
+
+## Indicador 4
+
+### 1. Datos reales de Satisfacción y Volumen de Préstamos (Nivel BUG — Anuario biblioteca 2024)
+
+Los datos de satisfacción citados en la ficha del indicador corresponden a las mediciones globales de la red de la BUG (sin desagregación pública para el Colegio Máximo ni para el servicio intercampus/CBUA de forma aislada):
+
+| Métrica / Dimensión (Encuestas de satisfacción 2024/2025) | Resultado Real (Nivel BUG) |
+| :--- | :---: |
+| Satisfacción global (escala 1–5) | 4,83 sobre 5 |
+| Número total de participantes (tótems en las bibliotecas) | 7.969 participantes |
+| Valor afectivo (*Affect of Service*) | 8,35 (+1,46 %) |
+| Biblioteca como espacio (*Library as Place*) | 8,02 (+0,38 %) |
+| Control de la información (*Information Control*) | 7,92 (+1,28 %) |
+
+* **Metodología:** Las encuestas se realizan a través de tótems instalados en las bibliotecas y en colaboración con el laboratorio Secaba Lab.
+
+En cuanto al volumen global de préstamos vinculados a la cooperación y movilidad de fondos en 2024 (igualmente a nivel global de la BUG, sin indicación de plazos de entrega):
+
+* **Préstamo a domicilio (CBUA):** 1.556 préstamos en 2024 (frente a 536 en 2020, 350 en 2021, 1.289 en 2022 y 1.387 en 2023).
+* **Préstamo interbibliotecario:** 3.421 documentos servidos y 2.284 solicitados en 2024.
+* **Cooperación internacional (redes de préstamo interbibliotecario):** 146 documentos servidos y 104 solicitados en 2024.
+* **Actualización normativa:** En 2024, en el marco de los grupos de trabajo REBIUN/CBUA, se procedió a la revisión de la normativa del Préstamo CBUA.
+
+### 2. Datos reales sobre el Flujo Operativo y Calendario de Funcionamiento
+
+* **Plataforma de gestión (Alma / Granatensis):** La BUG utiliza el sistema Alma para la gestión interna y el catálogo público Primo (Granatensis). El módulo transaccional (TPS) registra en tiempo real las operaciones diarias, mientras que el módulo de analítica (MIS/DSS) compila los datos para informes de apoyo a la toma de decisiones.
+* **Flujo logístico de la petición intercampus:** Cuando la persona usuaria solicita un ejemplar de otra biblioteca de la red, el sistema deriva la petición a la biblioteca de origen para su preparación, organiza el envío por correo interno, notifica al equipo de la facultad de destino a su llegada y envía un correo electrónico automático a la persona usuaria para que pase a recoger el documento.
+* **Días de apertura y períodos no lectivos (impacto en las limitaciones del indicador):**
+  * A nivel global de la BUG, las bibliotecas mantuvieron un horario de 88 horas semanales a lo largo de 242 días en 2024.
+  * En la Biblioteca del Colegio Máximo, el funcionamiento presencial transcurre de lunes a viernes, de 8:30/9:00 h a 20:30/21:00 h (indicado como de 8:30 h a 20:30 h en la Biblioguía del centro), siguiendo el calendario oficial de la UGR.
+  * En los períodos de vacaciones de Verano, Semana Santa y Navidad, los horarios son determinados por la Gerencia de la UGR, existiendo además cierres puntuales por festividades académicas (como el día del patrón de la Facultad de Comunicación y Documentación, el 20 de marzo de 2026).
+
+### 3. Datos reales específicos de la Biblioteca del Colegio Máximo
+
+* **Ausencia de métricas locales publicadas:** En la documentación propia del centro, no existen informes de encuestas de satisfacción locales ni estadísticas de tiempos de respuesta o de préstamo desagregadas. La extracción y el análisis de las métricas reales de utilización por centro exigen una consulta técnica al Sistema Integrado de Gestión Bibliotecaria (ILS) a través de la Unidad de Estadística de la BUG.
+* **Equipo humano disponible para recepción y mostrador (2024):** 5 personas en total (1 de escala A1 y 4 de escala C1/GIII).
+
+### 4. Definición normativa real verificada (UNE-EN ISO 9000:2026)
+
+* **3.10.1 característica:** Se define como *"Rasgo diferenciador"*. En la Nota 3, apartado d), la norma especifica expresamente como clase de características las características de tiempo: *"puntualidad, confiabilidad, disponibilidad, continuidad"*.
+
+### Síntesis de la brecha para el cálculo del indicador
+
+Para obtener el valor real del *Tiempo medio de suministro de ejemplares en préstamo intercampus y CBUA* en el Colegio Máximo, sería necesario extraer los registros cronológicos internos de circulación en Alma (calculando la diferencia en días hábiles entre la fecha de la petición en Granatensis y la fecha del aviso automático de disponibilidad en el mostrador del Colegio Máximo, excluyendo los períodos de cierre de la UGR), así como cruzar dichos tiempos con la puntuación específica de satisfacción de las personas usuarias del centro en las encuestas Secaba Lab / LibQUAL+.
+
+## Bosquejo - Dashboard
+
+[Dashboard_de_Indicadores_-_Biblioteca_del_Colegio_Máximo_(.html](https://github.com/user-attachments/files/35610954/Dashboard_de_Indicadores_-_Biblioteca_del_Colegio_Maximo_.html)
+[colegio_maximo_indicadores_lacunas.csv](https://github.com/user-attachments/files/35610955/colegio_maximo_indicadores_lacunas.csv)
