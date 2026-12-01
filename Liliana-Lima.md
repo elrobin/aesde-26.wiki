@@ -644,3 +644,6 @@ Para obtener el valor real del *Tiempo medio de suministro de ejemplares en pré
 
 [Dashboard_de_Indicadores_-_Biblioteca_del_Colegio_Máximo_(.html](https://github.com/user-attachments/files/35610954/Dashboard_de_Indicadores_-_Biblioteca_del_Colegio_Maximo_.html)
 [colegio_maximo_indicadores_lacunas.csv](https://github.com/user-attachments/files/35610955/colegio_maximo_indicadores_lacunas.csv)
+
+
+[the_prompt_engineering_cheat_sheet.pdf](https://github.com/user-attachments/files/35679145/the_prompt_engineering_cheat_sheet.pdf)
